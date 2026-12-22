@@ -1,0 +1,83 @@
+{
+  "7": {
+    "text": "देवर जी, पानी चाहिए?",
+    "reading": "देवर जी, पानी चाहिए?",
+    "role": "female",
+    "speed": 0.81,
+    "model": "hf_alpha",
+    "file": "voice\\takes\\hf_alpha-34001644d56c8d.wav",
+    "segment": null
+  },
+  "10": {
+    "text": "क्या, देख लिया?",
+    "reading": "क्या, देख लिया?",
+    "role": "female",
+    "speed": 0.76,
+    "model": "hf_alpha",
+    "file": "voice\\takes\\hf_alpha-c1377068e2ef62.wav",
+    "segment": null
+  },
+  "12": {
+    "text": "तो फिर काँप क्यों रहे हो?",
+    "reading": "तो फिर काँप क्यों रहे हो?",
+    "role": "female",
+    "speed": 0.84,
+    "model": "hf_alpha",
+    "file": "voice\\takes\\hf_alpha-53bd1c46ce75c9.wav",
+    "segment": null
+  },
+  "18": {
+    "text": "धीरे बोल, वो सुन लेगी।",
+    "reading": "धीरे बोल, वो सुन लेगी।",
+    "role": "amma",
+    "speed": 0.89,
+    "model": "hf_beta",
+    "file": "voice\\takes\\hf_beta-ce39fc1f466d8b.wav",
+    "segment": null
+  },
+  "20": {
+    "text": "तीन साल पहले, दहेज के लिए, तेरे भैया ने उसकी गर्दन मरोड़ दी थी।",
+    "reading": "तीन साल पहले, दहेज के लिए, तेरे भैया ने उसकी गर्दन मरोड़ दी थी।",
+    "role": "amma",
+    "speed": 0.88,
+    "model": "hf_beta",
+    "file": "voice\\takes\\hf_beta-439dd0498e43b1.wav",
+    "segment": null
+  },
+  "22": {
+    "text": "क्योंकि भैया अकेला नहीं था।",
+    "reading": "क्योंकि भैया अकेला नहीं था।",
+    "role": "amma",
+    "speed": 0.85,
+    "model": "hf_beta",
+    "file": "voice\\takes\\hf_beta-105230b3fc9921.wav",
+    "segment": null
+  },
+  "23": {
+    "text": "उसे दूसरे का नाम चाहिए।",
+    "reading": "उसे दूसरे का नाम चाहिए।",
+    "role": "amma",
+    "speed": 0.86,
+    "model": "hf_beta",
+    "file": "voice\\takes\\hf_beta-876b87838bc575.wav",
+    "segment": null
+  },
+  "25": {
+    "text": "देवर जी, बस इतना बता दो।",
+    "reading": "देवर जी, बस इतना बता दो।",
+    "role": "female",
+    "speed": 0.8,
+    "model": "hf_alpha",
+    "file": "voice\\takes\\hf_alpha-a55f164c20e436.wav",
+    "segment": null
+  },
+  "26": {
+    "text": "उस रात, मेरे पैर किसने पकड़े थे?",
+    "reading": "उस रात, मेरे पैर किसने पकड़े थे?",
+    "role": "female",
+    "speed": 0.78,
+    "model": "hf_alpha",
+    "file": "voice\\takes\\hf_alpha-2ce1b06cf7639a.wav",
+    "segment": null
+  }
+}

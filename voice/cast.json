@@ -1,0 +1,14 @@
+{
+  "roles": {"female":"hf_alpha","amma":"hf_beta"},
+  "episodes": {
+    "Part6": {"7":"amma","8":"amma","19":"amma"},
+    "Part3": {"16":"amma","19":"amma","26":"amma"},
+    "Part2": {"2":"amma","24":"amma","25":"amma"},
+    "Part1": {
+      "202":{"role":"amma","line":2,"quote":"पलक मत झपकाना।"},
+      "213":{"role":"amma","line":13,"quote":"भाग!","reading":"बेटा, जल्दी भाग!","speed":1.045,"segment":[1.329,2.1]},
+      "15":"amma",
+      "27":"amma"
+    }
+  }
+}

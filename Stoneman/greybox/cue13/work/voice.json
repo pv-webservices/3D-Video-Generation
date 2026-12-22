@@ -1,0 +1,21 @@
+{
+  "cue": 13,
+  "take": "13-01b36d1355.wav",
+  "seconds": 4,
+  "tempo": 0.94,
+  "gain": 0.1,
+  "speech": [
+    0.08,
+    2.91
+  ],
+  "speechFrames": [
+    2,
+    70
+  ],
+  "pauseFrames": [
+    [
+      27,
+      31
+    ]
+  ]
+}

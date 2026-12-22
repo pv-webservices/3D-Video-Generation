@@ -1,0 +1,30 @@
+{
+  "Part1": {
+    "cues": 4,
+    "timings_checked": 37,
+    "unchanged_other_dialogue": true,
+    "duration_s": 101.0,
+    "peak_dbfs": -2.98
+  },
+  "Part2": {
+    "cues": 3,
+    "timings_checked": 30,
+    "unchanged_other_dialogue": true,
+    "duration_s": 92.0,
+    "peak_dbfs": -3.39
+  },
+  "Part3": {
+    "cues": 3,
+    "timings_checked": 37,
+    "unchanged_other_dialogue": true,
+    "duration_s": 99.0,
+    "peak_dbfs": -3.45
+  },
+  "Part6": {
+    "cues": 3,
+    "timings_checked": 35,
+    "unchanged_other_dialogue": true,
+    "duration_s": 111.0,
+    "peak_dbfs": -3.38
+  }
+}

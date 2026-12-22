@@ -1,0 +1,45 @@
+[Script Info]
+Title: Stoneman | Hindi narration with English captions
+ScriptType: v4.00+
+PlayResX: 720
+PlayResY: 1280
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: English,Arial Black,51,&H0028DAFF,&H0028DAFF,&H00200F18,&H70000000,-1,0,0,0,100,100,0,0,1,4,1,5,24,24,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.00,English,,0,0,0,,{\pos(360,1040)}In 1959,
+Dialogue: 0,0:00:01.00,0:00:01.79,English,,0,0,0,,{\pos(360,1040)}while crossing
+Dialogue: 0,0:00:01.79,0:00:02.75,English,,0,0,0,,{\pos(360,1040)}a ridge in Bihar,
+Dialogue: 0,0:00:02.75,0:00:04.00,English,,0,0,0,,{\pos(360,1040)}Falguni Devi slipped.
+Dialogue: 0,0:00:04.00,0:00:05.50,English,,0,0,0,,{\pos(360,1040)}She was bringing\Nher husband,
+Dialogue: 0,0:00:05.50,0:00:08.00,English,,0,0,0,,{\pos(360,1040)}Dashrath Manjhi,\Nsome water.
+Dialogue: 0,0:00:08.00,0:00:09.67,English,,0,0,0,,{\pos(360,1040)}From their village,\NGehlaur,
+Dialogue: 0,0:00:09.67,0:00:11.04,English,,0,0,0,,{\pos(360,1040)}the road to the hospital
+Dialogue: 0,0:00:11.04,0:00:13.00,English,,0,0,0,,{\pos(360,1040)}wound around the hill.
+Dialogue: 0,0:00:13.00,0:00:14.83,English,,0,0,0,,{\pos(360,1040)}Before they could\Nget her there,
+Dialogue: 0,0:00:14.83,0:00:17.00,English,,0,0,0,,{\pos(360,1040)}Falguni died.
+Dialogue: 0,0:00:17.00,0:00:18.54,English,,0,0,0,,{\pos(360,1040)}Dashrath decided
+Dialogue: 0,0:00:18.54,0:00:21.00,English,,0,0,0,,{\pos(360,1040)}to cut a path straight\Nthrough the hill.
+Dialogue: 0,0:00:21.00,0:00:23.04,English,,0,0,0,,{\pos(360,1040)}To buy a hammer\Nand chisel,
+Dialogue: 0,0:00:23.04,0:00:25.00,English,,0,0,0,,{\pos(360,1040)}he sold his goats.
+Dialogue: 0,0:00:25.00,0:00:26.50,English,,0,0,0,,{\pos(360,1040)}In 1960,
+Dialogue: 0,0:00:26.50,0:00:29.00,English,,0,0,0,,{\pos(360,1040)}Dashrath struck\Nthe first blow.
+Dialogue: 0,0:00:29.00,0:00:32.00,English,,0,0,0,,{\pos(360,1040)}Some villagers\Ncalled him mad.
+Dialogue: 0,0:00:32.00,0:00:33.46,English,,0,0,0,,{\pos(360,1040)}Ten years later,
+Dialogue: 0,0:00:33.46,0:00:37.00,English,,0,0,0,,{\pos(360,1040)}they could see a notch\Nin the ridge.
+Dialogue: 0,0:00:37.00,0:00:38.88,English,,0,0,0,,{\pos(360,1040)}Some who’d mocked him
+Dialogue: 0,0:00:38.88,0:00:41.00,English,,0,0,0,,{\pos(360,1040)}even pitched in.
+Dialogue: 0,0:00:41.00,0:00:43.00,English,,0,0,0,,{\pos(360,1040)}Dashrath kept cutting
+Dialogue: 0,0:00:43.00,0:00:46.00,English,,0,0,0,,{\pos(360,1040)}until the path ran\Nall the way through.
+Dialogue: 0,0:00:46.00,0:00:47.42,English,,0,0,0,,{\pos(360,1040)}In 1982,
+Dialogue: 0,0:00:47.42,0:00:49.00,English,,0,0,0,,{\pos(360,1040)}after twenty-two years,
+Dialogue: 0,0:00:49.00,0:00:51.00,English,,0,0,0,,{\pos(360,1040)}he walked out\Nthe other side.
+Dialogue: 0,0:00:51.00,0:00:52.58,English,,0,0,0,,{\pos(360,1040)}The passage stretched
+Dialogue: 0,0:00:52.58,0:00:55.00,English,,0,0,0,,{\pos(360,1040)}about 110 metres.
+Dialogue: 0,0:00:55.00,0:00:57.33,English,,0,0,0,,{\pos(360,1040)}Now, anyone\Ncarrying water
+Dialogue: 0,0:00:57.33,0:01:00.00,English,,0,0,0,,{\pos(360,1040)}could walk\Nstraight through.

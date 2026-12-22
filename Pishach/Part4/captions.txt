@@ -1,0 +1,53 @@
+1 0 मेरी माँ एक|पिशाचिनी है, / My mother|is a pishach,
+1 .52 और मैं आधा पिशाच हूँ। / and I'm half pishach.
+2 0 पिछली बार मैंने मंदिर|की घंटी बजाई, / Last time I rang|the temple bell,
+2 .57 और पूरा गाँव थम गया। / and the whole|village froze.
+3 0 बस मुखिया नहीं रुका, / But not the chief.
+3 .4 उसके कानों में|मोम भरा था। / His ears were|plugged with wax.
+4 0 और उसका हाथ मेरी|अम्मा की गर्दन पर था। / And his hand was|on Amma's throat.
+5 0 घंटी से दूर हट, / Get away|from the bell,
+5 .42 वरना तेरी माँ|नहीं बचेगी। / or your mother|won't survive.
+6 0 मैं नाना के कंधों से|नीचे उतर आया। / I climbed down from|Grandpa's shoulders.
+7 0 तभी मुखिया ने|अम्मा के गाल पर / Then the chief saw,
+7 .5 आँसू देखा। / on Amma's cheek,|a tear.
+8 0 पिशाच तो रोते नहीं। / Pishachs don't cry.
+9 0 मतलब तेरी माँ|अब भी इंसान है। / So your mother|is still human.
+10 0 अम्मा को अब भी|बचाया जा सकता था! / Amma could|still be saved!
+11 0 तभी मुझे दो|चीज़ें दिखीं। / Then I noticed|two things.
+12 0 मुखिया के कान|का मोम, / The wax in|the chief's ear,
+12 .48 और सीढ़ी पर|जलता दीया। / and a lamp burning|on the steps.
+13 0 मैंने अम्मा का कंगन|नाना को दे दिया। / I gave Grandpa|Amma's bangle.
+14 0 मैं आवाज़ दूँ, तो|घंटी बजा देना। / When I call out,|ring the bell.
+15 0 नाना ने कंगन|ऊपर उठाया, / Grandpa raised|the bangle,
+15 .47 ताकि मुखिया उन्हें|ही देखता रहे। / so the chief would|keep watching him.
+16 0 बजा ले बूढ़े, / Ring it, old man.
+16 .38 मुझे कुछ सुनाई|नहीं देता! / I can't hear a thing!
+17 0 उसे मेरे कदम भी|सुनाई नहीं दिए। / He couldn't hear|my steps either.
+18 0 मैं पहली बार, / For the first time,
+18 .36 चारों हाथ पैरों पर|दौड़ रहा था। / I was running|on all fours.
+19 0 उसे मेरी गंध तक|नहीं आई। / He couldn't|smell me either.
+20 0 अम्मा के खून ने मुझे|छुपा लिया था। / Amma's blood|had hidden me.
+21 0 मैंने जलता दीया उसके|कान के पास कर दिया। / I held the flame|to his ear.
+22 0 एक। / One.
+22 .3334 दो। / Two.
+22 .6667 तीन। / Three.
+23 0 मोम पिघल गया। / The wax melted.
+24 0 मुखिया पलटा, / The chief turned,
+24 .4 और उसने मेरी कलाई|पकड़ ली। / and grabbed|my wrist.
+25 0 नाना, अब बजाओ! / Grandpa, ring it now!
+26 0 दो बार धीरे, / Twice, softly,
+27 0 और तीसरी बार, / and the third time,
+27 .42 अपनी बेटी के लिए! / for his daughter!
+28 0 मुखिया की मुस्कान|वहीं जम गई। / The chief's grin|froze in place.
+29 0 मैंने अम्मा की तरफ|हाथ बढ़ाया, / I reached out|for Amma,
+29 .58 पर मेरा हाथ|रुक गया। / but my hand stopped.
+30 0 मैं इतना बदल|चुका था, / I had changed|so much
+30 .4 कि घंटी ने मुझे|भी रोक दिया। / that the bell|froze me too.
+31 0 और तभी, सूरज|निकलने लगा। / And then the sun|began to rise.
+32 0 घंटी रुकी, तो मुखिया|जाग जाएगा। / If the bell stops,|the chief wakes.
+33 0 घंटी बजती रही, / If it keeps ringing,
+33 .36 तो मैं और अम्मा|धूप में जल जाएँगे। / Amma and I burn|in the sunlight.
+34 0 अब फैसला नाना|के हाथ में था। / Now it was up|to Grandpa.
+35 0 क्या नाना हमें|बचा पाएँगे? / Can Grandpa|save us?
+36 0 भाग पाँच के लिए, फॉलो|और सब्सक्राइब ज़रूर करना। / Follow and subscribe|for Part 5.
+37 0 तब तक, पलक|मत झपकाना। / Until then,|don't blink.

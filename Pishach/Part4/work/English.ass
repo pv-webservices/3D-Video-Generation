@@ -1,0 +1,65 @@
+﻿[Script Info]
+ScriptType: v4.00+
+PlayResX: 720
+PlayResY: 1280
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Story,Arial Black,49,&H001FDDFF,&H00FFFFFF,&H000E0912,&H7A000009,-1,0,0,0,100,100,0,0,1,5,3,2,20,20,212,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.97,Story,,0,0,0,,{\pos(360,1136)\fs49\1c&H1FDDFF&\fad(41,41)}My mother\Nis a pishach,
+Dialogue: 0,0:00:01.97,0:00:03.79,Story,,0,0,0,,{\pos(360,1136)\fs42\1c&H1FDDFF&\fad(41,41)}and I'm half pishach.
+Dialogue: 0,0:00:03.79,0:00:06.52,Story,,0,0,0,,{\pos(360,1136)\fs49\1c&H1FDDFF&\fad(41,41)}Last time I rang\Nthe temple bell,
+Dialogue: 0,0:00:06.52,0:00:08.58,Story,,0,0,0,,{\pos(360,1136)\fs49\1c&H1FDDFF&\fad(41,41)}and the whole\Nvillage froze.
+Dialogue: 0,0:00:08.58,0:00:09.85,Story,,0,0,0,,{\pos(360,1136)\fs49\1c&H1FDDFF&\fad(41,41)}But not the chief.
+Dialogue: 0,0:00:09.85,0:00:11.75,Story,,0,0,0,,{\pos(360,1136)\fs49\1c&H1FDDFF&\fad(41,41)}His ears were\Nplugged with wax.
+Dialogue: 0,0:00:11.75,0:00:14.58,Story,,0,0,0,,{\pos(360,1136)\fs49\1c&H1FDDFF&\fad(41,41)}And his hand was\Non Amma's throat.
+Dialogue: 0,0:00:16.08,0:00:17.59,Story,,0,0,0,,{\pos(360,1136)\fs49\1c&H1FDDFF&\fad(41,41)}Get away\Nfrom the bell,
+Dialogue: 0,0:00:17.59,0:00:19.67,Story,,0,0,0,,{\pos(360,1136)\fs49\1c&H1FDDFF&\fad(41,41)}or your mother\Nwon't survive.
+Dialogue: 0,0:00:19.67,0:00:22.12,Story,,0,0,0,,{\pos(360,1136)\fs44\1c&H1FDDFF&\fad(41,41)}I climbed down from\NGrandpa's shoulders.
+Dialogue: 0,0:00:22.12,0:00:23.52,Story,,0,0,0,,{\pos(360,1136)\fs46\1c&H1FDDFF&\fad(41,41)}Then the chief saw,
+Dialogue: 0,0:00:23.52,0:00:24.92,Story,,0,0,0,,{\pos(360,1136)\fs49\1c&H1FDDFF&\fad(41,41)}on Amma's cheek,\Na tear.
+Dialogue: 0,0:00:24.92,0:00:26.88,Story,,0,0,0,,{\pos(360,1136)\fs46\1c&H1FDDFF&\fad(41,41)}Pishachs don't cry.
+Dialogue: 0,0:00:26.88,0:00:29.58,Story,,0,0,0,,{\pos(360,1136)\fs49\1c&H1FDDFF&\fad(41,41)}So your mother\Nis still human.
+Dialogue: 0,0:00:29.58,0:00:31.92,Story,,0,0,0,,{\pos(360,1136)\fs49\1c&H1FDDFF&\fad(41,41)}Amma could\Nstill be saved!
+Dialogue: 0,0:00:31.92,0:00:33.96,Story,,0,0,0,,{\pos(360,1136)\fs49\1c&H1FDDFF&\fad(41,41)}Then I noticed\Ntwo things.
+Dialogue: 0,0:00:33.96,0:00:35.74,Story,,0,0,0,,{\an8\pos(360,92)\fs49\1c&H1FDDFF&\fad(41,41)}The wax in\Nthe chief's ear,
+Dialogue: 0,0:00:35.74,0:00:37.67,Story,,0,0,0,,{\an8\pos(360,92)\fs49\1c&H1FDDFF&\fad(41,41)}and a lamp burning\Non the steps.
+Dialogue: 0,0:00:37.67,0:00:40.38,Story,,0,0,0,,{\an8\pos(360,92)\fs49\1c&H1FDDFF&\fad(41,41)}I gave Grandpa\NAmma's bangle.
+Dialogue: 0,0:00:40.38,0:00:42.88,Story,,0,0,0,,{\pos(360,1136)\fs49\1c&H1FDDFF&\fad(41,41)}When I call out,\Nring the bell.
+Dialogue: 0,0:00:42.88,0:00:44.72,Story,,0,0,0,,{\pos(360,1136)\fs49\1c&H1FDDFF&\fad(41,41)}Grandpa raised\Nthe bangle,
+Dialogue: 0,0:00:44.72,0:00:46.79,Story,,0,0,0,,{\pos(360,1136)\fs49\1c&H1FDDFF&\fad(41,41)}so the chief would\Nkeep watching him.
+Dialogue: 0,0:00:46.79,0:00:48.11,Story,,0,0,0,,{\pos(360,1136)\fs49\1c&H1FDDFF&\fad(41,41)}Ring it, old man.
+Dialogue: 0,0:00:48.11,0:00:50.25,Story,,0,0,0,,{\pos(360,1136)\fs42\1c&H1FDDFF&\fad(41,41)}I can't hear a thing!
+Dialogue: 0,0:00:50.25,0:00:52.58,Story,,0,0,0,,{\pos(360,1136)\fs49\1c&H1FDDFF&\fad(41,41)}He couldn't hear\Nmy steps either.
+Dialogue: 0,0:00:52.58,0:00:53.74,Story,,0,0,0,,{\pos(360,1136)\fs46\1c&H1FDDFF&\fad(41,41)}For the first time,
+Dialogue: 0,0:00:53.74,0:00:55.79,Story,,0,0,0,,{\pos(360,1136)\fs49\1c&H1FDDFF&\fad(41,41)}I was running\Non all fours.
+Dialogue: 0,0:00:55.79,0:00:58.33,Story,,0,0,0,,{\pos(360,1136)\fs49\1c&H1FDDFF&\fad(41,41)}He couldn't\Nsmell me either.
+Dialogue: 0,0:00:58.33,0:01:00.83,Story,,0,0,0,,{\pos(360,1136)\fs49\1c&H1FDDFF&\fad(41,41)}Amma's blood\Nhad hidden me.
+Dialogue: 0,0:01:00.83,0:01:03.92,Story,,0,0,0,,{\an8\pos(360,92)\fs49\1c&H1FDDFF&\fad(41,41)}I held the flame\Nto his ear.
+Dialogue: 0,0:01:03.92,0:01:04.92,Story,,0,0,0,,{\pos(360,1136)\fs120\1c&H1FDDFF&\fad(41,41)}One.
+Dialogue: 0,0:01:04.92,0:01:05.92,Story,,0,0,0,,{\an8\pos(360,92)\fs120\1c&H1FDDFF&\fad(41,41)}Two.
+Dialogue: 0,0:01:05.92,0:01:06.92,Story,,0,0,0,,{\pos(360,1136)\fs120\1c&H1FDDFF&\fad(41,41)}Three.
+Dialogue: 0,0:01:06.92,0:01:08.79,Story,,0,0,0,,{\an8\pos(360,92)\fs49\1c&H1FDDFF&\fad(41,41)}The wax melted.
+Dialogue: 0,0:01:08.79,0:01:10.42,Story,,0,0,0,,{\pos(360,1136)\fs49\1c&H1FDDFF&\fad(41,41)}The chief turned,
+Dialogue: 0,0:01:10.42,0:01:12.88,Story,,0,0,0,,{\pos(360,1136)\fs49\1c&H1FDDFF&\fad(41,41)}and grabbed\Nmy wrist.
+Dialogue: 0,0:01:12.88,0:01:14.79,Story,,0,0,0,,{\pos(360,1136)\fs42\1c&H1FDDFF&\fad(41,41)}Grandpa, ring it now!
+Dialogue: 0,0:01:14.79,0:01:17.42,Story,,0,0,0,,{\pos(360,1136)\fs49\1c&H1FDDFF&\fad(41,41)}Twice, softly,
+Dialogue: 0,0:01:17.42,0:01:18.69,Story,,0,0,0,,{\pos(360,1136)\fs46\1c&H1FDDFF&\fad(41,41)}and the third time,
+Dialogue: 0,0:01:18.69,0:01:20.46,Story,,0,0,0,,{\pos(360,1136)\fs49\1c&H1FDDFF&\fad(41,41)}for his daughter!
+Dialogue: 0,0:01:20.46,0:01:23.58,Story,,0,0,0,,{\pos(360,1136)\fs49\1c&H1FDDFF&\fad(41,41)}The chief's grin\Nfroze in place.
+Dialogue: 0,0:01:23.58,0:01:26.00,Story,,0,0,0,,{\pos(360,1136)\fs49\1c&H1FDDFF&\fad(41,41)}I reached out\Nfor Amma,
+Dialogue: 0,0:01:26.00,0:01:27.75,Story,,0,0,0,,{\pos(360,1136)\fs44\1c&H1FDDFF&\fad(41,41)}but my hand stopped.
+Dialogue: 0,0:01:27.75,0:01:29.35,Story,,0,0,0,,{\pos(360,1136)\fs49\1c&H1FDDFF&\fad(41,41)}I had changed\Nso much
+Dialogue: 0,0:01:29.35,0:01:31.75,Story,,0,0,0,,{\pos(360,1136)\fs49\1c&H1FDDFF&\fad(41,41)}that the bell\Nfroze me too.
+Dialogue: 0,0:01:31.75,0:01:35.33,Story,,0,0,0,,{\pos(360,1136)\fs49\1c&H1FDDFF&\fad(41,41)}And then the sun\Nbegan to rise.
+Dialogue: 0,0:01:35.33,0:01:37.79,Story,,0,0,0,,{\pos(360,1136)\fs49\1c&H1FDDFF&\fad(41,41)}If the bell stops,\Nthe chief wakes.
+Dialogue: 0,0:01:37.79,0:01:39.29,Story,,0,0,0,,{\pos(360,1136)\fs44\1c&H1FDDFF&\fad(41,41)}If it keeps ringing,
+Dialogue: 0,0:01:39.29,0:01:41.96,Story,,0,0,0,,{\pos(360,1136)\fs49\1c&H1FDDFF&\fad(41,41)}Amma and I burn\Nin the sunlight.
+Dialogue: 0,0:01:41.96,0:01:44.17,Story,,0,0,0,,{\pos(360,1136)\fs49\1c&H1FDDFF&\fad(41,41)}Now it was up\Nto Grandpa.
+Dialogue: 0,0:01:44.17,0:01:47.12,Story,,0,0,0,,{\pos(360,1136)\fs49\1c&H1FDDFF&\fad(41,41)}Can Grandpa\Nsave us?
+Dialogue: 0,0:01:47.12,0:01:51.58,Story,,0,0,0,,{\pos(360,1136)\fs44\1c&H1FDDFF&\fad(41,41)}Follow and subscribe\Nfor Part 5.
+Dialogue: 0,0:01:51.58,0:01:54.13,Story,,0,0,0,,{\pos(360,1136)\fs49\1c&H1FDDFF&\fad(41,41)}Until then,\Ndon't blink.

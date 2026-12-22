@@ -1,0 +1,42 @@
+[
+  {
+    "cue": 202,
+    "text": "पलक मत झपकाना।",
+    "role": "amma",
+    "voice": "hf_beta",
+    "take": "hf_beta-3806a9184ecb0b.wav",
+    "start": 6.551,
+    "end": 7.79,
+    "tempo": 1.2313
+  },
+  {
+    "cue": 213,
+    "text": "भाग!",
+    "role": "amma",
+    "voice": "hf_beta",
+    "take": "hf_beta-a2e3702085938a.wav",
+    "start": 44.931,
+    "end": 45.465,
+    "tempo": 0.966
+  },
+  {
+    "cue": 15,
+    "text": "मंदिर तक मत रुकना!",
+    "role": "amma",
+    "voice": "hf_beta",
+    "take": "hf_beta-8b786100223746.wav",
+    "start": 49.478,
+    "end": 50.805,
+    "tempo": 1.2536
+  },
+  {
+    "cue": 27,
+    "text": "बेटा, भूख लगी है ना?",
+    "role": "amma",
+    "voice": "hf_beta",
+    "take": "hf_beta-589e85c96c8ab1.wav",
+    "start": 89.288,
+    "end": 90.763,
+    "tempo": 1.115
+  }
+]

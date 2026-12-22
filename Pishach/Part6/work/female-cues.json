@@ -1,0 +1,32 @@
+[
+  {
+    "cue": 7,
+    "text": "दरवाज़ा मैंने खोला था।",
+    "role": "amma",
+    "voice": "hf_beta",
+    "take": "hf_beta-e23ab538246053.wav",
+    "start": 21.903,
+    "end": 23.349,
+    "tempo": 1.2627
+  },
+  {
+    "cue": 8,
+    "text": "क्योंकि बाहर तेरे पापा थे।",
+    "role": "amma",
+    "voice": "hf_beta",
+    "take": "hf_beta-96cc8b6d5920a6.wav",
+    "start": 23.528,
+    "end": 25.155,
+    "tempo": 1.1773
+  },
+  {
+    "cue": 19,
+    "text": "बाबूजी, फिर उनका क्या हुआ?",
+    "role": "amma",
+    "voice": "hf_beta",
+    "take": "hf_beta-d45d82e77bc76c.wav",
+    "start": 55.237,
+    "end": 57.535,
+    "tempo": 0.8155
+  }
+]

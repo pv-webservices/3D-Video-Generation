@@ -1,0 +1,12 @@
+[
+  {
+    "cue": 8,
+    "text": "मुझे दरवाज़ा खोलने में दस साल लग गए।",
+    "role": "amma",
+    "voice": "hf_beta",
+    "take": "hf_beta-a77234d22d0ade.wav",
+    "start": 27.653,
+    "end": 30.186,
+    "tempo": 1.0786
+  }
+]

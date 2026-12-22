@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Caramelo • Shot editor</title><link rel="icon" href="data:,">
+<link rel="stylesheet" href="./style.css">
+<script type="importmap">{"imports":{"three":"/vendor/build/three.module.js","three/addons/":"/vendor/examples/jsm/"}}</script>
+</head><body>
+<header><div class="brand"><svg viewBox="0 0 44 44" width="40" height="40" aria-hidden="true"><rect width="44" height="44" rx="12" fill="#f8b765"/><path d="M9 34Q8 23 19 14L18 6L25 12L31 8L30 16L37 26L34 31L30 32L21 26L19 34Z" fill="#252928"/><circle cx="27" cy="19" r="1.5" fill="#ffe3b5"/></svg>
+<div><h1>Caramelo</h1><span>Rescue in Canoas</span></div></div><div class="actions">
+<button id="load">Import shots</button><input type="file" id="file" accept=".json" hidden>
+<button id="save">Save shots</button><a href="preview/Caramelo.mp4" download>Download MP4 ↓</a></div></header>
+<main>
+<nav aria-label="All shots"><div class="bar"><h2>Shot list</h2><span>26 shots</span></div><div id="shots"></div></nav>
+<section class="stage" aria-label="Scene preview">
+<div class="preview"><canvas id="picture" width="720" height="1280" aria-label="Silent 3D animation of Caramelo's rescue"></canvas><span id="status" role="status">Loading scene…</span></div>
+<div class="controls">
+<div class="row"><b id="scene"></b><span id="frame"></span></div>
+<input type="range" min="0" max="1039" value="0" step="1" aria-label="Frame" id="timeline">
+<div class="row"><time id="elapsed"></time><div class="transport">
+<button id="previous" title="Previous shot" aria-label="Previous shot">❮</button><button id="play" aria-label="Play" title="Play or pause (Space)">▶</button><button id="next" title="Next shot" aria-label="Next shot">❯</button>
+</div><select id="speed" aria-label="Playback speed"><option value="0.25">0.25×</option><option value="0.5">0.5×</option><option value="1" selected>1×</option></select></div>
+</div></section>
+<aside><div class="bar"><h2>Camera</h2><button id="reset">Reset shot</button></div>
+<div class="pad"><div id="range"></div><p id="note"></p>
+<label class="row" for="lens">Focal length <output id="mm"></output></label><input id="lens" type="range" min="15" max="100" step="1">
+<div class="tabs"><button id="start" aria-pressed="true">Start</button><button id="end" aria-pressed="false">End</button></div>
+<div id="coords"></div>
+<p class="hint" id="mode"></p>
+<button id="loop" aria-pressed="false">Loop this shot</button>
+</div>
+<div class="checks"><h2>Check frames</h2>
+<button data-goto="0">Opening <span>0000</span></button>
+<button data-goto="120">Levee breach <span>0120</span></button>
+<button data-goto="369">Rescue crew <span>0369</span></button>
+</div></aside>
+</main>
+<script type="module" src="./editor.js"></script>
+</body></html>

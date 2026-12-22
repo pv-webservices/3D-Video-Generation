@@ -1,0 +1,65 @@
+﻿[Script Info]
+ScriptType: v4.00+
+PlayResX: 720
+PlayResY: 1280
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Story,Arial Black,49,&H001FDDFF,&H00FFFFFF,&H000E0912,&H7A000009,-1,0,0,0,100,100,0,0,1,5,3,2,20,20,212,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.43,Story,,0,0,0,,{\pos(360,1150)\fs49\1c&H1FDDFF&\fad(41,41)}That night, for\Nthe first time,
+Dialogue: 0,0:00:01.43,0:00:03.70,Story,,0,0,0,,{\pos(360,1096)\fs49\1c&H1FDDFF&\fad(41,41)}I was afraid\Nof Amma’s roti.
+Dialogue: 0,0:00:03.70,0:00:05.60,Story,,0,0,0,,{\pos(360,1150)\fs49\1c&H1FDDFF&\fad(41,41)}Hungry, son?
+Dialogue: 0,0:00:05.60,0:00:06.96,Story,,0,0,0,,{\pos(360,1096)\fs49\1c&H1FDDFF&\fad(41,41)}I started down\Nthe steps.
+Dialogue: 0,0:00:06.96,0:00:09.45,Story,,0,0,0,,{\pos(360,1150)\fs49\1c&H1FDDFF&\fad(41,41)}The priest\Ngrabbed my wrist.
+Dialogue: 0,0:00:09.45,0:00:10.71,Story,,0,0,0,,{\pos(360,1096)\fs49\1c&H1FDDFF&\fad(41,41)}Don’t go down!
+Dialogue: 0,0:00:10.71,0:00:12.65,Story,,0,0,0,,{\pos(360,1096)\fs49\1c&H1FDDFF&\fad(41,41)}She can’t enter\Nthe temple.
+Dialogue: 0,0:00:12.65,0:00:14.46,Story,,0,0,0,,{\pos(360,1096)\fs49\1c&H1FDDFF&\fad(41,41)}I asked, “If your\Ndaughter was eaten
+Dialogue: 0,0:00:14.46,0:00:16.35,Story,,0,0,0,,{\pos(360,1096)\fs49\1c&H1FDDFF&\fad(41,41)}by a demon,
+Dialogue: 0,0:00:16.35,0:00:18.02,Story,,0,0,0,,{\pos(360,1150)\fs49\1c&H1FDDFF&\fad(41,41)}how did Amma
+Dialogue: 0,0:00:18.02,0:00:19.12,Story,,0,0,0,,{\pos(360,1096)\fs49\1c&H1FDDFF&\fad(41,41)}get her bangle?”
+Dialogue: 0,0:00:19.12,0:00:21.20,Story,,0,0,0,,{\pos(360,1096)\fs49\1c&H1FDDFF&\fad(41,41)}The priest’s eyes\Nfilled with tears.
+Dialogue: 0,0:00:21.20,0:00:23.35,Story,,0,0,0,,{\an8\pos(360,65)\fs49\1c&H1FDDFF&\fad(41,41)}I lied to you.
+Dialogue: 0,0:00:23.35,0:00:24.74,Story,,0,0,0,,{\pos(360,1096)\fs49\1c&H1FDDFF&\fad(41,41)}Ten years ago,
+Dialogue: 0,0:00:24.74,0:00:27.37,Story,,0,0,0,,{\pos(360,1096)\fs49\1c&H1FDDFF&\fad(41,41)}demons attacked\Nour village.
+Dialogue: 0,0:00:27.37,0:00:30.12,Story,,0,0,0,,{\pos(360,1150)\fs49\1c&H1FDDFF&\fad(41,41)}My daughter ran,\Nholding her baby.
+Dialogue: 0,0:00:30.12,0:00:32.47,Story,,0,0,0,,{\pos(360,1150)\fs49\1c&H1FDDFF&\fad(41,41)}She stopped\Nto protect him.
+Dialogue: 0,0:00:32.47,0:00:35.27,Story,,0,0,0,,{\an8\pos(360,144)\fs49\1c&H1FDDFF&\fad(41,41)}They turned her\Ninto one of them.
+Dialogue: 0,0:00:35.27,0:00:36.61,Story,,0,0,0,,{\an8\pos(360,144)\fs49\1c&H1FDDFF&\fad(41,41)}And the baby…
+Dialogue: 0,0:00:36.61,0:00:38.28,Story,,0,0,0,,{\pos(360,1096)\fs46\1c&H1FDDFF&\fad(41,41)}We never found him.
+Dialogue: 0,0:00:38.28,0:00:39.97,Story,,0,0,0,,{\pos(360,1150)\fs49\1c&H1FDDFF&\fad(41,41)}My hands trembled.
+Dialogue: 0,0:00:39.97,0:00:41.93,Story,,0,0,0,,{\pos(360,1096)\fs49\1c&H1FDDFF&\fad(41,41)}I was that baby.
+Dialogue: 0,0:00:41.93,0:00:43.89,Story,,0,0,0,,{\pos(360,1096)\fs49\1c&H1FDDFF&\fad(41,41)}Amma was\Nmy own mother.
+Dialogue: 0,0:00:43.89,0:00:45.66,Story,,0,0,0,,{\pos(360,1096)\fs49\1c&H1FDDFF&\fad(41,41)}And he was\Nmy grandfather.
+Dialogue: 0,0:00:45.66,0:00:47.02,Story,,0,0,0,,{\pos(360,1096)\fs49\1c&H1FDDFF&\fad(41,41)}Then I remembered.
+Dialogue: 0,0:00:47.02,0:00:48.66,Story,,0,0,0,,{\pos(360,1096)\fs49\1c&H1FDDFF&\fad(41,41)}When Amma kneaded\Nthe dough,
+Dialogue: 0,0:00:48.66,0:00:50.42,Story,,0,0,0,,{\pos(360,1096)\fs49\1c&H1FDDFF&\fad(41,41)}she always\Nsent me outside.
+Dialogue: 0,0:00:50.42,0:00:51.83,Story,,0,0,0,,{\pos(360,1150)\fs49\1c&H1FDDFF&\fad(41,41)}For ten years,
+Dialogue: 0,0:00:51.83,0:00:53.81,Story,,0,0,0,,{\pos(360,1150)\fs49\1c&H1FDDFF&\fad(41,41)}she’d been adding\Nher own blood
+Dialogue: 0,0:00:53.81,0:00:54.93,Story,,0,0,0,,{\pos(360,1150)\fs49\1c&H1FDDFF&\fad(41,41)}to my roti.
+Dialogue: 0,0:00:54.93,0:00:56.13,Story,,0,0,0,,{\pos(360,1096)\fs49\1c&H1FDDFF&\fad(41,41)}So I’d smell
+Dialogue: 0,0:00:56.13,0:00:57.86,Story,,0,0,0,,{\pos(360,1096)\fs49\1c&H1FDDFF&\fad(41,41)}like the demons.
+Dialogue: 0,0:00:57.86,0:00:59.22,Story,,0,0,0,,{\an8\pos(360,144)\fs49\1c&H1FDDFF&\fad(41,41)}My scent changed.
+Dialogue: 0,0:00:59.22,0:01:00.72,Story,,0,0,0,,{\pos(360,1096)\fs49\1c&H1FDDFF&\fad(41,41)}So did I.
+Dialogue: 0,0:01:00.72,0:01:02.18,Story,,0,0,0,,{\pos(360,1096)\fs49\1c&H1FDDFF&\fad(41,41)}I touched\Nmy eyelids.
+Dialogue: 0,0:01:02.18,0:01:03.96,Story,,0,0,0,,{\pos(360,1096)\fs46\1c&H1FDDFF&\fad(41,41)}They wouldn’t move.
+Dialogue: 0,0:01:03.96,0:01:05.06,Story,,0,0,0,,{\pos(360,1096)\fs49\1c&H1FDDFF&\fad(41,41)}Grandpa shouted,
+Dialogue: 0,0:01:05.06,0:01:06.58,Story,,0,0,0,,{\pos(360,1096)\fs49\1c&H1FDDFF&\fad(41,41)}Until sunrise,
+Dialogue: 0,0:01:06.58,0:01:07.75,Story,,0,0,0,,{\pos(360,1150)\fs49\1c&H1FDDFF&\fad(41,41)}keep ringing\Nthe bell!
+Dialogue: 0,0:01:07.75,0:01:09.11,Story,,0,0,0,,{\pos(360,1160)\fs49\1c&H1FDDFF&\fad(41,41)}Or you’ll turn
+Dialogue: 0,0:01:09.11,0:01:10.98,Story,,0,0,0,,{\pos(360,1096)\fs49\1c&H1FDDFF&\fad(41,41)}into a demon!
+Dialogue: 0,0:01:10.98,0:01:13.12,Story,,0,0,0,,{\pos(360,1096)\fs49\1c&H1FDDFF&\fad(41,41)}Amma was crying\Ndown below.
+Dialogue: 0,0:01:13.12,0:01:14.83,Story,,0,0,0,,{\pos(360,1096)\fs44\1c&H1FDDFF&\fad(41,41)}Son, the morning sun
+Dialogue: 0,0:01:14.83,0:01:16.38,Story,,0,0,0,,{\pos(360,1096)\fs49\1c&H1FDDFF&\fad(41,41)}will burn you.
+Dialogue: 0,0:01:16.38,0:01:18.27,Story,,0,0,0,,{\pos(360,1150)\fs49\1c&H1FDDFF&\fad(41,41)}Come to me.
+Dialogue: 0,0:01:18.27,0:01:19.95,Story,,0,0,0,,{\pos(360,1150)\fs49\1c&H1FDDFF&\fad(41,41)}One hand held\Nthe rope.
+Dialogue: 0,0:01:19.95,0:01:21.95,Story,,0,0,0,,{\an8\pos(360,144)\fs49\1c&H1FDDFF&\fad(41,41)}The other reached\Nfor Amma.
+Dialogue: 0,0:01:21.95,0:01:24.52,Story,,0,0,0,,{\an8\pos(360,144)\fs49\1c&H1FDDFF&\fad(41,41)}Then I heard\Na sound.
+Dialogue: 0,0:01:24.52,0:01:25.61,Story,,0,0,0,,{\pos(360,1150)\fs49\1c&H1FDDFF&\fad(41,41)}The bell rope
+Dialogue: 0,0:01:25.61,0:01:26.86,Story,,0,0,0,,{\an8\pos(360,144)\fs49\1c&H1FDDFF&\fad(41,41)}had snapped.
+Dialogue: 0,0:01:26.86,0:01:28.80,Story,,0,0,0,,{\pos(360,1096)\fs46\1c&H1FDDFF&\fad(41,41)}Who do I go to now?
+Dialogue: 0,0:01:28.80,0:01:29.79,Story,,0,0,0,,{\pos(360,1150)\fs49\1c&H1FDDFF&\fad(41,41)}My mother…
+Dialogue: 0,0:01:29.79,0:01:31.27,Story,,0,0,0,,{\pos(360,1096)\fs49\1c&H1FDDFF&\fad(41,41)}or my grandfather?

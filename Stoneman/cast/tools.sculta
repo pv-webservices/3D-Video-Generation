@@ -1,0 +1,6 @@
+units("m")
+hammerhead = box(0.055,0.062,0.172) | bevel(all,0.008) | color(0.22,0.25,0.34)
+handle = cyl(0.017,0.37,segs=20) | bevel(all,0.002) | color(0.56,0.29,0.16)
+chisel = cyl(0.014,0.213,segs=10) | bevel(all,0.002) | color(0.36,0.42,0.51)
+bangle = torus(0.034,0.003,segs=40,rings=8) | color(0.94,0.64,0.18)
+hoop = torus(0.012,0.002,segs=32,rings=8) | color(0.97,0.68,0.19)

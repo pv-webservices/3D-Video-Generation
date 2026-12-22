@@ -1,0 +1,32 @@
+[
+  {
+    "cue": 16,
+    "text": "रुक जा बेटा!",
+    "role": "amma",
+    "voice": "hf_beta",
+    "take": "hf_beta-da5a4019a89560.wav",
+    "start": 40.41,
+    "end": 41.264,
+    "tempo": 1.4571
+  },
+  {
+    "cue": 19,
+    "text": "तेरे हाथ में क्या है?",
+    "role": "amma",
+    "voice": "hf_beta",
+    "take": "hf_beta-27905cd10acda5.wav",
+    "start": 47.205,
+    "end": 48.505,
+    "tempo": 1.1319
+  },
+  {
+    "cue": 26,
+    "text": "तो फिर दौड़, और अपनी माँ को बचा ले!",
+    "role": "amma",
+    "voice": "hf_beta",
+    "take": "hf_beta-6e8dcbc1e5c6cb.wav",
+    "start": 65.295,
+    "end": 67.743,
+    "tempo": 0.9469
+  }
+]

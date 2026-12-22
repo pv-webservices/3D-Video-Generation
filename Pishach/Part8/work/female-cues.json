@@ -1,0 +1,12 @@
+[
+  {
+    "cue": 35,
+    "text": "बाबूजी, अब आप सो जाइए।",
+    "role": "amma",
+    "voice": "hf_beta",
+    "take": "hf_beta-173c115d760e1a.wav",
+    "start": 131.987,
+    "end": 133.853,
+    "tempo": 0.9603
+  }
+]

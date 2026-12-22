@@ -1,0 +1,72 @@
+﻿[Script Info]
+ScriptType: v4.00+
+PlayResX: 720
+PlayResY: 1280
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Story,Nirmala UI,65,&H001FDDFF,&H00FFFFFF,&H000E0912,&H7A000009,-1,0,0,0,100,100,0,0,1,5,3,2,20,20,212,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.12,0:00:14.58,Story,,0,0,0,,{\an8\pos(360,62)\fs50\bord4\1c&HDBF3FF&\fad(120,120)}पिछले भाग में
+Dialogue: 1,0:00:14.58,0:00:16.08,Story,,0,0,0,,{\an5\pos(360,880)\fs66\bord5\1c&HDBF3FF&\fscx165\fscy165\t(0,110,\fscx96\fscy96)\t(110,190,\fscx100\fscy100)\fad(0,120)}भाग ४
+Dialogue: 1,0:00:14.70,0:00:16.08,Story,,0,0,0,,{\an5\pos(360,995)\fs100\bord7\1c&H1FDDFF&\fscx165\fscy165\t(0,110,\fscx96\fscy96)\t(110,190,\fscx100\fscy100)\fad(0,120)}पिशाच रोते नहीं
+Dialogue: 1,0:01:47.18,0:01:51.58,Story,,0,0,0,,{\an5\pos(360,800)\fs92\bord6\1c&H1FDDFF&\fscx165\fscy165\t(0,110,\fscx96\fscy96)\t(110,190,\fscx100\fscy100)\fad(0,120)}भाग ५ के लिए
+Dialogue: 2,0:01:48.02,0:01:51.58,Story,,0,0,0,,{\an5\pos(188,925)\p1\1c&H1FB4FF&\shad0\3c&HFFFFFF&\bord3\t(1159,1249,\bord9)\t(1249,1579,\bord4)\fscx40\fscy40\t(0,140,\fscx106\fscy106)\t(140,220,\fscx100\fscy100)\t(1159,1229,\fscx88\fscy88)\t(1229,1349,\fscx107\fscy107)\t(1349,1429,\fscx100\fscy100)\fad(60,120)}m 52 0 l 248 0 b 277 0 300 23 300 52 l 300 52 b 300 81 277 104 248 104 l 52 104 b 23 104 0 81 0 52 l 0 52 b 0 23 23 0 52 0
+Dialogue: 3,0:01:48.02,0:01:51.58,Story,,0,0,0,,{\an5\pos(188,923)\fs50\1c&H1A0E12&\bord0\shad0\fscx40\fscy40\t(0,140,\fscx106\fscy106)\t(140,220,\fscx100\fscy100)\t(1159,1229,\fscx88\fscy88)\t(1229,1349,\fscx107\fscy107)\t(1349,1429,\fscx100\fscy100)\fad(60,120)}FOLLOW
+Dialogue: 2,0:01:48.37,0:01:51.58,Story,,0,0,0,,{\an5\pos(526,925)\p1\1c&H2A22E0&\shad0\3c&HFFFFFF&\bord3\t(1961,2051,\bord9)\t(2051,2381,\bord4)\fscx40\fscy40\t(0,140,\fscx106\fscy106)\t(140,220,\fscx100\fscy100)\t(1961,2031,\fscx88\fscy88)\t(2031,2151,\fscx107\fscy107)\t(2151,2231,\fscx100\fscy100)\fad(60,120)}m 52 0 l 288 0 b 317 0 340 23 340 52 l 340 52 b 340 81 317 104 288 104 l 52 104 b 23 104 0 81 0 52 l 0 52 b 0 23 23 0 52 0
+Dialogue: 3,0:01:48.37,0:01:51.58,Story,,0,0,0,,{\an5\pos(526,923)\fs50\1c&HFFFFFF&\bord0\shad0\fscx40\fscy40\t(0,140,\fscx106\fscy106)\t(140,220,\fscx100\fscy100)\t(1961,2031,\fscx88\fscy88)\t(2031,2151,\fscx107\fscy107)\t(2151,2231,\fscx100\fscy100)\fad(60,120)}SUBSCRIBE
+Dialogue: 0,0:00:00.00,0:00:01.97,Story,,0,0,0,,{\pos(360,1136)\fs65\1c&HDBF3FF&\fad(41,41)}मेरी माँ एक\Nपिशाचिनी है,
+Dialogue: 0,0:00:01.97,0:00:03.79,Story,,0,0,0,,{\pos(360,1136)\fs55\1c&H1FDDFF&\fad(41,41)}और मैं आधा पिशाच हूँ।
+Dialogue: 0,0:00:03.79,0:00:06.52,Story,,0,0,0,,{\pos(360,1136)\fs55\1c&HDBF3FF&\fad(41,41)}पिछली बार मैंने मंदिर\Nकी घंटी बजाई,
+Dialogue: 0,0:00:06.52,0:00:08.58,Story,,0,0,0,,{\pos(360,1136)\fs58\1c&HDBF3FF&\fad(41,41)}और पूरा गाँव थम गया।
+Dialogue: 0,0:00:08.58,0:00:09.85,Story,,0,0,0,,{\pos(360,1136)\fs58\1c&HDBF3FF&\fad(41,41)}बस मुखिया नहीं रुका,
+Dialogue: 0,0:00:09.85,0:00:11.75,Story,,0,0,0,,{\pos(360,1136)\fs65\1c&H1FDDFF&\fad(41,41)}उसके कानों में\Nमोम भरा था।
+Dialogue: 0,0:00:11.75,0:00:14.58,Story,,0,0,0,,{\pos(360,1136)\fs55\1c&HDBF3FF&\fad(41,41)}और उसका हाथ मेरी\Nअम्मा की गर्दन पर था।
+Dialogue: 0,0:00:16.08,0:00:17.59,Story,,0,0,0,,{\pos(360,1136)\fs65\1c&H1FDDFF&\fad(41,41)}घंटी से दूर हट,
+Dialogue: 0,0:00:17.59,0:00:19.67,Story,,0,0,0,,{\pos(360,1136)\fs65\1c&H1FDDFF&\fad(41,41)}वरना तेरी माँ\Nनहीं बचेगी।
+Dialogue: 0,0:00:19.67,0:00:22.12,Story,,0,0,0,,{\pos(360,1136)\fs58\1c&HDBF3FF&\fad(41,41)}मैं नाना के कंधों से\Nनीचे उतर आया।
+Dialogue: 0,0:00:22.12,0:00:23.52,Story,,0,0,0,,{\pos(360,1136)\fs65\1c&HDBF3FF&\fad(41,41)}तभी मुखिया ने\Nअम्मा के गाल पर
+Dialogue: 0,0:00:23.52,0:00:24.92,Story,,0,0,0,,{\pos(360,1136)\fs65\1c&H1FDDFF&\fad(41,41)}आँसू देखा।
+Dialogue: 0,0:00:24.92,0:00:26.88,Story,,0,0,0,,{\pos(360,1136)\fs61\1c&H1FDDFF&\fad(41,41)}पिशाच तो रोते नहीं।
+Dialogue: 0,0:00:26.88,0:00:29.58,Story,,0,0,0,,{\pos(360,1136)\fs65\1c&H1FDDFF&\fad(41,41)}मतलब तेरी माँ\Nअब भी इंसान है।
+Dialogue: 0,0:00:29.58,0:00:31.92,Story,,0,0,0,,{\pos(360,1136)\fs65\1c&H1FDDFF&\fad(41,41)}अम्मा को अब भी\Nबचाया जा सकता था!
+Dialogue: 0,0:00:31.92,0:00:33.96,Story,,0,0,0,,{\pos(360,1136)\fs65\1c&HDBF3FF&\fad(41,41)}तभी मुझे दो\Nचीज़ें दिखीं।
+Dialogue: 0,0:00:33.96,0:00:35.74,Story,,0,0,0,,{\an8\pos(360,92)\fs65\1c&HDBF3FF&\fad(41,41)}मुखिया के कान\Nका मोम,
+Dialogue: 0,0:00:35.74,0:00:37.67,Story,,0,0,0,,{\an8\pos(360,92)\fs65\1c&H1FDDFF&\fad(41,41)}और सीढ़ी पर\Nजलता दीया।
+Dialogue: 0,0:00:37.67,0:00:40.38,Story,,0,0,0,,{\an8\pos(360,92)\fs61\1c&HDBF3FF&\fad(41,41)}मैंने अम्मा का कंगन\Nनाना को दे दिया।
+Dialogue: 0,0:00:40.38,0:00:42.88,Story,,0,0,0,,{\pos(360,1136)\fs65\1c&H1FDDFF&\fad(41,41)}मैं आवाज़ दूँ, तो\Nघंटी बजा देना।
+Dialogue: 0,0:00:42.88,0:00:44.72,Story,,0,0,0,,{\pos(360,1136)\fs65\1c&HDBF3FF&\fad(41,41)}नाना ने कंगन\Nऊपर उठाया,
+Dialogue: 0,0:00:44.72,0:00:46.79,Story,,0,0,0,,{\pos(360,1136)\fs65\1c&HDBF3FF&\fad(41,41)}ताकि मुखिया उन्हें\Nही देखता रहे।
+Dialogue: 0,0:00:46.79,0:00:48.11,Story,,0,0,0,,{\pos(360,1136)\fs65\1c&H1FDDFF&\fad(41,41)}बजा ले बूढ़े,
+Dialogue: 0,0:00:48.11,0:00:50.25,Story,,0,0,0,,{\pos(360,1136)\fs65\1c&H1FDDFF&\fad(41,41)}मुझे कुछ सुनाई\Nनहीं देता!
+Dialogue: 0,0:00:50.25,0:00:52.58,Story,,0,0,0,,{\pos(360,1136)\fs65\1c&HDBF3FF&\fad(41,41)}उसे मेरे कदम भी\Nसुनाई नहीं दिए।
+Dialogue: 0,0:00:52.58,0:00:53.74,Story,,0,0,0,,{\pos(360,1136)\fs65\1c&HDBF3FF&\fad(41,41)}मैं पहली बार,
+Dialogue: 0,0:00:53.74,0:00:55.79,Story,,0,0,0,,{\pos(360,1136)\fs65\1c&H1FDDFF&\fad(41,41)}चारों हाथ पैरों पर\Nदौड़ रहा था।
+Dialogue: 0,0:00:55.79,0:00:58.33,Story,,0,0,0,,{\pos(360,1136)\fs65\1c&HDBF3FF&\fad(41,41)}उसे मेरी गंध तक\Nनहीं आई।
+Dialogue: 0,0:00:58.33,0:01:00.83,Story,,0,0,0,,{\pos(360,1136)\fs58\1c&H1FDDFF&\fad(41,41)}अम्मा के खून ने मुझे\Nछुपा लिया था।
+Dialogue: 0,0:01:00.83,0:01:03.92,Story,,0,0,0,,{\an8\pos(360,92)\fs58\1c&HDBF3FF&\fad(41,41)}मैंने जलता दीया उसके\Nकान के पास कर दिया।
+Dialogue: 0,0:01:03.92,0:01:04.92,Story,,0,0,0,,{\pos(360,1136)\fs120\1c&H1FDDFF&\fad(41,41)}एक।
+Dialogue: 0,0:01:04.92,0:01:05.92,Story,,0,0,0,,{\an8\pos(360,92)\fs120\1c&H1FDDFF&\fad(41,41)}दो।
+Dialogue: 0,0:01:05.92,0:01:06.92,Story,,0,0,0,,{\pos(360,1136)\fs120\1c&H1FDDFF&\fad(41,41)}तीन।
+Dialogue: 0,0:01:06.92,0:01:08.79,Story,,0,0,0,,{\an8\pos(360,92)\fs65\1c&H1FDDFF&\fad(41,41)}मोम पिघल गया।
+Dialogue: 0,0:01:08.79,0:01:10.42,Story,,0,0,0,,{\pos(360,1136)\fs65\1c&HDBF3FF&\fad(41,41)}मुखिया पलटा,
+Dialogue: 0,0:01:10.42,0:01:12.88,Story,,0,0,0,,{\pos(360,1136)\fs65\1c&HDBF3FF&\fad(41,41)}और उसने मेरी कलाई\Nपकड़ ली।
+Dialogue: 0,0:01:12.88,0:01:14.79,Story,,0,0,0,,{\pos(360,1136)\fs65\1c&H1FDDFF&\fad(41,41)}नाना, अब बजाओ!
+Dialogue: 0,0:01:14.79,0:01:17.42,Story,,0,0,0,,{\pos(360,1136)\fs65\1c&HDBF3FF&\fad(41,41)}दो बार धीरे,
+Dialogue: 0,0:01:17.42,0:01:18.69,Story,,0,0,0,,{\pos(360,1136)\fs65\1c&HDBF3FF&\fad(41,41)}और तीसरी बार,
+Dialogue: 0,0:01:18.69,0:01:20.46,Story,,0,0,0,,{\pos(360,1136)\fs65\1c&H1FDDFF&\fad(41,41)}अपनी बेटी के लिए!
+Dialogue: 0,0:01:20.46,0:01:23.58,Story,,0,0,0,,{\pos(360,1136)\fs65\1c&HDBF3FF&\fad(41,41)}मुखिया की मुस्कान\Nवहीं जम गई।
+Dialogue: 0,0:01:23.58,0:01:26.00,Story,,0,0,0,,{\pos(360,1136)\fs65\1c&HDBF3FF&\fad(41,41)}मैंने अम्मा की तरफ\Nहाथ बढ़ाया,
+Dialogue: 0,0:01:26.00,0:01:27.75,Story,,0,0,0,,{\pos(360,1136)\fs65\1c&H1FDDFF&\fad(41,41)}पर मेरा हाथ\Nरुक गया।
+Dialogue: 0,0:01:27.75,0:01:29.35,Story,,0,0,0,,{\pos(360,1136)\fs65\1c&HDBF3FF&\fad(41,41)}मैं इतना बदल\Nचुका था,
+Dialogue: 0,0:01:29.35,0:01:31.75,Story,,0,0,0,,{\pos(360,1136)\fs65\1c&H1FDDFF&\fad(41,41)}कि घंटी ने मुझे\Nभी रोक दिया।
+Dialogue: 0,0:01:31.75,0:01:35.33,Story,,0,0,0,,{\pos(360,1136)\fs65\1c&HDBF3FF&\fad(41,41)}और तभी, सूरज\Nनिकलने लगा।
+Dialogue: 0,0:01:35.33,0:01:37.79,Story,,0,0,0,,{\pos(360,1136)\fs58\1c&HDBF3FF&\fad(41,41)}घंटी रुकी, तो मुखिया\Nजाग जाएगा।
+Dialogue: 0,0:01:37.79,0:01:39.29,Story,,0,0,0,,{\pos(360,1136)\fs65\1c&HDBF3FF&\fad(41,41)}घंटी बजती रही,
+Dialogue: 0,0:01:39.29,0:01:41.96,Story,,0,0,0,,{\pos(360,1136)\fs65\1c&H1FDDFF&\fad(41,41)}तो मैं और अम्मा\Nधूप में जल जाएँगे।
+Dialogue: 0,0:01:41.96,0:01:44.17,Story,,0,0,0,,{\pos(360,1136)\fs65\1c&HDBF3FF&\fad(41,41)}अब फैसला नाना\Nके हाथ में था।
+Dialogue: 0,0:01:44.17,0:01:47.12,Story,,0,0,0,,{\pos(360,1136)\fs65\1c&H1FDDFF&\fad(41,41)}क्या नाना हमें\Nबचा पाएँगे?
+Dialogue: 0,0:01:51.58,0:01:54.13,Story,,0,0,0,,{\pos(360,1136)\fs65\1c&H1FDDFF&\fad(41,41)}तब तक, पलक\Nमत झपकाना।

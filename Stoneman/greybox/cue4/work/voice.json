@@ -1,0 +1,16 @@
+{
+  "cue": 4,
+  "take": "04-a734de9f9c.wav",
+  "seconds": 4,
+  "tempo": 0.98,
+  "gain": -0.7,
+  "speech": [
+    0.1,
+    3.21
+  ],
+  "speechFrames": [
+    2,
+    77
+  ],
+  "pauseFrames": []
+}

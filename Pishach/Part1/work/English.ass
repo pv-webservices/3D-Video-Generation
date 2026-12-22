@@ -1,0 +1,65 @@
+﻿[Script Info]
+ScriptType: v4.00+
+PlayResX: 720
+PlayResY: 1280
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Story,Arial Black,49,&H001FDDFF,&H00FFFFFF,&H000E0912,&H7A000009,-1,0,0,0,100,100,0,0,1,5,3,2,20,20,212,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:02.13,Story,,0,0,0,,{\pos(360,1086)\fs49\1c&H1FDDFF&\fad(41,41)}Everyone had meat\Non their plate.
+Dialogue: 0,0:00:02.13,0:00:04.70,Story,,0,0,0,,{\pos(360,1086)\fs49\1c&H1FDDFF&\fad(41,41)}I had only roti.
+Dialogue: 0,0:00:04.70,0:00:06.51,Story,,0,0,0,,{\pos(360,1086)\fs49\1c&H1FDDFF&\fad(41,41)}Amma whispered
+Dialogue: 0,0:00:06.51,0:00:08.55,Story,,0,0,0,,{\pos(360,1086)\fs49\1c&H1FDDFF&\fad(41,41)}Don’t blink.
+Dialogue: 0,0:00:08.55,0:00:11.55,Story,,0,0,0,,{\pos(360,1086)\fs42\1c&H1FDDFF&\fad(41,41)}Pishachs never blink.
+Dialogue: 0,0:00:11.55,0:00:13.14,Story,,0,0,0,,{\pos(360,1086)\fs40\1c&H1FDDFF&\fad(41,41)}In that entire village
+Dialogue: 0,0:00:13.14,0:00:15.48,Story,,0,0,0,,{\pos(360,1086)\fs42\1c&H1FDDFF&\fad(41,41)}I was the only human.
+Dialogue: 0,0:00:15.48,0:00:18.90,Story,,0,0,0,,{\pos(360,1086)\fs49\1c&H1FDDFF&\fad(41,41)}Amma had hidden me\Nfor ten years.
+Dialogue: 0,0:00:18.90,0:00:20.97,Story,,0,0,0,,{\pos(360,1086)\fs44\1c&H1FDDFF&\fad(41,41)}She rubbed ash on me\Nevery day
+Dialogue: 0,0:00:20.97,0:00:23.87,Story,,0,0,0,,{\pos(360,1086)\fs49\1c&H1FDDFF&\fad(41,41)}so no one could\Nsmell me.
+Dialogue: 0,0:00:23.87,0:00:25.12,Story,,0,0,0,,{\pos(360,1086)\fs49\1c&H1FDDFF&\fad(41,41)}But that night
+Dialogue: 0,0:00:25.12,0:00:27.60,Story,,0,0,0,,{\pos(360,1086)\fs49\1c&H1FDDFF&\fad(41,41)}the chief stopped\Nin front of me.
+Dialogue: 0,0:00:27.60,0:00:30.08,Story,,0,0,0,,{\pos(360,1086)\fs49\1c&H1FDDFF&\fad(41,41)}I smell a human.
+Dialogue: 0,0:00:30.08,0:00:31.52,Story,,0,0,0,,{\pos(360,1086)\fs49\1c&H1FDDFF&\fad(41,41)}He held a flame
+Dialogue: 0,0:00:31.52,0:00:33.55,Story,,0,0,0,,{\pos(360,1086)\fs49\1c&H1FDDFF&\fad(41,41)}close to my eyes.
+Dialogue: 0,0:00:33.55,0:00:34.54,Story,,0,0,0,,{\pos(360,1086)\fs49\1c&H1FDDFF&\fad(41,41)}One…
+Dialogue: 0,0:00:34.54,0:00:35.47,Story,,0,0,0,,{\pos(360,1086)\fs49\1c&H1FDDFF&\fad(41,41)}Two…
+Dialogue: 0,0:00:35.47,0:00:36.36,Story,,0,0,0,,{\pos(360,1086)\fs49\1c&H1FDDFF&\fad(41,41)}Three.
+Dialogue: 0,0:00:36.36,0:00:37.24,Story,,0,0,0,,{\pos(360,1086)\fs49\1c&H1FDDFF&\fad(41,41)}A single tear
+Dialogue: 0,0:00:37.24,0:00:39.15,Story,,0,0,0,,{\pos(360,1086)\fs42\1c&H1FDDFF&\fad(41,41)}rolled down my cheek.
+Dialogue: 0,0:00:39.15,0:00:40.88,Story,,0,0,0,,{\pos(360,1086)\fs49\1c&H1FDDFF&\fad(41,41)}The chief smiled.
+Dialogue: 0,0:00:40.88,0:00:42.95,Story,,0,0,0,,{\pos(360,1086)\fs46\1c&H1FDDFF&\fad(41,41)}Pishachs don’t cry.
+Dialogue: 0,0:00:42.95,0:00:44.89,Story,,0,0,0,,{\pos(360,1086)\fs49\1c&H1FDDFF&\fad(41,41)}Amma blew out\Nthe flame.
+Dialogue: 0,0:00:44.89,0:00:45.94,Story,,0,0,0,,{\pos(360,1086)\fs49\1c&H1FDDFF&\fad(41,41)}Run!
+Dialogue: 0,0:00:45.94,0:00:47.36,Story,,0,0,0,,{\an8\pos(360,154)\fs38\1c&H1FDDFF&\fad(41,41)}She put a silver bangle
+Dialogue: 0,0:00:47.36,0:00:49.39,Story,,0,0,0,,{\an8\pos(360,154)\fs49\1c&H1FDDFF&\fad(41,41)}in my hand.
+Dialogue: 0,0:00:49.39,0:00:51.42,Story,,0,0,0,,{\pos(360,1086)\fs49\1c&H1FDDFF&\fad(41,41)}Run to the temple!
+Dialogue: 0,0:00:51.42,0:00:52.54,Story,,0,0,0,,{\pos(360,1086)\fs49\1c&H1FDDFF&\fad(41,41)}I ran.
+Dialogue: 0,0:00:52.54,0:00:53.88,Story,,0,0,0,,{\pos(360,1086)\fs49\1c&H1FDDFF&\fad(41,41)}The whole village\Nchased me
+Dialogue: 0,0:00:53.88,0:00:56.96,Story,,0,0,0,,{\pos(360,1086)\fs49\1c&H1FDDFF&\fad(41,41)}on all fours.
+Dialogue: 0,0:00:56.96,0:00:59.39,Story,,0,0,0,,{\an8\pos(360,154)\fs38\1c&H1FDDFF&\fad(41,41)}I rang the temple bell.
+Dialogue: 0,0:00:59.39,0:01:00.63,Story,,0,0,0,,{\pos(360,1086)\fs49\1c&H1FDDFF&\fad(41,41)}They stopped.
+Dialogue: 0,0:01:00.63,0:01:02.05,Story,,0,0,0,,{\pos(360,1086)\fs49\1c&H1FDDFF&\fad(41,41)}The priest saw\Nthe bangle.
+Dialogue: 0,0:01:02.05,0:01:04.31,Story,,0,0,0,,{\an8\pos(360,154)\fs46\1c&H1FDDFF&\fad(41,41)}His hands trembled.
+Dialogue: 0,0:01:04.31,0:01:06.38,Story,,0,0,0,,{\pos(360,1086)\fs40\1c&H1FDDFF&\fad(41,41)}This is my daughter’s.
+Dialogue: 0,0:01:06.38,0:01:07.72,Story,,0,0,0,,{\pos(360,1086)\fs49\1c&H1FDDFF&\fad(41,41)}Ten years ago
+Dialogue: 0,0:01:07.72,0:01:10.22,Story,,0,0,0,,{\pos(360,1086)\fs49\1c&H1FDDFF&\fad(41,41)}a pishachini\Ndevoured her.
+Dialogue: 0,0:01:10.22,0:01:11.64,Story,,0,0,0,,{\pos(360,1086)\fs49\1c&H1FDDFF&\fad(41,41)}Amma?
+Dialogue: 0,0:01:11.64,0:01:14.14,Story,,0,0,0,,{\pos(360,1086)\fs44\1c&H1FDDFF&\fad(41,41)}He brought the flame\Nclose to my face
+Dialogue: 0,0:01:14.14,0:01:15.97,Story,,0,0,0,,{\pos(360,1086)\fs49\1c&H1FDDFF&\fad(41,41)}and recoiled.
+Dialogue: 0,0:01:15.97,0:01:17.44,Story,,0,0,0,,{\pos(360,1086)\fs46\1c&H1FDDFF&\fad(41,41)}Son, why aren’t you
+Dialogue: 0,0:01:17.44,0:01:19.32,Story,,0,0,0,,{\pos(360,1086)\fs49\1c&H1FDDFF&\fad(41,41)}blinking?
+Dialogue: 0,0:01:19.32,0:01:21.15,Story,,0,0,0,,{\pos(360,1086)\fs49\1c&H1FDDFF&\fad(41,41)}Then I remembered
+Dialogue: 0,0:01:21.15,0:01:22.63,Story,,0,0,0,,{\an8\pos(360,154)\fs49\1c&H1FDDFF&\fad(41,41)}the roti.
+Dialogue: 0,0:01:22.63,0:01:24.13,Story,,0,0,0,,{\pos(360,1086)\fs49\1c&H1FDDFF&\fad(41,41)}What had Amma\Nbeen mixing
+Dialogue: 0,0:01:24.13,0:01:25.92,Story,,0,0,0,,{\pos(360,1086)\fs40\1c&H1FDDFF&\fad(41,41)}into it for ten years?
+Dialogue: 0,0:01:25.92,0:01:27.43,Story,,0,0,0,,{\pos(360,1086)\fs49\1c&H1FDDFF&\fad(41,41)}From outside\Nthe temple
+Dialogue: 0,0:01:27.43,0:01:29.20,Story,,0,0,0,,{\pos(360,1086)\fs49\1c&H1FDDFF&\fad(41,41)}I heard her voice.
+Dialogue: 0,0:01:29.20,0:01:31.90,Story,,0,0,0,,{\pos(360,1086)\fs49\1c&H1FDDFF&\fad(41,41)}Hungry, my son?
+Dialogue: 0,0:01:31.90,0:01:34.62,Story,,0,0,0,,{\pos(360,1086)\fs49\1c&H1FDDFF&\fad(41,41)}Why didn’t Amma\Neat me?
+Dialogue: 0,0:01:34.62,0:01:37.55,Story,,0,0,0,,{\pos(360,1086)\fs46\1c&H1FDDFF&\fad(41,41)}Find out in Part 2.
+Dialogue: 0,0:01:37.55,0:01:39.02,Story,,0,0,0,,{\pos(360,1086)\fs49\1c&H1FDDFF&\fad(41,41)}Until then…
+Dialogue: 0,0:01:39.02,0:01:41.00,Story,,0,0,0,,{\pos(360,1086)\fs49\1c&H1FDDFF&\fad(41,41)}Don’t blink.

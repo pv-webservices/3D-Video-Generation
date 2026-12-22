@@ -1,0 +1,58 @@
+﻿[Script Info]
+ScriptType: v4.00+
+PlayResX: 720
+PlayResY: 1280
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Story,Arial Black,49,&H001FDDFF,&H00FFFFFF,&H000E0912,&H7A000009,-1,0,0,0,100,100,0,0,1,5,3,2,20,20,212,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.74,Story,,0,0,0,,{\pos(360,1136)\fs49\1c&H1FDDFF&\fad(41,41)}The chief was\Nturning to ash,
+Dialogue: 0,0:00:01.74,0:00:03.71,Story,,0,0,0,,{\pos(360,1136)\fs46\1c&H1FDDFF&\fad(41,41)}and still laughing.
+Dialogue: 0,0:00:03.71,0:00:05.92,Story,,0,0,0,,{\pos(360,1136)\fs42\1c&H1FDDFF&\fad(41,41)}He asked: that night,\Nthe village gate...
+Dialogue: 0,0:00:05.92,0:00:07.96,Story,,0,0,0,,{\pos(360,1136)\fs49\1c&H1FDDFF&\fad(41,41)}who opened it\Nfrom inside?
+Dialogue: 0,0:00:07.96,0:00:10.92,Story,,0,0,0,,{\pos(360,1136)\fs44\1c&H1FDDFF&\fad(41,41)}Amma's bangle fell\Nfrom Grandpa's hand.
+Dialogue: 0,0:00:10.92,0:00:12.35,Story,,0,0,0,,{\pos(360,1136)\fs49\1c&H1FDDFF&\fad(41,41)}And I understood:
+Dialogue: 0,0:00:12.35,0:00:14.17,Story,,0,0,0,,{\pos(360,1136)\fs49\1c&H1FDDFF&\fad(41,41)}Grandpa was\Nhiding something.
+Dialogue: 0,0:00:15.71,0:00:17.02,Story,,0,0,0,,{\pos(360,1136)\fs49\1c&H1FDDFF&\fad(41,41)}I asked, Grandpa,
+Dialogue: 0,0:00:17.02,0:00:18.83,Story,,0,0,0,,{\pos(360,1136)\fs49\1c&H1FDDFF&\fad(41,41)}who opened\Nthe gate?
+Dialogue: 0,0:00:18.83,0:00:20.03,Story,,0,0,0,,{\pos(360,1136)\fs42\1c&H1FDDFF&\fad(41,41)}Grandpa said nothing,
+Dialogue: 0,0:00:20.03,0:00:21.83,Story,,0,0,0,,{\pos(360,1136)\fs49\1c&H1FDDFF&\fad(41,41)}but Amma answered.
+Dialogue: 0,0:00:21.83,0:00:23.46,Story,,0,0,0,,{\pos(360,1136)\fs49\1c&H1FDDFF&\fad(41,41)}I opened the gate.
+Dialogue: 0,0:00:23.46,0:00:25.75,Story,,0,0,0,,{\pos(360,1136)\fs46\1c&H1FDDFF&\fad(41,41)}Because your father\Nwas outside.
+Dialogue: 0,0:00:25.75,0:00:26.95,Story,,0,0,0,,{\pos(360,1136)\fs49\1c&H1FDDFF&\fad(41,41)}Ten years ago,
+Dialogue: 0,0:00:26.95,0:00:29.08,Story,,0,0,0,,{\pos(360,1136)\fs38\1c&H1FDDFF&\fad(41,41)}the pishachs were\Ncoming for the village.
+Dialogue: 0,0:00:29.08,0:00:32.08,Story,,0,0,0,,{\pos(360,1136)\fs49\1c&H1FDDFF&\fad(41,41)}Grandpa bolted\Nthe village gate.
+Dialogue: 0,0:00:32.08,0:00:34.21,Story,,0,0,0,,{\pos(360,1136)\fs49\1c&H1FDDFF&\fad(41,41)}But my father was\Nstill outside.
+Dialogue: 0,0:00:34.21,0:00:36.83,Story,,0,0,0,,{\pos(360,1136)\fs49\1c&H1FDDFF&\fad(41,41)}He began knocking\Non the gate.
+Dialogue: 0,0:00:36.83,0:00:38.36,Story,,0,0,0,,{\pos(360,1136)\fs49\1c&H1FDDFF&\fad(41,41)}Twice, softly,
+Dialogue: 0,0:00:38.36,0:00:40.08,Story,,0,0,0,,{\pos(360,1136)\fs46\1c&H1FDDFF&\fad(41,41)}and the third time,\Nhard.
+Dialogue: 0,0:00:40.08,0:00:42.92,Story,,0,0,0,,{\pos(360,1136)\fs49\1c&H1FDDFF&\fad(41,41)}Father, open\Nthe gate!
+Dialogue: 0,0:00:42.92,0:00:45.38,Story,,0,0,0,,{\pos(360,1136)\fs49\1c&H1FDDFF&\fad(41,41)}Grandpa didn't\Nopen it.
+Dialogue: 0,0:00:45.38,0:00:47.92,Story,,0,0,0,,{\pos(360,1136)\fs49\1c&H1FDDFF&\fad(41,41)}But Amma did.
+Dialogue: 0,0:00:47.92,0:00:49.39,Story,,0,0,0,,{\pos(360,1136)\fs49\1c&H1FDDFF&\fad(41,41)}And behind him,
+Dialogue: 0,0:00:49.39,0:00:51.79,Story,,0,0,0,,{\pos(360,1136)\fs49\1c&H1FDDFF&\fad(41,41)}the pishachs\Ncame in too.
+Dialogue: 0,0:00:51.79,0:00:55.17,Story,,0,0,0,,{\pos(360,1136)\fs38\1c&H1FDDFF&\fad(41,41)}That night, our village\Nwas lost.
+Dialogue: 0,0:00:55.17,0:00:57.83,Story,,0,0,0,,{\pos(360,1136)\fs49\1c&H1FDDFF&\fad(41,41)}Father, what\Nhappened to him?
+Dialogue: 0,0:00:57.83,0:01:00.58,Story,,0,0,0,,{\pos(360,1136)\fs49\1c&H1FDDFF&\fad(41,41)}Grandpa lowered\Nhis eyes.
+Dialogue: 0,0:01:00.58,0:01:03.38,Story,,0,0,0,,{\pos(360,1136)\fs49\1c&H1FDDFF&\fad(41,41)}Then I saw a plate\Nin the corner.
+Dialogue: 0,0:01:03.38,0:01:05.58,Story,,0,0,0,,{\pos(360,1136)\fs49\1c&H1FDDFF&\fad(41,41)}There was one roti\Non it.
+Dialogue: 0,0:01:05.58,0:01:08.33,Story,,0,0,0,,{\pos(360,1136)\fs38\1c&H1FDDFF&\fad(41,41)}But Grandpa lived alone\Nin the temple.
+Dialogue: 0,0:01:08.33,0:01:11.04,Story,,0,0,0,,{\pos(360,1136)\fs49\1c&H1FDDFF&\fad(41,41)}So who was\Nthe roti for?
+Dialogue: 0,0:01:11.04,0:01:13.92,Story,,0,0,0,,{\pos(360,1136)\fs42\1c&H1FDDFF&\fad(41,41)}Then a sound came\Nfrom under the floor.
+Dialogue: 0,0:01:13.92,0:01:16.17,Story,,0,0,0,,{\pos(360,1136)\fs49\1c&H1FDDFF&\fad(41,41)}Twice, softly.
+Dialogue: 0,0:01:16.17,0:01:19.25,Story,,0,0,0,,{\pos(360,1136)\fs46\1c&H1FDDFF&\fad(41,41)}And the third time,\Nhard!
+Dialogue: 0,0:01:19.25,0:01:22.25,Story,,0,0,0,,{\pos(360,1136)\fs49\1c&H1FDDFF&\fad(41,41)}Amma knew\Nthat knock.
+Dialogue: 0,0:01:22.25,0:01:25.67,Story,,0,0,0,,{\pos(360,1136)\fs44\1c&H1FDDFF&\fad(41,41)}I couldn't kill him,\Nmy daughter.
+Dialogue: 0,0:01:25.67,0:01:28.46,Story,,0,0,0,,{\pos(360,1136)\fs49\1c&H1FDDFF&\fad(41,41)}But pishachs can't\Nstay in a temple.
+Dialogue: 0,0:01:28.46,0:01:29.89,Story,,0,0,0,,{\pos(360,1136)\fs46\1c&H1FDDFF&\fad(41,41)}So was it a pishach\Ndown there,
+Dialogue: 0,0:01:29.89,0:01:31.88,Story,,0,0,0,,{\pos(360,1136)\fs49\1c&H1FDDFF&\fad(41,41)}or my father?
+Dialogue: 0,0:01:31.88,0:01:34.11,Story,,0,0,0,,{\pos(360,1136)\fs46\1c&H1FDDFF&\fad(41,41)}Father, it has been\Nten years.
+Dialogue: 0,0:01:34.11,0:01:36.17,Story,,0,0,0,,{\pos(360,1136)\fs49\1c&H1FDDFF&\fad(41,41)}Open the door now!
+Dialogue: 0,0:01:36.17,0:01:37.80,Story,,0,0,0,,{\pos(360,1136)\fs49\1c&H1FDDFF&\fad(41,41)}Amma put on\Nthe bangle,
+Dialogue: 0,0:01:37.80,0:01:40.25,Story,,0,0,0,,{\pos(360,1136)\fs49\1c&H1FDDFF&\fad(41,41)}and laid her hand\Non the bolt.
+Dialogue: 0,0:01:40.25,0:01:45.62,Story,,0,0,0,,{\pos(360,1136)\fs44\1c&H1FDDFF&\fad(41,41)}Follow and subscribe\Nfor Part 7.
+Dialogue: 0,0:01:45.62,0:01:48.74,Story,,0,0,0,,{\pos(360,1136)\fs49\1c&H1FDDFF&\fad(41,41)}Until then,\Ndon't blink.

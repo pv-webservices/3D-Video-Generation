@@ -1,0 +1,13 @@
+PASS Three 720x1280 videos at 24 fps, each with 1040 decoded frames
+All revised frames differ from their originals. No blank or exact duplicate frames.
+Mean luma standard deviation, before and after [39.57 46.01]
+Mean absolute channel difference inside the caption band 5.39
+Largest within-shot frame differences, mean absolute channel change and frame
+26.7 309
+26.19 308
+26.18 312
+26.18 311
+26.16 310
+25.95 306
+25.95 307
+25.28 313

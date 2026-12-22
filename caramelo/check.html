@@ -1,0 +1,7 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Caramelo • Frame render</title>
+<link rel="icon" href="data:,">
+<script type="importmap">{"imports":{"three":"/vendor/build/three.module.js","three/addons/":"/vendor/examples/jsm/"}}</script>
+<canvas></canvas><script type="module">
+import {createFilm} from './film.js'
+window.film=await createFilm(document.querySelector('canvas'),Number(new URLSearchParams(location.search).get('width')||360))
+</script></html>

@@ -1,0 +1,8 @@
+<!doctype html><html lang="en"><meta charset="UTF-8"><title>Stoneman | Greybox</title><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,"><script type="importmap">{"imports":{"three":"/vendor/build/three.module.js","three/addons/":"/vendor/examples/jsm/"}}</script>
+<body><canvas id="image"></canvas>
+<script type="module">
+import {create} from './shot.js'
+window.box=await create(document.querySelector('#image'))
+box.frame(0)
+</script>

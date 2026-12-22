@@ -1,0 +1,52 @@
+# Dependencies and local tooling
+node_modules/
+.venv/
+.tools/
+__pycache__/
+*.pyc
+
+# Local backups
+.backups/
+
+# Upstream Sculta checkout, clone separately into sculta/
+# https://github.com/wrong-nebula/sculta at bdf85539a2b458ba50e2acd92ec8a15d3bbc048b
+/sculta/
+
+# Machine-specific skill link (absolute path)
+/.agents/skills/animacao-cel-3d
+
+# Third-party reference footage
+/Reference Videos/
+
+# Downloaded voice model, see voice/README.md
+/voice/kokoro/
+
+# Superseded copies kept for comparison
+before-amma-voice/
+/Pishach/Signoff/original/
+
+# Rendered video and audio
+*.mp4
+*.mov
+*.webm
+*.wav
+*.mp3
+*.m4a
+
+# Generated arrays, archives and logs
+*.npy
+*.npz
+*.pkl
+*.zip
+*.log
+
+# Rendered frames and review images
+**/work/**/*.jpg
+**/work/**/*.png
+review/
+/suez-sculta/build/
+
+# Secrets
+.env
+.env.*
+!.env.example

@@ -1,0 +1,4 @@
+interface:
+  display_name: "3D Cel Animation"
+  short_description: "Plan, animate and review code-driven 3D shorts"
+  default_prompt: "Use $animacao-cel-3d to plan the cast and test the opening of a short film against the original reference."

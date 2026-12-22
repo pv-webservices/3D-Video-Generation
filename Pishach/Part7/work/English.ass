@@ -1,0 +1,63 @@
+﻿[Script Info]
+ScriptType: v4.00+
+PlayResX: 720
+PlayResY: 1280
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Story,Arial Black,49,&H001FDDFF,&H00FFFFFF,&H000E0912,&H7A000009,-1,0,0,0,100,100,0,0,1,5,3,2,20,20,212,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.68,Story,,0,0,0,,{\pos(360,1136)\fs49\1c&H1FDDFF&\fad(41,41)}Under the\Ntemple floor,
+Dialogue: 0,0:00:01.68,0:00:04.00,Story,,0,0,0,,{\pos(360,1136)\fs38\1c&H1FDDFF&\fad(41,41)}someone had been locked\Naway for ten years.
+Dialogue: 0,0:00:04.00,0:00:05.28,Story,,0,0,0,,{\pos(360,1136)\fs49\1c&H1FDDFF&\fad(41,41)}He knocked,
+Dialogue: 0,0:00:05.28,0:00:07.54,Story,,0,0,0,,{\pos(360,1136)\fs49\1c&H1FDDFF&\fad(41,41)}and Amma\Nknew him.
+Dialogue: 0,0:00:07.54,0:00:09.22,Story,,0,0,0,,{\pos(360,1136)\fs49\1c&H1FDDFF&\fad(41,41)}Amma put on\Nthe bangle,
+Dialogue: 0,0:00:09.22,0:00:11.04,Story,,0,0,0,,{\pos(360,1136)\fs49\1c&H1FDDFF&\fad(41,41)}and drew the bolt.
+Dialogue: 0,0:00:11.04,0:00:12.96,Story,,0,0,0,,{\pos(360,1136)\fs49\1c&H1FDDFF&\fad(41,41)}In the dark,\None eye opened,
+Dialogue: 0,0:00:12.96,0:00:14.88,Story,,0,0,0,,{\pos(360,1136)\fs44\1c&H1FDDFF&\fad(41,41)}but it didn't blink.
+Dialogue: 0,0:00:14.88,0:00:16.30,Story,,0,0,0,,{\pos(360,1136)\fs49\1c&H1FDDFF&\fad(41,41)}Then the other\Neye opened,
+Dialogue: 0,0:00:16.30,0:00:17.67,Story,,0,0,0,,{\pos(360,1136)\fs49\1c&H1FDDFF&\fad(41,41)}and it blinked.
+Dialogue: 0,0:00:19.21,0:00:20.92,Story,,0,0,0,,{\pos(360,1136)\fs49\1c&H1FDDFF&\fad(41,41)}One eye was\Na pishach's,
+Dialogue: 0,0:00:20.92,0:00:23.29,Story,,0,0,0,,{\pos(360,1136)\fs49\1c&H1FDDFF&\fad(41,41)}and the other was\Nmy father's.
+Dialogue: 0,0:00:23.29,0:00:24.71,Story,,0,0,0,,{\pos(360,1136)\fs49\1c&H1FDDFF&\fad(41,41)}Papa came out,
+Dialogue: 0,0:00:24.71,0:00:27.58,Story,,0,0,0,,{\pos(360,1136)\fs49\1c&H1FDDFF&\fad(41,41)}and couldn't stop\Nlooking at Amma.
+Dialogue: 0,0:00:27.58,0:00:30.88,Story,,0,0,0,,{\pos(360,1136)\fs44\1c&H1FDDFF&\fad(41,41)}It took me ten years\Nto open the door.
+Dialogue: 0,0:00:30.88,0:00:34.33,Story,,0,0,0,,{\pos(360,1136)\fs49\1c&H1FDDFF&\fad(41,41)}Then Papa heard\Nmy heartbeat.
+Dialogue: 0,0:00:34.33,0:00:38.04,Story,,0,0,0,,{\pos(360,1136)\fs49\1c&H1FDDFF&\fad(41,41)}And his yellow eye\Nturned towards me.
+Dialogue: 0,0:00:38.04,0:00:40.38,Story,,0,0,0,,{\pos(360,1136)\fs49\1c&H1FDDFF&\fad(41,41)}Get away from me!
+Dialogue: 0,0:00:40.38,0:00:42.29,Story,,0,0,0,,{\pos(360,1136)\fs49\1c&H1FDDFF&\fad(41,41)}But I didn't\Nstep back.
+Dialogue: 0,0:00:42.29,0:00:45.29,Story,,0,0,0,,{\pos(360,1136)\fs42\1c&H1FDDFF&\fad(41,41)}I took the roti\Nfrom Grandpa's plate.
+Dialogue: 0,0:00:45.29,0:00:47.71,Story,,0,0,0,,{\pos(360,1136)\fs49\1c&H1FDDFF&\fad(41,41)}And put it down\Nin front of Papa.
+Dialogue: 0,0:00:47.71,0:00:50.25,Story,,0,0,0,,{\pos(360,1136)\fs44\1c&H1FDDFF&\fad(41,41)}Papa, you're hungry,\Naren't you?
+Dialogue: 0,0:00:50.25,0:00:51.84,Story,,0,0,0,,{\pos(360,1136)\fs49\1c&H1FDDFF&\fad(41,41)}Papa looked\Nat the roti,
+Dialogue: 0,0:00:51.84,0:00:54.04,Story,,0,0,0,,{\pos(360,1136)\fs49\1c&H1FDDFF&\fad(41,41)}and began to cry.
+Dialogue: 0,0:00:54.04,0:00:56.46,Story,,0,0,0,,{\pos(360,1136)\fs49\1c&H1FDDFF&\fad(41,41)}Sooraj, my son.
+Dialogue: 0,0:00:56.46,0:00:57.68,Story,,0,0,0,,{\pos(360,1136)\fs49\1c&H1FDDFF&\fad(41,41)}I looked outside,
+Dialogue: 0,0:00:57.68,0:01:00.29,Story,,0,0,0,,{\pos(360,1136)\fs42\1c&H1FDDFF&\fad(41,41)}but he wasn't talking\Nabout the sun.
+Dialogue: 0,0:01:00.29,0:01:02.71,Story,,0,0,0,,{\pos(360,1136)\fs49\1c&H1FDDFF&\fad(41,41)}Sooraj was\Nmy name.
+Dialogue: 0,0:01:02.71,0:01:04.68,Story,,0,0,0,,{\pos(360,1136)\fs49\1c&H1FDDFF&\fad(41,41)}For the first time\Nin ten years,
+Dialogue: 0,0:01:04.68,0:01:08.50,Story,,0,0,0,,{\pos(360,1136)\fs49\1c&H1FDDFF&\fad(41,41)}someone called me\Nby my name.
+Dialogue: 0,0:01:08.50,0:01:12.00,Story,,0,0,0,,{\pos(360,1136)\fs49\1c&H1FDDFF&\fad(41,41)}Daughter, he can\Nstill be saved.
+Dialogue: 0,0:01:12.00,0:01:13.72,Story,,0,0,0,,{\pos(360,1136)\fs49\1c&H1FDDFF&\fad(41,41)}Only, until\Nthe sun rises,
+Dialogue: 0,0:01:13.72,0:01:16.08,Story,,0,0,0,,{\pos(360,1136)\fs49\1c&H1FDDFF&\fad(41,41)}the bell must\Nkeep ringing.
+Dialogue: 0,0:01:16.08,0:01:18.75,Story,,0,0,0,,{\pos(360,1136)\fs44\1c&H1FDDFF&\fad(41,41)}That is how I became\Nhuman again.
+Dialogue: 0,0:01:18.75,0:01:20.51,Story,,0,0,0,,{\pos(360,1136)\fs49\1c&H1FDDFF&\fad(41,41)}But as night fell,
+Dialogue: 0,0:01:20.51,0:01:24.62,Story,,0,0,0,,{\pos(360,1136)\fs40\1c&H1FDDFF&\fad(41,41)}Papa's other eye began\Nturning yellow too.
+Dialogue: 0,0:01:24.62,0:01:28.42,Story,,0,0,0,,{\pos(360,1136)\fs33\1c&H1FDDFF&\fad(41,41)}Then, far off in the dark,\Ntwo eyes shone.
+Dialogue: 0,0:01:28.42,0:01:29.65,Story,,0,0,0,,{\pos(360,1136)\fs49\1c&H1FDDFF&\fad(41,41)}Then ten,
+Dialogue: 0,0:01:29.65,0:01:31.50,Story,,0,0,0,,{\pos(360,1136)\fs46\1c&H1FDDFF&\fad(41,41)}and then a hundred.
+Dialogue: 0,0:01:31.50,0:01:34.08,Story,,0,0,0,,{\pos(360,1136)\fs46\1c&H1FDDFF&\fad(41,41)}The chief had ruled\Nonly one village.
+Dialogue: 0,0:01:34.08,0:01:37.62,Story,,0,0,0,,{\pos(360,1136)\fs38\1c&H1FDDFF&\fad(41,41)}These are the ones\Nwho made him a pishach.
+Dialogue: 0,0:01:37.62,0:01:40.12,Story,,0,0,0,,{\pos(360,1136)\fs46\1c&H1FDDFF&\fad(41,41)}The bell's rope\Nwas already broken.
+Dialogue: 0,0:01:40.12,0:01:42.32,Story,,0,0,0,,{\pos(360,1136)\fs44\1c&H1FDDFF&\fad(41,41)}Someone had to stand\Noutside all night
+Dialogue: 0,0:01:42.32,0:01:44.12,Story,,0,0,0,,{\pos(360,1136)\fs49\1c&H1FDDFF&\fad(41,41)}and ring it.
+Dialogue: 0,0:01:44.12,0:01:46.35,Story,,0,0,0,,{\pos(360,1136)\fs38\1c&H1FDDFF&\fad(41,41)}Grandpa took the bangle\Noutside,
+Dialogue: 0,0:01:46.35,0:01:48.58,Story,,0,0,0,,{\pos(360,1136)\fs49\1c&H1FDDFF&\fad(41,41)}and shut the door\Nbehind him.
+Dialogue: 0,0:01:48.58,0:01:53.12,Story,,0,0,0,,{\pos(360,1136)\fs33\1c&H1FDDFF&\fad(41,41)}This time, I'll be the one\Noutside the door.
+Dialogue: 0,0:01:53.12,0:01:54.79,Story,,0,0,0,,{\pos(360,1136)\fs44\1c&H1FDDFF&\fad(41,41)}Will Grandpa survive
+Dialogue: 0,0:01:54.79,0:01:56.75,Story,,0,0,0,,{\pos(360,1136)\fs49\1c&H1FDDFF&\fad(41,41)}until sunrise?
+Dialogue: 0,0:01:56.75,0:02:02.21,Story,,0,0,0,,{\pos(360,1136)\fs44\1c&H1FDDFF&\fad(41,41)}Follow and subscribe\Nfor the final part.
+Dialogue: 0,0:02:02.21,0:02:05.32,Story,,0,0,0,,{\pos(360,1136)\fs49\1c&H1FDDFF&\fad(41,41)}Until then,\Ndon't blink.

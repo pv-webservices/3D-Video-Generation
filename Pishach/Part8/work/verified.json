@@ -1,0 +1,62 @@
+{
+  "Pishachon-Ka-Gaon-Part-8.mp4": {
+    "video": {
+      "codec_name": "h264",
+      "width": 720,
+      "height": 1280,
+      "r_frame_rate": "24/1",
+      "duration": "159.208333",
+      "nb_frames": "3821",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "audio": {
+      "codec_name": "aac",
+      "sample_rate": "48000",
+      "channels": 2,
+      "r_frame_rate": "0/0",
+      "duration": "159.208000",
+      "nb_frames": "7464"
+    },
+    "levels": {
+      "lufs": -16.1,
+      "peak": -2.8
+    },
+    "pictureCheck": {
+      "low": 25.347608024691358,
+      "bright": 100.62229938271605,
+      "longestStill": 3
+    }
+  },
+  "Pishachon-Ka-Gaon-Part-8-Clean.mp4": {
+    "video": {
+      "codec_name": "h264",
+      "width": 720,
+      "height": 1280,
+      "r_frame_rate": "24/1",
+      "duration": "159.208333",
+      "nb_frames": "3821",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "audio": {
+      "codec_name": "aac",
+      "sample_rate": "48000",
+      "channels": 2,
+      "r_frame_rate": "0/0",
+      "duration": "159.208000",
+      "nb_frames": "7464"
+    },
+    "levels": {
+      "lufs": -16.1,
+      "peak": -2.8
+    },
+    "pictureCheck": {
+      "low": 27.668016975308642,
+      "bright": 102.23668981481481,
+      "longestStill": 7
+    }
+  }
+}

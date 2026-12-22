@@ -1,0 +1,47 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 720
+PlayResY: 1280
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Rescue,Arial Black,53,&H0031DCFF,&H0031DCFF,&H001A1016,&H7806020D,-1,0,0,0,100,100,0,0,1,4.3,2,2,28,28,242,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.29,Rescue,,0,0,0,,{\fad(42,42)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}How do you rescue
+Dialogue: 0,0:00:01.29,0:00:02.50,Rescue,,0,0,0,,{\fad(42,42)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}a horse stranded
+Dialogue: 0,0:00:02.50,0:00:03.66,Rescue,,0,0,0,,{\fad(42,42)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}on a roof?
+Dialogue: 0,0:00:03.66,0:00:04.66,Rescue,,0,0,0,,{\fad(42,42)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}Days earlier,
+Dialogue: 0,0:00:04.66,0:00:05.87,Rescue,,0,0,0,,{\fad(42,42)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}a levee broke
+Dialogue: 0,0:00:05.87,0:00:06.91,Rescue,,0,0,0,,{\fad(42,42)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}in Canoas,
+Dialogue: 0,0:00:06.91,0:00:08.75,Rescue,,0,0,0,,{\fad(42,42)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}stranding Caramelo.
+Dialogue: 0,0:00:08.75,0:00:10.29,Rescue,,0,0,0,,{\fad(42,42)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}On the slippery roof,
+Dialogue: 0,0:00:10.29,0:00:11.62,Rescue,,0,0,0,,{\fad(42,42)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}one wrong step
+Dialogue: 0,0:00:11.62,0:00:12.66,Rescue,,0,0,0,,{\fad(42,42)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}could send him
+Dialogue: 0,0:00:12.66,0:00:13.83,Rescue,,0,0,0,,{\fad(42,42)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}into the flood.
+Dialogue: 0,0:00:13.83,0:00:14.91,Rescue,,0,0,0,,{\fad(42,42)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}Firefighters
+Dialogue: 0,0:00:14.91,0:00:15.95,Rescue,,0,0,0,,{\fad(42,42)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}paddled slowly
+Dialogue: 0,0:00:15.95,0:00:17.00,Rescue,,0,0,0,,{\fad(42,42)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}toward him.
+Dialogue: 0,0:00:17.00,0:00:18.45,Rescue,,0,0,0,,{\fad(42,42)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}A vet climbed up
+Dialogue: 0,0:00:18.45,0:00:19.70,Rescue,,0,0,0,,{\fad(42,42)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}and fitted him
+Dialogue: 0,0:00:19.70,0:00:21.16,Rescue,,0,0,0,,{\fad(42,42)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}with a halter.
+Dialogue: 0,0:00:21.16,0:00:22.25,Rescue,,0,0,0,,{\fad(42,42)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}With the raft
+Dialogue: 0,0:00:22.25,0:00:23.33,Rescue,,0,0,0,,{\fad(42,42)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}alongside,
+Dialogue: 0,0:00:23.33,0:00:24.66,Rescue,,0,0,0,,{\fad(42,42)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}they sedated him.
+Dialogue: 0,0:00:24.66,0:00:26.00,Rescue,,0,0,0,,{\fad(42,42)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}That let the team
+Dialogue: 0,0:00:26.00,0:00:27.25,Rescue,,0,0,0,,{\fad(42,42)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}lay him down
+Dialogue: 0,0:00:27.25,0:00:28.58,Rescue,,0,0,0,,{\fad(42,42)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}inside a raft.
+Dialogue: 0,0:00:28.58,0:00:29.58,Rescue,,0,0,0,,{\fad(42,42)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}A motorboat
+Dialogue: 0,0:00:29.58,0:00:30.58,Rescue,,0,0,0,,{\fad(42,42)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}towed him
+Dialogue: 0,0:00:30.58,0:00:31.66,Rescue,,0,0,0,,{\fad(42,42)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}to dry land.
+Dialogue: 0,0:00:31.66,0:00:32.87,Rescue,,0,0,0,,{\fad(42,42)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}At the hospital,
+Dialogue: 0,0:00:32.87,0:00:34.20,Rescue,,0,0,0,,{\fad(42,42)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}about 90 minutes
+Dialogue: 0,0:00:34.20,0:00:35.66,Rescue,,0,0,0,,{\fad(42,42)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}after he arrived,
+Dialogue: 0,0:00:35.66,0:00:36.79,Rescue,,0,0,0,,{\fad(42,42)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}Caramelo was
+Dialogue: 0,0:00:36.79,0:00:38.00,Rescue,,0,0,0,,{\fad(42,42)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}back on his feet.
+Dialogue: 0,0:00:38.00,0:00:39.29,Rescue,,0,0,0,,{\fad(42,42)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}In December,
+Dialogue: 0,0:00:39.29,0:00:40.58,Rescue,,0,0,0,,{\fad(42,42)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}the university
+Dialogue: 0,0:00:40.58,0:00:41.91,Rescue,,0,0,0,,{\fad(42,42)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}that cared for him
+Dialogue: 0,0:00:41.91,0:00:43.33,Rescue,,0,0,0,,{\fad(42,42)\fscx94\fscy94\t(0,100,\fscx100\fscy100)}adopted him.

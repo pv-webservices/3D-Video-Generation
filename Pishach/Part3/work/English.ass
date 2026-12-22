@@ -1,0 +1,62 @@
+﻿[Script Info]
+ScriptType: v4.00+
+PlayResX: 720
+PlayResY: 1280
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Story,Arial Black,49,&H001FDDFF,&H00FFFFFF,&H000E0912,&H7A000009,-1,0,0,0,100,100,0,0,1,5,3,2,20,20,212,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.17,Story,,0,0,0,,{\pos(360,1160)\fs49\1c&H1FDDFF&\fad(41,41)}The rope snapped.
+Dialogue: 0,0:00:01.17,0:00:03.25,Story,,0,0,0,,{\pos(360,1116)\fs49\1c&H1FDDFF&\fad(41,41)}I heard\Na heartbeat.
+Dialogue: 0,0:00:03.25,0:00:05.17,Story,,0,0,0,,{\pos(360,1160)\fs49\1c&H1FDDFF&\fad(41,41)}It wasn't mine.
+Dialogue: 0,0:00:05.17,0:00:07.77,Story,,0,0,0,,{\pos(360,1160)\fs42\1c&H1FDDFF&\fad(41,41)}It was coming\Nfrom Grandpa's chest.
+Dialogue: 0,0:00:07.77,0:00:09.01,Story,,0,0,0,,{\pos(360,1116)\fs49\1c&H1FDDFF&\fad(41,41)}And the sound
+Dialogue: 0,0:00:09.01,0:00:10.72,Story,,0,0,0,,{\pos(360,1116)\fs49\1c&H1FDDFF&\fad(41,41)}made me hungry.
+Dialogue: 0,0:00:10.72,0:00:13.10,Story,,0,0,0,,{\pos(360,1116)\fs49\1c&H1FDDFF&\fad(41,41)}Grandpa,\Nget away from me!
+Dialogue: 0,0:00:13.10,0:00:14.38,Story,,0,0,0,,{\pos(360,1160)\fs49\1c&H1FDDFF&\fad(41,41)}He held out
+Dialogue: 0,0:00:14.38,0:00:15.85,Story,,0,0,0,,{\an8\pos(360,58)\fs49\1c&H1FDDFF&\fad(41,41)}his hand to me.
+Dialogue: 0,0:00:15.85,0:00:18.38,Story,,0,0,0,,{\pos(360,1116)\fs49\1c&H1FDDFF&\fad(41,41)}Bite me if you\Nhave to, son.
+Dialogue: 0,0:00:18.38,0:00:20.41,Story,,0,0,0,,{\pos(360,1116)\fs46\1c&H1FDDFF&\fad(41,41)}Just don't go down.
+Dialogue: 0,0:00:20.41,0:00:22.45,Story,,0,0,0,,{\pos(360,1160)\fs49\1c&H1FDDFF&\fad(41,41)}I pushed\Nhis hand away.
+Dialogue: 0,0:00:22.45,0:00:23.99,Story,,0,0,0,,{\pos(360,1116)\fs49\1c&H1FDDFF&\fad(41,41)}To keep him safe,
+Dialogue: 0,0:00:23.99,0:00:26.01,Story,,0,0,0,,{\pos(360,1116)\fs49\1c&H1FDDFF&\fad(41,41)}I started\Ndown the steps.
+Dialogue: 0,0:00:26.01,0:00:28.64,Story,,0,0,0,,{\pos(360,1160)\fs49\1c&H1FDDFF&\fad(41,41)}Amma was there,\Nher arms open.
+Dialogue: 0,0:00:28.64,0:00:31.28,Story,,0,0,0,,{\pos(360,1116)\fs49\1c&H1FDDFF&\fad(41,41)}Behind her,\Nthe chief smiled.
+Dialogue: 0,0:00:31.28,0:00:33.73,Story,,0,0,0,,{\pos(360,1116)\fs46\1c&H1FDDFF&\fad(41,41)}Just one more step.
+Dialogue: 0,0:00:33.73,0:00:36.77,Story,,0,0,0,,{\pos(360,1116)\fs49\1c&H1FDDFF&\fad(41,41)}You'll never\Nbe hungry again.
+Dialogue: 0,0:00:36.77,0:00:38.64,Story,,0,0,0,,{\an8\pos(360,123)\fs49\1c&H1FDDFF&\fad(41,41)}I'd barely\Nlifted my foot
+Dialogue: 0,0:00:38.64,0:00:40.29,Story,,0,0,0,,{\an8\pos(360,123)\fs44\1c&H1FDDFF&\fad(41,41)}when Amma cried out.
+Dialogue: 0,0:00:40.29,0:00:41.82,Story,,0,0,0,,{\pos(360,1116)\fs49\1c&H1FDDFF&\fad(41,41)}Stop, son!
+Dialogue: 0,0:00:41.82,0:00:44.14,Story,,0,0,0,,{\pos(360,1116)\fs49\1c&H1FDDFF&\fad(41,41)}You just told me\Nto come to you!
+Dialogue: 0,0:00:44.14,0:00:47.14,Story,,0,0,0,,{\pos(360,1160)\fs49\1c&H1FDDFF&\fad(41,41)}Amma pointed\Nat my fist.
+Dialogue: 0,0:00:47.14,0:00:49.05,Story,,0,0,0,,{\an8\pos(360,58)\fs44\1c&H1FDDFF&\fad(41,41)}What's in your hand?
+Dialogue: 0,0:00:49.05,0:00:51.02,Story,,0,0,0,,{\pos(360,1160)\fs49\1c&H1FDDFF&\fad(41,41)}Her silver bangle.
+Dialogue: 0,0:00:51.02,0:00:53.20,Story,,0,0,0,,{\pos(360,1116)\fs49\1c&H1FDDFF&\fad(41,41)}When I was little\Nand scared,
+Dialogue: 0,0:00:53.20,0:00:54.58,Story,,0,0,0,,{\an8\pos(360,123)\fs49\1c&H1FDDFF&\fad(41,41)}Amma would tap
+Dialogue: 0,0:00:54.58,0:00:56.06,Story,,0,0,0,,{\an8\pos(360,123)\fs49\1c&H1FDDFF&\fad(41,41)}a plate with it.
+Dialogue: 0,0:00:56.06,0:00:57.65,Story,,0,0,0,,{\an8\pos(360,123)\fs49\1c&H1FDDFF&\fad(41,41)}Two soft taps,
+Dialogue: 0,0:00:57.65,0:00:59.80,Story,,0,0,0,,{\an8\pos(360,58)\fs49\1c&H1FDDFF&\fad(41,41)}then a hard one.
+Dialogue: 0,0:00:59.80,0:01:01.04,Story,,0,0,0,,{\pos(360,1116)\fs49\1c&H1FDDFF&\fad(41,41)}I turned
+Dialogue: 0,0:01:01.04,0:01:02.33,Story,,0,0,0,,{\pos(360,1116)\fs49\1c&H1FDDFF&\fad(41,41)}to look at\Nthe temple bell.
+Dialogue: 0,0:01:02.33,0:01:05.23,Story,,0,0,0,,{\pos(360,1160)\fs49\1c&H1FDDFF&\fad(41,41)}Amma, I won't\Nleave you!
+Dialogue: 0,0:01:05.23,0:01:06.45,Story,,0,0,0,,{\pos(360,1116)\fs49\1c&H1FDDFF&\fad(41,41)}Then run!
+Dialogue: 0,0:01:06.45,0:01:08.34,Story,,0,0,0,,{\pos(360,1116)\fs49\1c&H1FDDFF&\fad(41,41)}Save your mother!
+Dialogue: 0,0:01:08.34,0:01:10.74,Story,,0,0,0,,{\pos(360,1116)\fs49\1c&H1FDDFF&\fad(41,41)}I ran back\Nto Grandpa.
+Dialogue: 0,0:01:10.74,0:01:13.46,Story,,0,0,0,,{\pos(360,1160)\fs46\1c&H1FDDFF&\fad(41,41)}He lifted me\Nonto his shoulders.
+Dialogue: 0,0:01:13.46,0:01:14.90,Story,,0,0,0,,{\pos(360,1116)\fs49\1c&H1FDDFF&\fad(41,41)}With the bangle,
+Dialogue: 0,0:01:14.90,0:01:16.81,Story,,0,0,0,,{\pos(360,1160)\fs49\1c&H1FDDFF&\fad(41,41)}I tapped the bell\Ntwice, softly.
+Dialogue: 0,0:01:16.81,0:01:18.00,Story,,0,0,0,,{\an8\pos(360,58)\fs46\1c&H1FDDFF&\fad(41,41)}And the third time,
+Dialogue: 0,0:01:18.00,0:01:19.90,Story,,0,0,0,,{\an8\pos(360,58)\fs42\1c&H1FDDFF&\fad(41,41)}with all my strength!
+Dialogue: 0,0:01:19.90,0:01:21.98,Story,,0,0,0,,{\pos(360,1116)\fs49\1c&H1FDDFF&\fad(41,41)}The whole village\Nfroze.
+Dialogue: 0,0:01:21.98,0:01:23.27,Story,,0,0,0,,{\pos(360,1116)\fs49\1c&H1FDDFF&\fad(41,41)}Even the tear
+Dialogue: 0,0:01:23.27,0:01:24.90,Story,,0,0,0,,{\pos(360,1116)\fs49\1c&H1FDDFF&\fad(41,41)}on Amma's cheek\Nstood still.
+Dialogue: 0,0:01:24.90,0:01:28.42,Story,,0,0,0,,{\pos(360,1116)\fs49\1c&H1FDDFF&\fad(41,41)}Then I heard\Nsomeone laugh.
+Dialogue: 0,0:01:28.42,0:01:29.95,Story,,0,0,0,,{\pos(360,1116)\fs49\1c&H1FDDFF&\fad(41,41)}Both of the\Nchief's ears
+Dialogue: 0,0:01:29.95,0:01:31.40,Story,,0,0,0,,{\an8\pos(360,123)\fs49\1c&H1FDDFF&\fad(41,41)}were plugged\Nwith wax.
+Dialogue: 0,0:01:31.40,0:01:33.89,Story,,0,0,0,,{\pos(360,1116)\fs49\1c&H1FDDFF&\fad(41,41)}He wasn't\Nlooking at me.
+Dialogue: 0,0:01:33.89,0:01:36.31,Story,,0,0,0,,{\pos(360,1160)\fs49\1c&H1FDDFF&\fad(41,41)}His hand was\Non Amma's throat.
+Dialogue: 0,0:01:36.31,0:01:39.00,Story,,0,0,0,,{\pos(360,1116)\fs46\1c&H1FDDFF&\fad(41,41)}Ring your bell now.

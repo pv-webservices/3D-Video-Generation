@@ -1,0 +1,21 @@
+{
+  "cue": 9,
+  "take": "09-3e79d3a244.wav",
+  "seconds": 5,
+  "tempo": 0.91,
+  "gain": 1.1,
+  "speech": [
+    0.09,
+    3.46
+  ],
+  "speechFrames": [
+    2,
+    83
+  ],
+  "pauseFrames": [
+    [
+      22,
+      30
+    ]
+  ]
+}

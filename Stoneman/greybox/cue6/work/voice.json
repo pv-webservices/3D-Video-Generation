@@ -1,0 +1,16 @@
+{
+  "cue": 6,
+  "take": "06-68cabe0eab.wav",
+  "seconds": 4,
+  "tempo": 1,
+  "gain": -0.7,
+  "speech": [
+    0.12,
+    3.51
+  ],
+  "speechFrames": [
+    3,
+    84
+  ],
+  "pauseFrames": []
+}

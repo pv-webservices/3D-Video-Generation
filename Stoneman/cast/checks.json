@@ -1,0 +1,146 @@
+[
+  {
+    "id": "cutter",
+    "checks": {
+      "Lid opening -1": [
+        0.025,
+        0.89,
+        1.18
+      ],
+      "Ankle -1 displacement mm": 0,
+      "Flex -1": 84.4304,
+      "Gaze travel mm -1": 22,
+      "Tool axis offset mm -1": 0,
+      "Lid opening 1": [
+        0.025,
+        0.89,
+        1.18
+      ],
+      "Ankle 1 displacement mm": 0,
+      "Flex 1": 84.4304,
+      "Gaze travel mm 1": 22,
+      "Tool axis offset mm 1": 0
+    },
+    "heightMeters": 1.7113
+  },
+  {
+    "id": "elder",
+    "checks": {
+      "Lid opening -1": [
+        0.025,
+        0.89,
+        1.18
+      ],
+      "Ankle -1 displacement mm": 0,
+      "Flex -1": 84.4304,
+      "Gaze travel mm -1": 21.67,
+      "Tool axis offset mm -1": 0,
+      "Lid opening 1": [
+        0.025,
+        0.89,
+        1.18
+      ],
+      "Ankle 1 displacement mm": 0,
+      "Flex 1": 84.4304,
+      "Gaze travel mm 1": 21.67,
+      "Tool axis offset mm 1": 0
+    },
+    "heightMeters": 1.6693
+  },
+  {
+    "id": "falguni",
+    "checks": {
+      "Lid opening -1": [
+        0.025,
+        0.89,
+        1.18
+      ],
+      "Ankle -1 displacement mm": 0,
+      "Flex -1": 84.4304,
+      "Gaze travel mm -1": 20.768,
+      "Tool axis offset mm -1": 0,
+      "Lid opening 1": [
+        0.025,
+        0.89,
+        1.18
+      ],
+      "Ankle 1 displacement mm": 0,
+      "Flex 1": 84.4304,
+      "Gaze travel mm 1": 20.768,
+      "Tool axis offset mm 1": 0
+    },
+    "heightMeters": 1.6033
+  },
+  {
+    "id": "helper",
+    "checks": {
+      "Lid opening -1": [
+        0.025,
+        0.89,
+        1.18
+      ],
+      "Ankle -1 displacement mm": 0,
+      "Flex -1": 84.4304,
+      "Gaze travel mm -1": 22,
+      "Tool axis offset mm -1": 0,
+      "Lid opening 1": [
+        0.025,
+        0.89,
+        1.18
+      ],
+      "Ankle 1 displacement mm": 0,
+      "Flex 1": 84.4304,
+      "Gaze travel mm 1": 22,
+      "Tool axis offset mm 1": 0
+    },
+    "heightMeters": 1.7199
+  },
+  {
+    "id": "youth",
+    "checks": {
+      "Lid opening -1": [
+        0.025,
+        0.89,
+        1.18
+      ],
+      "Ankle -1 displacement mm": 0,
+      "Flex -1": 84.4304,
+      "Gaze travel mm -1": 19.7638,
+      "Tool axis offset mm -1": 0,
+      "Lid opening 1": [
+        0.025,
+        0.89,
+        1.18
+      ],
+      "Ankle 1 displacement mm": 0,
+      "Flex 1": 84.4304,
+      "Gaze travel mm 1": 19.7638,
+      "Tool axis offset mm 1": 0
+    },
+    "heightMeters": 1.656
+  },
+  {
+    "id": "carrier",
+    "checks": {
+      "Lid opening -1": [
+        0.025,
+        0.89,
+        1.18
+      ],
+      "Ankle -1 displacement mm": 0,
+      "Flex -1": 84.4304,
+      "Gaze travel mm -1": 20.768,
+      "Tool axis offset mm -1": 0,
+      "Lid opening 1": [
+        0.025,
+        0.89,
+        1.18
+      ],
+      "Ankle 1 displacement mm": 0,
+      "Flex 1": 84.4304,
+      "Gaze travel mm 1": 20.768,
+      "Tool axis offset mm 1": 0
+    },
+    "heightMeters": 1.6036
+  }
+]

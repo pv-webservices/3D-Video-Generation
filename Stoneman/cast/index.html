@@ -1,0 +1,48 @@
+<!doctype html><html lang="en"><meta charset="UTF-8"><title>Stoneman | Cast</title><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,"><script type="importmap">{"imports":{"three":"/vendor/build/three.module.js","three/addons/":"/vendor/examples/jsm/"}}</script>
+<link rel="stylesheet" href="cast.css">
+<body>
+<header><b>STONEMAN</b><span>Character studies</span><a href="sheets/lineup.png">Cast sheet ↗</a></header>
+<main>
+ <section aria-label="Model view"><div id="view"></div><div id="angles">
+  <button data-angle="0">Front</button><button data-angle="90">Profile</button><button data-angle="40">Three-quarter</button>
+ </div></section>
+ <aside>
+  <small id="num"></small>
+  <h1 id="title"></h1><p id="role"></p>
+  <label for="who">Character</label><select id="who"></select>
+  <label for="angle">View angle <output id="deg"></output></label><input type="range" min="-180" max="180" value="0" id="angle">
+  <label for="pose">Pose</label>
+  <select id="pose"><option value="stand">Standing</option><option value="bend">Knee bend</option><option value="grip">Hammer and chisel</option><option value="carry">Water pot</option></select>
+  <label for="emotion">Expression and gaze</label>
+  <select id="emotion"><option value="steady">Neutral</option><option value="left">Look left</option><option value="right">Look right</option><option value="wary">Alarm</option><option value="strain">Effort</option><option value="grief">Grief</option><option value="relief">Relief</option><option value="blink">Blink</option></select>
+  <label for="crop">Framing</label><select id="crop"><option value="pose">Full body</option><option value="face">Portrait</option><option value="hand">Right hand</option><option value="knees">Knees</option></select>
+  <div class="links"><a id="sheet">Turnaround ↗</a><a id="model" download>Rest model ↓</a></div>
+  <div class="links"><a href="sheets/acting.png">Expression sheet</a><a href="sheets/movement.png">Pose tests</a></div>
+ </aside>
+</main>
+<script type="module">
+import * as studio from './studio.js'
+import {plate} from './sheets.js'
+window.plate=plate
+if(!location.search.includes('render')) {
+ const el=id=>document.getElementById(id)
+ studio.cast.forEach((d,i)=>el('who').add(new Option(d.name+(i<2?(i?' · older':' · younger'):''),i)))
+ function refresh(){
+  const i=+el('who').value,angle=+el('angle').value,d=studio.cast[i],crop=el('crop').value
+  el('num').textContent='CHARACTER   /   0'+(i+1)
+  el('title').textContent=d.name
+  el('role').textContent=d.label
+  el('deg').textContent=angle+'°'
+  el('sheet').href='sheets/'+d.id+'.png'
+  el('model').href='models/'+d.id+'.glb'
+  const canvas=studio.draw(i,angle,el('pose').value,el('emotion').value,crop==='pose'?850:1024,1100,crop)
+  el('view').replaceChildren(canvas)
+  for(const b of document.querySelectorAll('button'))b.setAttribute('aria-pressed',angle===+b.dataset.angle)
+ }
+ for(const b of document.querySelectorAll('button'))b.onclick=()=>{el('angle').value=b.dataset.angle;refresh()}
+ for(const input of document.querySelectorAll('input,select'))input.oninput=refresh
+ refresh()
+}
+window.studio=studio
+</script>

@@ -1,0 +1,32 @@
+[
+  {
+    "cue": 2,
+    "text": "बेटा, भूख लगी है ना?",
+    "role": "amma",
+    "voice": "hf_beta",
+    "take": "hf_beta-589e85c96c8ab1.wav",
+    "start": 3.885,
+    "end": 5.337,
+    "tempo": 1.145
+  },
+  {
+    "cue": 24,
+    "text": "बेटा, सुबह की धूप तुझे जला देगी।",
+    "role": "amma",
+    "voice": "hf_beta",
+    "take": "hf_beta-6fb33a4b74a28e.wav",
+    "start": 73.205,
+    "end": 76.078,
+    "tempo": 0.8183
+  },
+  {
+    "cue": 25,
+    "text": "मेरे पास आ जा।",
+    "role": "amma",
+    "voice": "hf_beta",
+    "take": "hf_beta-11c51dad4b9b73.wav",
+    "start": 76.465,
+    "end": 77.672,
+    "tempo": 1.1347
+  }
+]

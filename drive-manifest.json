@@ -404,6 +404,61 @@
   "mtime": 1797946888,
   "sha256": "87772c43d152f016b698372814f80c4d2ff83f7835d791f21a4975701b72f8a8"
  },
+ "Bhabhi/Part1/Director/Bhabhi-Part-1-Director-Clean.mp4": {
+  "size": 163420635,
+  "mtime": 1797978182,
+  "sha256": "a020f9df1425b595268cb8cc6121e01a35ebf87d3f6682e24d0bf7b7c53fe4ca"
+ },
+ "Bhabhi/Part1/Director/Bhabhi-Part-1-Director-Project-Cast.mp4": {
+  "size": 163501511,
+  "mtime": 1797978184,
+  "sha256": "04f2facb71e034550edd6c7fd4681a6f999a4abcf81842c47f1fcc651edc6ab3"
+ },
+ "Bhabhi/Part1/Director/Bhabhi-Part-1-Director.mp4": {
+  "size": 106380800,
+  "mtime": 1797978182,
+  "sha256": "19b1504000821dddb21680e0b0ec090764dd41da602d5ea53669e2a393e91d46"
+ },
+ "Bhabhi/Part1/Director/Cover.jpg": {
+  "size": 273885,
+  "mtime": 1797977537,
+  "sha256": "4acfc3a37c256ef953d32d4e1263215ae39cf95921e959a198be1ab2e9c005fc"
+ },
+ "Bhabhi/Part1/Director/objects.glb": {
+  "size": 129992,
+  "mtime": 1797942637,
+  "sha256": "a32891d79253a5c9c80c8b25907715f8d5d55e0d3d5f128f420b9beb0a45550e"
+ },
+ "Bhabhi/Part1/Director/work/Performances.jpg": {
+  "size": 262460,
+  "mtime": 1797978171,
+  "sha256": "8e958a37f36b30530c15631bf41c1a6ad3769fd7625b0436ba261370f9b69c49"
+ },
+ "Bhabhi/Part1/Director/work/cast.wav": {
+  "size": 4260044,
+  "mtime": 1797976962,
+  "sha256": "844847479a4e25cc27943dd9940e98b6445ce024b4d3509c0863be0dc9b4aee3"
+ },
+ "Bhabhi/Part1/Director/work/castMix.wav": {
+  "size": 8520044,
+  "mtime": 1797977522,
+  "sha256": "7cf112b13c74890c261a15f323380891335c61977d2e637379ad5f5f239e05fe"
+ },
+ "Bhabhi/Part1/Director/work/effects.wav": {
+  "size": 8520044,
+  "mtime": 1797977510,
+  "sha256": "d7e449507a728b228b596d06433257bcb7784ebc4d26a2959df81d00538259c6"
+ },
+ "Bhabhi/Part1/Director/work/mix.wav": {
+  "size": 8520044,
+  "mtime": 1797977517,
+  "sha256": "c37d5b46604654762e5ed28b29bfe2033ca5decafb33ddb0df96dceebba6e61a"
+ },
+ "Bhabhi/Part1/Director/work/score.wav": {
+  "size": 8520044,
+  "mtime": 1797977510,
+  "sha256": "c99292925644f3242b622a0ee319315435f25f07b6312d4fb06444f0a0bfa4a2"
+ },
  "Bhabhi/Part1/work/01-d9c243d678.wav": {
   "size": 69164,
   "mtime": 1797943772,

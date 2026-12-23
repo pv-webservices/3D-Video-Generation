@@ -2204,10 +2204,30 @@
   "mtime": 1797946376,
   "sha256": "d4f30b14a40f1a25555095a7f34757181842c4eb5dac718e64c0bb305edd1d6e"
  },
+ "Pishach/Part1/Director/Amma-Preview.mp4": {
+  "size": 17290239,
+  "mtime": 1798013620,
+  "sha256": "94bb28ee4c37707163978ef0b3d28a5374c2a0f2a5be55a87752ea294e1b496d"
+ },
  "Pishach/Part1/Director/Cover.jpg": {
   "size": 268057,
   "mtime": 1798010996,
   "sha256": "f5d46f7ac208e0417e8d4eefcfe88699cf2ccd148694be104a6c78a5c7500942"
+ },
+ "Pishach/Part1/Director/Pishachon-Ka-Gaon-Part-1-Director-Amma-Clean.mp4": {
+  "size": 157768873,
+  "mtime": 1798013558,
+  "sha256": "db6a9a40f93904e6a1ca347c0df6b2f059c6acfab9fefac6a00384dce1a38300"
+ },
+ "Pishach/Part1/Director/Pishachon-Ka-Gaon-Part-1-Director-Amma-Project-Cast.mp4": {
+  "size": 157830807,
+  "mtime": 1798013562,
+  "sha256": "df4ce36c2d07637c20d1ba7957961639057c0948779b1579b38e2d53c9f7026d"
+ },
+ "Pishach/Part1/Director/Pishachon-Ka-Gaon-Part-1-Director-Amma.mp4": {
+  "size": 102932458,
+  "mtime": 1798013555,
+  "sha256": "14e4db65fa70c3133f44e56d15d2054bd16f732fbe8f53ccb32ff562353021ce"
  },
  "Pishach/Part1/Director/Pishachon-Ka-Gaon-Part-1-Director-Clean.mp4": {
   "size": 157770080,
@@ -2228,6 +2248,41 @@
   "size": 133196,
   "mtime": 1797876298,
   "sha256": "0dc19deab1c0e848f1ce10777d0a2d87fe24c95c9eec16442dd21db9b3a0398e"
+ },
+ "Pishach/Part1/Director/work/Amma/D-15.wav": {
+  "size": 65564,
+  "mtime": 1798013472,
+  "sha256": "558a5536d73319033fb92e76672eb60f07c27e983df83ef464781a5970d3f91f"
+ },
+ "Pishach/Part1/Director/work/Amma/D-202.wav": {
+  "size": 61724,
+  "mtime": 1798013472,
+  "sha256": "4216ca3c6a9ca4470b186712f880a990b1a321c7dcab7fc931755320486f3afc"
+ },
+ "Pishach/Part1/Director/work/Amma/D-213.wav": {
+  "size": 34604,
+  "mtime": 1798013472,
+  "sha256": "76195a67e7c330ca3555fbf57e6443e6199ca69e9caeca90a37ddfeda626521e"
+ },
+ "Pishach/Part1/Director/work/Amma/D-27.wav": {
+  "size": 112172,
+  "mtime": 1798013472,
+  "sha256": "da4a72990dffed58be51453042255dbd20f06367639c4f48953dc02685ed903c"
+ },
+ "Pishach/Part1/Director/work/Amma/D-castMix.wav": {
+  "size": 9696044,
+  "mtime": 1798013491,
+  "sha256": "0ccc8a08b4ed5305f04faa73a6aa76a6fb85bd2e75e1a7f306ab0f72eeae23e8"
+ },
+ "Pishach/Part1/Director/work/Amma/D-dialogue.wav": {
+  "size": 4848044,
+  "mtime": 1798013490,
+  "sha256": "7d48ca6f2bcee402dcb67900679a26a7a6ee8d1ec093714f163bb40e0a936a64"
+ },
+ "Pishach/Part1/Director/work/Amma/D-mix.wav": {
+  "size": 9696044,
+  "mtime": 1798013490,
+  "sha256": "bbeb3e4b7198dcd3471c7899159af377c6f057267c8047dbd8acf9fb3925beed"
  },
  "Pishach/Part1/Director/work/Performances.jpg": {
   "size": 264719,

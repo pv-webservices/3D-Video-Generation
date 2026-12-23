@@ -17184,6 +17184,61 @@
   "mtime": 1797947041,
   "sha256": "50cfeaf419122a332ded634d86dad723b3dab7728322730af823b2a8fbf420e2"
  },
+ "Pishach/Series/Thumbnails/All-Parts.jpg": {
+  "size": 953696,
+  "mtime": 1798042154,
+  "sha256": "153fc5ebfc91c3e6ec0d2c0411437ac63445bd015306fe11ed6075025b06e713"
+ },
+ "Pishach/Series/Thumbnails/Part-1.jpg": {
+  "size": 547066,
+  "mtime": 1798042145,
+  "sha256": "33190bfdef47a7869cfabf40ba984914f1316bf053d5371e202b3f0b614ebb43"
+ },
+ "Pishach/Series/Thumbnails/Part-2.jpg": {
+  "size": 600557,
+  "mtime": 1798042146,
+  "sha256": "3ea6248b6a01f4d27fc8124246671b5ebe7d055f59fd3b881fcc17e9272e962a"
+ },
+ "Pishach/Series/Thumbnails/Part-3.jpg": {
+  "size": 618372,
+  "mtime": 1798042147,
+  "sha256": "282298b12657105935887c9dcc337d6c26ff1d55bcb7667de9ed7c940e24c275"
+ },
+ "Pishach/Series/Thumbnails/Part-4.jpg": {
+  "size": 613739,
+  "mtime": 1798042148,
+  "sha256": "e5ceeb08f0d62291eac3b7facbfc87499bb3ace367df8c359cb7fca0e867d8eb"
+ },
+ "Pishach/Series/Thumbnails/Part-5.jpg": {
+  "size": 638212,
+  "mtime": 1798042149,
+  "sha256": "723985feed0672fa90d01851eff227a45c3529608d72d9eb3d599dd784bef6d2"
+ },
+ "Pishach/Series/Thumbnails/Part-6.jpg": {
+  "size": 463918,
+  "mtime": 1798042150,
+  "sha256": "b458b70c0e9506856703f7ddb15c24f8aade6a560f620d14efeaa2d6780a635f"
+ },
+ "Pishach/Series/Thumbnails/Part-7.jpg": {
+  "size": 547606,
+  "mtime": 1798042151,
+  "sha256": "cfe2030fabeb65fbf5ec235f279a884de08dbfd0afbec326920f586951927119"
+ },
+ "Pishach/Series/Thumbnails/Part-8.jpg": {
+  "size": 559242,
+  "mtime": 1798042152,
+  "sha256": "991221c2e6420287235b865a732de36a62fa1a863ce194a58d9f3a49c15e7321"
+ },
+ "Pishach/Series/Thumbnails/Pishach-Thumbnails.zip": {
+  "size": 6830306,
+  "mtime": 1798042191,
+  "sha256": "61f763c5f6cc74d74ada5fcc8fa8865e24697e307bb40d3161bf7d738f848cda"
+ },
+ "Pishach/Series/Thumbnails/Pishachon-Ka-Gaon.png": {
+  "size": 2240686,
+  "mtime": 1798041967,
+  "sha256": "85e87c610748c547621ddbfad1efac18f3d305a6b4c9e1f5dac7b9903761ff9c"
+ },
  "Pishach/Signoff/.tools/numpy/_core/tests/data/astype_copy.pkl": {
   "size": 716,
   "mtime": 1797936019,

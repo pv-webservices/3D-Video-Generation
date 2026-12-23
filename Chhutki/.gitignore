@@ -1,0 +1,11 @@
+work/*
+!work/film.json
+!work/reel.json
+!work/Mark.ass
+!work/Cover.ass
+!work/Hindi.ass
+!work/Reel.ass
+*.jpg
+*.png
+*.glb
+__pycache__/

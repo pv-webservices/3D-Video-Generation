@@ -1,0 +1,90 @@
+{
+  "captions": {
+    "count": 48,
+    "minimumMargin": 87
+  },
+  "Cast-Hindi.mp4": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "width": 720,
+        "height": 1280,
+        "r_frame_rate": "24/1",
+        "duration": "26.625000",
+        "nb_frames": "639",
+        "side_data_list": [
+          {}
+        ]
+      },
+      {
+        "codec_name": "aac",
+        "channels": 2,
+        "r_frame_rate": "0/0",
+        "duration": "26.625000",
+        "nb_frames": "1250"
+      }
+    ],
+    "lufs": -16.0,
+    "truePeak": -1.8,
+    "markedFrames": 639,
+    "minimumContrast": 95.4
+  },
+  "Chhutki-Part-1.mp4": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "width": 720,
+        "height": 1280,
+        "r_frame_rate": "24/1",
+        "duration": "73.000000",
+        "nb_frames": "1752",
+        "side_data_list": [
+          {}
+        ]
+      },
+      {
+        "codec_name": "aac",
+        "channels": 2,
+        "r_frame_rate": "0/0",
+        "duration": "73.000000",
+        "nb_frames": "3423"
+      }
+    ],
+    "lufs": -16.0,
+    "truePeak": -1.7,
+    "markedFrames": 1752,
+    "minimumContrast": 41.9
+  },
+  "Chhutki-Part-1-Clean.mp4": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "width": 720,
+        "height": 1280,
+        "r_frame_rate": "24/1",
+        "duration": "73.000000",
+        "nb_frames": "1752",
+        "side_data_list": [
+          {}
+        ]
+      },
+      {
+        "codec_name": "aac",
+        "channels": 2,
+        "r_frame_rate": "0/0",
+        "duration": "73.000000",
+        "nb_frames": "3423"
+      }
+    ],
+    "lufs": -16.0,
+    "truePeak": -1.7,
+    "markedFrames": 1752,
+    "minimumContrast": 42.0
+  }
+}

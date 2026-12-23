@@ -1,3 +1,7 @@
+# Chhutki review log
+
+Keep the two missing canines clear of the nose ring at 60 seconds. Scale the newborn mouth by its resting height before applying the expression. Check the blink and hiccup against the visible teeth at 32 seconds.
+
 # Caramelo review log
 
 1. Keep the levee visible while it gives way. In shot 3, the initial wave crests hid the embankment. Widen the camera framing, lower the crest amplitude, stagger the debris and check F120.

@@ -1,0 +1,16 @@
+﻿[Script Info]
+ScriptType: v4.00+
+PlayResX: 720
+PlayResY: 1280
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Story,Nirmala UI,65,&H00E4F3FF,&H00FFFFFF,&H000D0616,&H52000000,-1,0,0,0,100,100,0,0,1,5,1,2,20,20,200,1
+Style: Mark,Arial,32,&H3BFFFFFF,&H00FFFFFF,&H50150C12,&H8C000000,-1,0,0,0,100,100,0,0,1,1.6,1,8,0,0,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:03.00,Story,,0,0,0,,{\an2\pos(360,921)\fs58\1c&HF3F8FF&\bord4}भाग १
+Dialogue: 0,0:00:00.00,0:00:03.00,Story,,0,0,0,,{\an2\pos(360,1049)\fs91\1c&H30CEFF&\bord4}छुटकी के दो दाँत
+Dialogue: 0,0:00:00.00,0:00:03.00,Story,,0,0,0,,{\an2\pos(360,1120)\fs58\1c&HF3F8FF&\bord4}दाई माँ की मुस्कान

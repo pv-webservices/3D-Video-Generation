@@ -8,6 +8,10 @@ Burn `@the.horror.storiesss` into the picture once, from the first frame through
 
 Keep the handle readable at phone size with subtle contrast against light and dark scenes. Position it inside the safe area, clear of faces, key action, captions and platform controls.
 
+## Cover titles on the first frame
+
+An ASS fade starts with invisible letters. For a single still, strip the fade from the cover track and keep any handle already in the source frame. See Chhutki/finish.py. Inspect the saved JPEG for the title, part number and one handle.
+
 ## Start from the verified look
 
 - Read `comparison/README.md` for the six reference films. Use `comparison/refs.jpg` for their original visual targets, `comparison/Before-and-after.jpg` for matched examples and `caramelo/preview/storyboard.jpg` for the revised 26 shots. For motion, use `comparison/Before-and-after.mp4` or the specific source scene. Preserve `comparison/Caramelo-before.mp4` as the original.

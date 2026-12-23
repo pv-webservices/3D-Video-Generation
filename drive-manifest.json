@@ -2279,6 +2279,16 @@
   "mtime": 1798011483,
   "sha256": "b08f3b10418b0c16c1476dbbd86cf599f68ca20b78b034bdc865c3470a465eef"
  },
+ "Pishach/Part1/Director/Pishachon-Ka-Gaon-Part-1-Director-Series-Cast-Clean.mp4": {
+  "size": 157807097,
+  "mtime": 1798024351,
+  "sha256": "25531637ffc98c2ef628db03867102154ef816756bb739b582f7795950ae211b"
+ },
+ "Pishach/Part1/Director/Pishachon-Ka-Gaon-Part-1-Director-Series-Cast.mp4": {
+  "size": 102970682,
+  "mtime": 1798024349,
+  "sha256": "9c1699de546aeb1c949fc98cc37ebce44e14c94933deee068a95a1c83bdc8d52"
+ },
  "Pishach/Part1/Director/Pishachon-Ka-Gaon-Part-1-Director.mp4": {
   "size": 102933665,
   "mtime": 1798011480,
@@ -2348,6 +2358,16 @@
   "size": 4848044,
   "mtime": 1798023498,
   "sha256": "f05a012058c54417426e207e23acfa9820a6ab19e23012fbd907bbacd1f2e3f4"
+ },
+ "Pishach/Part1/Director/work/SeriesCast/Dialogue.wav": {
+  "size": 4848044,
+  "mtime": 1798024344,
+  "sha256": "59f7f67ba74b5e8f107805680f2fd28f32e1d9231fa4351498d520a380107d1a"
+ },
+ "Pishach/Part1/Director/work/SeriesCast/Mix.wav": {
+  "size": 9696044,
+  "mtime": 1798024345,
+  "sha256": "572547f30df82dc3dc5e9a0b7a57baba6f9061b819a99a0be879caf4aa2a33e4"
  },
  "Pishach/Part1/Director/work/cast.wav": {
   "size": 4848044,

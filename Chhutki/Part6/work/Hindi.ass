@@ -1,0 +1,57 @@
+﻿[Script Info]
+ScriptType: v4.00+
+PlayResX: 720
+PlayResY: 1280
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Story,Nirmala UI,65,&H00E4F3FF,&H00FFFFFF,&H000D0616,&H52000000,-1,0,0,0,100,100,0,0,1,5,1,2,20,20,200,1
+Style: Mark,Arial,32,&H3BFFFFFF,&H00FFFFFF,&H50150C12,&H8C000000,-1,0,0,0,100,100,0,0,1,1.6,1,8,0,0,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.23,0:00:01.28,Story,,0,0,0,,{\an2\pos(360,1080)\fs70\1c&H30CEFF&\bord4\fad(37,38)}तीन झटके।
+Dialogue: 0,0:00:01.28,0:00:03.88,Story,,0,0,0,,{\an2\pos(360,1080)\fs52\1c&H30CEFF&\bord4\fad(37,38)}यानी असली आपा अब भी नीचे थीं।
+Dialogue: 0,0:00:03.90,0:00:04.62,Story,,0,0,0,,{\an2\pos(360,1080)\fs70\1c&H30CEFF&\bord4\fad(37,38)}तो फिर…
+Dialogue: 0,0:00:04.62,0:00:05.62,Story,,0,0,0,,{\an2\pos(360,1080)\fs70\1c&H30CEFF&\bord4\fad(37,38)}ये कौन है?
+Dialogue: 0,0:00:05.66,0:00:06.92,Story,,0,0,0,,{\an2\pos(360,1080)\fs70\1c&H30CEFF&\bord4\fad(37,38)}मैं उस औरत की
+Dialogue: 0,0:00:06.92,0:00:08.71,Story,,0,0,0,,{\an2\pos(360,1080)\fs61\1c&H30CEFF&\bord4\fad(37,38)}पीठ के पीछे खड़ी थी।
+Dialogue: 0,0:00:08.74,0:00:09.41,Story,,0,0,0,,{\an2\pos(360,1080)\fs70\1c&H30CEFF&\bord4\fad(37,38)}फिर भी वो
+Dialogue: 0,0:00:09.41,0:00:11.46,Story,,0,0,0,,{\an2\pos(360,1080)\fs70\1c&H30CEFF&\bord4\fad(37,38)}मुझे घूर रही थी।
+Dialogue: 0,0:00:11.46,0:00:12.24,Story,,0,0,0,,{\an2\pos(360,1080)\fs70\1c&H30CEFF&\bord4\fad(37,38)}नूरी आपा…
+Dialogue: 0,0:00:12.24,0:00:13.75,Story,,0,0,0,,{\an2\pos(360,1080)\fs70\1c&H30CEFF&\bord4\fad(37,38)}इसके पाँव देखो।
+Dialogue: 0,0:00:13.83,0:00:14.49,Story,,0,0,0,,{\an2\pos(360,1080)\fs70\1c&H30CEFF&\bord4\fad(37,38)}एड़ियाँ
+Dialogue: 0,0:00:14.49,0:00:15.75,Story,,0,0,0,,{\an2\pos(360,1080)\fs70\1c&H30CEFF&\bord4\fad(37,38)}आगे थीं।
+Dialogue: 0,0:00:15.78,0:00:16.19,Story,,0,0,0,,{\an2\pos(360,1080)\fs70\1c&H30CEFF&\bord4\fad(37,38)}आपा…
+Dialogue: 0,0:00:16.19,0:00:18.88,Story,,0,0,0,,{\an2\pos(360,1080)\fs52\1c&H30CEFF&\bord4\fad(37,38)}तेरे हाथ इतने ठंडे क्यों हैं?
+Dialogue: 0,0:00:18.90,0:00:20.92,Story,,0,0,0,,{\an2\pos(360,1080)\fs61\1c&H30CEFF&\bord4\fad(37,38)}मैंने रस्सी काट दी।
+Dialogue: 0,0:00:20.92,0:00:21.80,Story,,0,0,0,,{\an2\pos(360,1080)\fs70\1c&H30CEFF&\bord4\fad(37,38)}वो उछली,
+Dialogue: 0,0:00:21.80,0:00:23.58,Story,,0,0,0,,{\an2\pos(360,1080)\fs61\1c&H30CEFF&\bord4\fad(37,38)}और छत से जा चिपकी।
+Dialogue: 0,0:00:23.71,0:00:24.99,Story,,0,0,0,,{\an2\pos(360,1080)\fs70\1c&H30CEFF&\bord4\fad(37,38)}नूरी बेटा…
+Dialogue: 0,0:00:24.99,0:00:27.12,Story,,0,0,0,,{\an2\pos(360,1080)\fs52\1c&H30CEFF&\bord4\fad(37,38)}छुटकी को दूध कब पिलाया था?
+Dialogue: 0,0:00:27.12,0:00:28.56,Story,,0,0,0,,{\an2\pos(360,1080)\fs61\1c&H30CEFF&\bord4\fad(37,38)}आवाज़ अम्मी की थी।
+Dialogue: 0,0:00:28.56,0:00:29.62,Story,,0,0,0,,{\an2\pos(360,1080)\fs70\1c&H30CEFF&\bord4\fad(37,38)}मुँह नहीं।
+Dialogue: 0,0:00:29.62,0:00:30.74,Story,,0,0,0,,{\an2\pos(360,1080)\fs70\1c&H30CEFF&\bord4\fad(37,38)}दीये उठाओ!
+Dialogue: 0,0:00:30.74,0:00:32.00,Story,,0,0,0,,{\an2\pos(360,1080)\fs70\1c&H30CEFF&\bord4\fad(37,38)}सब एक साथ!
+Dialogue: 0,0:00:32.00,0:00:33.26,Story,,0,0,0,,{\an2\pos(360,1080)\fs70\1c&H30CEFF&\bord4\fad(37,38)}सत्ताईस दीये
+Dialogue: 0,0:00:33.26,0:00:34.71,Story,,0,0,0,,{\an2\pos(360,1080)\fs70\1c&H30CEFF&\bord4\fad(37,38)}एक साथ उठे।
+Dialogue: 0,0:00:34.71,0:00:35.56,Story,,0,0,0,,{\an2\pos(360,1080)\fs70\1c&H30CEFF&\bord4\fad(37,38)}वो चीख़ी,
+Dialogue: 0,0:00:35.56,0:00:37.25,Story,,0,0,0,,{\an2\pos(360,1080)\fs70\1c&H30CEFF&\bord4\fad(37,38)}और नीचे आ गिरी।
+Dialogue: 0,0:00:37.33,0:00:38.19,Story,,0,0,0,,{\an2\pos(360,1080)\fs70\1c&H30CEFF&\bord4\fad(37,38)}वहाँ बस
+Dialogue: 0,0:00:38.19,0:00:39.92,Story,,0,0,0,,{\an2\pos(360,1080)\fs70\1c&H30CEFF&\bord4\fad(37,38)}काले बाल बचे थे।
+Dialogue: 0,0:00:40.20,0:00:41.12,Story,,0,0,0,,{\an2\pos(360,1080)\fs70\1c&H30CEFF&\bord4\fad(37,38)}छोटी…
+Dialogue: 0,0:00:41.12,0:00:42.83,Story,,0,0,0,,{\an2\pos(360,1080)\fs70\1c&H30CEFF&\bord4\fad(37,38)}वो अकेली नहीं थी।
+Dialogue: 0,0:00:42.83,0:00:43.44,Story,,0,0,0,,{\an2\pos(360,1080)\fs70\1c&H30CEFF&\bord4\fad(37,38)}गिनो!
+Dialogue: 0,0:00:43.44,0:00:45.04,Story,,0,0,0,,{\an2\pos(360,1080)\fs61\1c&H30CEFF&\bord4\fad(37,38)}सब लड़कियों को गिनो!
+Dialogue: 0,0:00:45.07,0:00:47.20,Story,,0,0,0,,{\an2\pos(360,1080)\fs52\1c&H30CEFF&\bord4\fad(37,38)}पच्चीस। छब्बीस। सत्ताईस।
+Dialogue: 0,0:00:47.20,0:00:48.58,Story,,0,0,0,,{\an2\pos(360,1080)\fs70\1c&H30CEFF&\bord4\fad(37,38)}कोई कम नहीं थी।
+Dialogue: 0,0:00:48.61,0:00:50.35,Story,,0,0,0,,{\an2\pos(360,1080)\fs52\1c&H30CEFF&\bord4\fad(37,38)}लड़कियाँ तो पूरी हैं, आपा।
+Dialogue: 0,0:00:50.35,0:00:52.54,Story,,0,0,0,,{\an2\pos(360,1080)\fs52\1c&H30CEFF&\bord4\fad(37,38)}पर एक परछाईं ज़्यादा है।
+Dialogue: 0,0:00:52.62,0:00:54.40,Story,,0,0,0,,{\an2\pos(360,1080)\fs61\1c&H30CEFF&\bord4\fad(37,38)}दीवार पर कोई बैठी थी।
+Dialogue: 0,0:00:54.40,0:00:56.38,Story,,0,0,0,,{\an2\pos(360,1080)\fs61\1c&H30CEFF&\bord4\fad(37,38)}उसकी बाहें झूल रही थीं।
+Dialogue: 0,0:00:56.40,0:00:57.76,Story,,0,0,0,,{\an2\pos(360,1080)\fs61\1c&H30CEFF&\bord4\fad(37,38)}जैसे किसी बच्चे को
+Dialogue: 0,0:00:57.76,0:00:59.42,Story,,0,0,0,,{\an2\pos(360,1080)\fs70\1c&H30CEFF&\bord4\fad(37,38)}सुला रही हो।
+Dialogue: 0,0:00:59.50,0:01:01.79,Story,,0,0,0,,{\an2\pos(360,1080)\fs61\1c&H30CEFF&\bord4\fad(37,38)}मैंने अपनी गोद देखी।
+Dialogue: 0,0:01:01.97,0:01:02.87,Story,,0,0,0,,{\an2\pos(360,1080)\fs70\1c&H30CEFF&\bord4\fad(37,38)}उसमें सिर्फ़
+Dialogue: 0,0:01:02.87,0:01:04.26,Story,,0,0,0,,{\an2\pos(360,1080)\fs70\1c&H30CEFF&\bord4\fad(37,38)}कपड़ा था।

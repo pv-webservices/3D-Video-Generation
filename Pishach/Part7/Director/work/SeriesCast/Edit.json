@@ -1,0 +1,308 @@
+[
+  {
+    "id": 701,
+    "role": "narrator",
+    "source": "cast edit",
+    "in_time": 0.1,
+    "out_time": 3.724,
+    "speed": 1,
+    "line": "मंदिर के फर्श के नीचे, कोई दस साल से बंद था।"
+  },
+  {
+    "id": 702,
+    "role": "narrator",
+    "source": "cast edit",
+    "in_time": 4.1,
+    "out_time": 7.29,
+    "speed": 1,
+    "line": "उसने दस्तक दी, और अम्मा उसे पहचान गईं।"
+  },
+  {
+    "id": 703,
+    "role": "narrator",
+    "source": "s7",
+    "in_time": 7.725,
+    "out_time": 10.652,
+    "speed": 1,
+    "line": "अम्मा ने कंगन पहना, और कुंडी खोल दी।"
+  },
+  {
+    "id": 704,
+    "role": "narrator",
+    "source": "ret7",
+    "in_time": 11.292,
+    "out_time": 14.278,
+    "speed": 1,
+    "line": "अंधेरे में एक आँख खुली, पर वो झपकी नहीं।"
+  },
+  {
+    "id": 705,
+    "role": "narrator",
+    "source": "ret7",
+    "in_time": 14.975,
+    "out_time": 17.535,
+    "speed": 1,
+    "line": "फिर दूसरी आँख खुली, और वो झपक गई।"
+  },
+  {
+    "id": 706,
+    "role": "narrator",
+    "source": "ret7",
+    "in_time": 19.392,
+    "out_time": 23.009,
+    "speed": 1,
+    "line": "एक आँख पिशाच की थी, और दूसरी मेरे पापा की।"
+  },
+  {
+    "id": 707,
+    "role": "narrator",
+    "source": "local",
+    "in_time": 23.517,
+    "out_time": 26.976,
+    "speed": 1,
+    "line": "पापा बाहर आए, और अम्मा को देखते रह गए।"
+  },
+  {
+    "id": 708,
+    "role": "ma",
+    "source": "sm",
+    "in_time": 27.883,
+    "out_time": 31.012,
+    "speed": 1,
+    "line": "मुझे दरवाज़ा खोलने में दस साल लग गए।"
+  },
+  {
+    "id": 709,
+    "role": "narrator",
+    "source": "s7",
+    "in_time": 31.642,
+    "out_time": 34.353,
+    "speed": 1,
+    "line": "तभी पापा को मेरे दिल की धड़कन सुनाई दी।"
+  },
+  {
+    "id": 710,
+    "role": "narrator",
+    "source": "ret7",
+    "in_time": 35.017,
+    "out_time": 37.685,
+    "speed": 1,
+    "line": "और उनकी पीली आँख मेरी तरफ घूम गई।"
+  },
+  {
+    "id": 711,
+    "role": "papa",
+    "source": "sp",
+    "in_time": 38.617,
+    "out_time": 40.215,
+    "speed": 1,
+    "line": "मुझसे दूर हट जाओ!"
+  },
+  {
+    "id": 712,
+    "role": "narrator",
+    "source": "cast edit",
+    "in_time": 40.725,
+    "out_time": 42.034,
+    "speed": 1,
+    "line": "पर मैं पीछे नहीं हटा।"
+  },
+  {
+    "id": 713,
+    "role": "narrator",
+    "source": "ret7",
+    "in_time": 42.558,
+    "out_time": 45.051,
+    "speed": 1,
+    "line": "मैंने नाना की थाली से वो रोटी उठाई।"
+  },
+  {
+    "id": 714,
+    "role": "narrator",
+    "source": "s7",
+    "in_time": 45.6,
+    "out_time": 47.412,
+    "speed": 1,
+    "line": "और पापा के सामने रख दी।"
+  },
+  {
+    "id": 715,
+    "role": "boy",
+    "source": "ret7",
+    "in_time": 48.175,
+    "out_time": 49.93,
+    "speed": 1,
+    "line": "पापा, भूख लगी है ना?"
+  },
+  {
+    "id": 716,
+    "role": "narrator",
+    "source": "s7",
+    "in_time": 50.642,
+    "out_time": 53.537,
+    "speed": 1,
+    "line": "पापा ने रोटी को देखा, और रोने लगे।"
+  },
+  {
+    "id": 717,
+    "role": "papa",
+    "source": "father alternate",
+    "in_time": 55.017,
+    "out_time": 56.031,
+    "speed": 1,
+    "line": "सूरज बेटा।"
+  },
+  {
+    "id": 718,
+    "role": "narrator",
+    "source": "ret7",
+    "in_time": 57.267,
+    "out_time": 60.702,
+    "speed": 1,
+    "line": "मैंने बाहर देखा, पर वो धूप की बात नहीं कर रहे थे।"
+  },
+  {
+    "id": 719,
+    "role": "narrator",
+    "source": "s7",
+    "in_time": 61.292,
+    "out_time": 62.713,
+    "speed": 1,
+    "line": "सूरज मेरा नाम था।"
+  },
+  {
+    "id": 720,
+    "role": "narrator",
+    "source": "cast edit",
+    "in_time": 63.517,
+    "out_time": 68.273,
+    "speed": 1,
+    "line": "दस साल में पहली बार, किसी ने मुझे मेरे नाम से बुलाया।"
+  },
+  {
+    "id": 721,
+    "role": "nana",
+    "source": "sg",
+    "in_time": 69.35,
+    "out_time": 72.293,
+    "speed": 1,
+    "line": "बेटी, इसे अब भी बचाया जा सकता है।"
+  },
+  {
+    "id": 722,
+    "role": "nana",
+    "source": "sg",
+    "in_time": 72.683,
+    "out_time": 75.82,
+    "speed": 1,
+    "line": "बस सूरज निकलने तक घंटी बजती रहनी चाहिए।"
+  },
+  {
+    "id": 723,
+    "role": "narrator",
+    "source": "s7",
+    "in_time": 76.392,
+    "out_time": 78.51,
+    "speed": 1,
+    "line": "मैं भी इसी तरह इंसान बना था।"
+  },
+  {
+    "id": 724,
+    "role": "narrator",
+    "source": "ret7",
+    "in_time": 78.975,
+    "out_time": 83.97,
+    "speed": 1,
+    "line": "पर रात होते ही, पापा की दूसरी आँख भी पीली होने लगी।"
+  },
+  {
+    "id": 725,
+    "role": "narrator",
+    "source": "s7",
+    "in_time": 85.042,
+    "out_time": 87.852,
+    "speed": 1,
+    "line": "तभी दूर अंधेरे में दो आँखें चमकीं।"
+  },
+  {
+    "id": 726,
+    "role": "narrator",
+    "source": "s7",
+    "in_time": 88.6,
+    "out_time": 90.576,
+    "speed": 1,
+    "line": "फिर दस, और फिर सौ।"
+  },
+  {
+    "id": 727,
+    "role": "narrator",
+    "source": "s7",
+    "in_time": 91.725,
+    "out_time": 93.873,
+    "speed": 1,
+    "line": "मुखिया तो सिर्फ एक गाँव का था।"
+  },
+  {
+    "id": 728,
+    "role": "narrator",
+    "source": "s7",
+    "in_time": 94.35,
+    "out_time": 96.543,
+    "speed": 1,
+    "line": "मुखिया को इन्हीं ने पिशाच बनाया था।"
+  },
+  {
+    "id": 729,
+    "role": "narrator",
+    "source": "ret7",
+    "in_time": 97.6,
+    "out_time": 99.6,
+    "speed": 1,
+    "line": "घंटी की रस्सी टूट चुकी थी।"
+  },
+  {
+    "id": 730,
+    "role": "narrator",
+    "source": "ret7",
+    "in_time": 100.058,
+    "out_time": 103.449,
+    "speed": 1,
+    "line": "किसी को पूरी रात बाहर खड़े होकर घंटी बजानी थी।"
+  },
+  {
+    "id": 731,
+    "role": "narrator",
+    "source": "ret7",
+    "in_time": 104.017,
+    "out_time": 107.877,
+    "speed": 1,
+    "line": "नाना कंगन लेकर बाहर गए, और दरवाज़ा बंद कर लिया।"
+  },
+  {
+    "id": 732,
+    "role": "nana",
+    "source": "sg",
+    "in_time": 108.633,
+    "out_time": 111.622,
+    "speed": 1.013,
+    "line": "इस बार, दरवाज़े के बाहर मैं रहूँगा।"
+  },
+  {
+    "id": 733,
+    "role": "narrator",
+    "source": "ret7",
+    "in_time": 112.975,
+    "out_time": 115.534,
+    "speed": 1,
+    "line": "क्या नाना सूरज निकलने तक बच पाएँगे?"
+  },
+  {
+    "id": 735,
+    "role": "narrator",
+    "source": "Part 2 closing line",
+    "in_time": 119.017,
+    "out_time": 121.108,
+    "speed": 1,
+    "line": "तब तक, पलक मत झपकाना।"
+  }
+]

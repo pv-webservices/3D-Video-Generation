@@ -128,7 +128,7 @@ export function face(head,role,skin){
   }
   if(role==='noori'||role==='ammi')for(let j=0;j<6;j++)oval(55+8*j,-28-10*sin(4*j),1.6,1.6,'#883835')
   if(role==='bi')path('61 63 L49 19 M46 -16 L40 -44',null,2.6,'#a15147')
-  if(role==='girl')oval(-36,-67,3,3,soot)
+  if(role==='girl'&&!p.plain)oval(-36,-67,3,3,soot)
   // The jaw is part of the silhouette, not a second mesh.
   for(let k=0;k<geo.count;k++){
    let z=original[3*k+2];geo.setZ(k,z-.014*jaw*T.MathUtils.smoothstep(-z,.09,.164))

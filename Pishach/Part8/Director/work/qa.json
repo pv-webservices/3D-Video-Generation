@@ -1,0 +1,165 @@
+{
+  "Pishachon-Ka-Gaon-Part-8-Director.mp4": {
+    "video": {
+      "codec_name": "h264",
+      "width": 720,
+      "height": 1280,
+      "r_frame_rate": "24/1",
+      "duration": "155.041667",
+      "nb_frames": "3721",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "audio": {
+      "codec_name": "aac",
+      "sample_rate": "48000",
+      "channels": 2,
+      "r_frame_rate": "0/0",
+      "duration": "155.041000",
+      "nb_frames": "7269"
+    },
+    "levels": {
+      "lufs": -16.1,
+      "peak": -1.5
+    },
+    "brightness": [
+      39.84,
+      106.39
+    ],
+    "still": 0,
+    "markFrames": 3721,
+    "markContrastMin": 64.85,
+    "darkest": 80.71
+  },
+  "Pishachon-Ka-Gaon-Part-8-Director-Clean.mp4": {
+    "video": {
+      "codec_name": "h264",
+      "width": 720,
+      "height": 1280,
+      "r_frame_rate": "24/1",
+      "duration": "155.041667",
+      "nb_frames": "3721",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "audio": {
+      "codec_name": "aac",
+      "sample_rate": "48000",
+      "channels": 2,
+      "r_frame_rate": "0/0",
+      "duration": "155.041000",
+      "nb_frames": "7269"
+    },
+    "levels": {
+      "lufs": -16.1,
+      "peak": -1.5
+    },
+    "brightness": [
+      42.19,
+      109.34
+    ],
+    "still": 0,
+    "markFrames": 3721,
+    "markContrastMin": 64.85,
+    "darkest": 80.71
+  },
+  "accents": [
+    [
+      "thud",
+      0.08,
+      -25.35,
+      -20.14
+    ],
+    [
+      "sting",
+      8.98,
+      -29.86,
+      -19.97
+    ],
+    [
+      "bell",
+      16.81,
+      -35.91,
+      -11.71
+    ],
+    [
+      "bell",
+      49.39,
+      -28.05,
+      -13.98
+    ],
+    [
+      "bell",
+      55.07,
+      -27.17,
+      -25.44
+    ],
+    [
+      "thud",
+      69.68,
+      -29.08,
+      -21.62
+    ],
+    [
+      "snap",
+      76.53,
+      -35.18,
+      -14.72
+    ],
+    [
+      "sting",
+      76.56,
+      -34.93,
+      -15.06
+    ],
+    [
+      "knock",
+      80.86,
+      -32.5,
+      -24.23
+    ],
+    [
+      "knock",
+      81.21,
+      -25.19,
+      -24.5
+    ],
+    [
+      "knock",
+      87.97,
+      -27.23,
+      -22.34
+    ],
+    [
+      "knock",
+      88.72,
+      -30.75,
+      -22.32
+    ],
+    [
+      "knock",
+      89.59,
+      -32.1,
+      -21.68
+    ],
+    [
+      "knock",
+      92.71,
+      -40.83,
+      -14.33
+    ],
+    [
+      "bell",
+      101.88,
+      -35.71,
+      -10.76
+    ]
+  ],
+  "stems": {
+    "voice": -21.42,
+    "music": -29.45,
+    "foley": -27.49
+  }
+}

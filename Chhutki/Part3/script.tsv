@@ -1,0 +1,30 @@
+# मेरी आवाज़ दरवाज़े पर	My voice at the door
+@ 55 still
+narr	रात के दो बजे मैं छुटकी को / कुएँ में सुला रही थी।	At two in the morning I was / rocking Chhutki to sleep in the well.	.25	.25	drip@.3 lullaby@.2*.6
+@ 49 dread
+narr	तभी ऊपर अम्मी के दरवाज़े पर / दस्तक हुई।	Then, up above, someone knocked / on Ammi’s door.	.1	1.1	hush@0 knock@e.15 knock@e.5 knock@e.85
+shadow:noori	अम्मी, दरवाज़ा खोलिए। / बाहर बहुत ठंड है।	Ammi, open the door. / It’s so cold out here.	.2	.35	gust@.1
+narr	वो आवाज़ / मेरी थी।	That voice / was mine.	.15	.45	sting@.8*.9
+noori	लेकिन मैं तो यहाँ हूँ।	But I’m right here.	.1	.25	heart@.2 heart@1.1
+girl	श्श्श! नूरी आपा, / जवाब मत देना।	Shh! Noori Aapa, / don’t answer.	.1	.35
+@ 55 tense
+narr	फिर हर लड़की ने अपनी रोटी का / पहला कौर तोड़ा।	Then every girl tore off / the first bite of her roti.	.15	.15	cloth@1.4
+narr	और एक बाल्टी में रख दिया।	And put it in a bucket.	.1	.3	bucket@.7*.5 bucket@1.3*.4
+noori	ये किसके लिए है?	Who is that for?	.1	.15
+girl	पता नहीं। / बड़ी बी रोज़ माँगती हैं।	No idea. / Badi Bi asks for it every night.	.1	.25
+noori	बड़ी बी? / वो तो दाँत गिनती हैं!	Badi Bi? / But she counts teeth!	.1	.2	boom@.1*.5
+girl	हाँ। / ताकि पता रहे, किसे छिपाना है।	Yes. / So she knows whom to hide.	.15	.4
+narr	बड़ी बी दुश्मन नहीं थीं। / वो इन सबकी पहरेदार थीं।	Badi Bi wasn’t the enemy. / She was their guard.	.15	.4	stone@.2*.4
+@ 49 dread
+bi	लड़की! / तेरे टूटे हुए दाँत कहाँ हैं?	Girl! / Where are your broken fangs?	.2	.25	boom@.05*.7
+noori	दाई माँ के पास। / उनकी मुट्ठी में।	With Dai Maa. / In her fist.	.1	.25
+bi	मैंने उसकी मुट्ठी खोली थी। / वो ख़ाली थी।	I opened her fist. / It was empty.	.1	.5	sting@e.05*.7
+bi	जिसके पास तेरे दाँत हैं, / उसके पास तेरी आवाज़ है।	Whoever has your fangs / has your voice.	.2	.5	rise@e.3*.8
+shadow:noori	अम्मी… / मुझे अंदर आने दीजिए।	Ammi… / let me come inside.	.35	.4	knock@.05 growl@e.0*.5
+noori	अम्मी दरवाज़ा नहीं खोलेंगी। / उन्हें पता है, मैं नीचे हूँ।	Ammi won’t open the door. / She knows I’m down here.	.1	.3
+@ 49 still
+narr	और ऊपर दस्तक / रुक गई।	And up above, the knocking / stopped.	.2	.9	hush@0
+narr	फिर ऊपर से / अम्मी की आवाज़ आई।	Then, from above, / came Ammi’s voice.	.2	.35	drip@.3 gust@e.0
+@ 46.2 dread
+shadow:ammi	नूरी बेटा, छुटकी को ऊपर भेज दे। / दूध का वक़्त हो गया।	Noori dear, send Chhutki up. / It’s time for her milk.	.25	.5	moan@.1*.6
+narr	और छुटकी ने / आँखें खोल दीं।	And Chhutki / opened her eyes.	.3	1.6	sting@e-.35 boom@e-.3*1.1

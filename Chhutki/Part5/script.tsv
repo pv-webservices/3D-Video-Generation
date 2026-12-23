@@ -1,0 +1,36 @@
+# रस्सी के तीन झटके	Three tugs on the rope
+@ 55 sad
+bi	उस ज़माने में / इस कुएँ में पानी था।	Back then, / this well had water in it.	.4	.3	splash@.05 drip@1.4
+noori	फिर आप बचीं कैसे?	Then how did you survive?	.1	.2
+bi	मेरी आपा / मेरे पीछे कूद गई थी।	My big sister / jumped in after me.	.15	.45	splash@e.1*1.3
+narr	आपा ने उन्हें ऊपर धकेल दिया। / और ख़ुद नीचे रह गईं।	She pushed her up. / And stayed down there herself.	.15	.4	drip@.5
+noori	नीचे कहाँ? / कुआँ तो यहीं ख़त्म होता है।	Down where? / The well ends right here.	.1	.3
+@ 49 dread
+narr	बड़ी बी नीचे उतरीं / और एक पल्ला खींचा।	Badi Bi climbed down / and pulled open a hatch.	.15	.55	stone@.5 creak@.7*1.3
+narr	उसके नीचे / एक और कुआँ था।	Beneath it / was another well.	.15	.55	gust@.1 boom@e.0
+bi	साठ साल से, हर रात, / मैं इसमें खाना उतारती हूँ।	For sixty years, every night, / I’ve lowered food into it.	.15	.3	rope@.3*.8
+girl	हमारी रोटी का / पहला कौर…	The first bite / of our rotis…	.1	.4
+@ 55 tense
+bi	एक झटका, / यानी खाना मिल गया।	One tug / means she has the food.	.15	.2	tug@.15
+bi	दो झटके, / यानी मुझे ऊपर खींच लो।	Two tugs / mean pull me up.	.15	.25	tug@.1 tug@.42
+noori	और तीन?	And three?	.1	.3
+bi	तीन झटके लगें, / तो रस्सी काट देना।	If there are three, / cut the rope.	.25	.55	tug@.0 tug@.3 tug@.6 sting@e.05*.6
+narr	साठ साल से हर रात / बस एक ही झटका आता था।	For sixty years, every night, / only one tug ever came.	.15	.35
+@ 49 still
+narr	उस रात भी पोटली नीचे गई। / एक झटका आया।	That night too, the bundle went down. / One tug came.	.15	.6	rope@.1*.8 tug@e.1 hush@0
+narr	और फिर… / दूसरा।	And then… / a second.	.2	.5	heart@.2 tug@e.05 rise@e.05*.8
+bi	आपा…	Aapa…	.15	.3
+@ 55 tense
+bi	खींचो! / सब मिलकर खींचो!	Pull! / Everybody pull!	.05	.15	boom@0*.8 strain@.3
+narr	सत्ताईस लड़कियाँ। / और मैं।	Twenty-seven girls. / And me.	.1	.5	strain@.0*1.2 rope@.2
+narr	अँधेरे से सफ़ेद बाल निकले। / फिर एक चेहरा।	White hair rose from the dark. / Then a face.	.15	.5	breath@.4 creak@1.2
+@ 73.4 sad
+false	छोटी… / मुझे पहचाना?	Little one… / do you know me?	.25	.3
+bi	आपा!	Aapa!	.1	.25
+narr	साठ साल बाद / दो बहनें गले मिलीं।	After sixty years, / two sisters embraced.	.2	.7	home@.1*.8
+@ 46.2 still
+narr	तभी मेरे हाथ में / रस्सी फिर हिली।	Then the rope moved / in my hand again.	.2	.35	creak@.8 hush@0
+narr	एक।	One.	.4	.35	tug@.05*1.2
+narr	दो।	Two.	.4	.5	tug@.05*1.3
+@ 43.6 dread
+narr	तीन।	Three.	.55	1.8	tug@.05*1.6 sting@.1 boom@.1*1.2

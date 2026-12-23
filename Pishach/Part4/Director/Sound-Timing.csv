@@ -1,0 +1,130 @@
+﻿type,start,mouth stops,room until next voice,cue,who or what,text or detail
+music,0.00,,,,Mood changes,dread
+sound,0.06,,,,Snap,strength 0.8
+voice,0.10,3.79,4.21,1,"Boy, narration","मेरी माँ एक पिशाचिनी है, और मैं आधा पिशाच हूँ।"
+sound,2.10,,,,Deep impact,strength 0.7
+voice,4.31,8.98,5.25,2,"Boy, narration","पिछली बार मैंने मंदिर की घंटी बजाई, और पूरा गाँव थम गया।"
+sound,4.93,,,,"Temple bell, hard strike",strength 1.3
+sound,4.95,,,,Title toll,strength 0.8
+voice,9.56,12.61,3.58,3,"Boy, narration","बस मुखिया नहीं रुका, उसके कानों में मोम भरा था।"
+sound,10.89,,,,Pishach growl,strength 0.8
+voice,13.14,15.81,4.46,4,"Boy, narration",और उसका हाथ मेरी अम्मा की गर्दन पर था।
+sound,13.34,,,,Hand grabs,strength 0.9
+sound,13.34,,,,Horror sting,strength 0.4
+sound,16.05,,,,Main theme enters,strength 0.9
+sound,16.10,,,,Title toll,strength 0.6
+music,17.50,,,,Mood changes,tense
+sound,17.52,,,,Pishach growl,strength 0.8
+voice,17.60,20.57,3.58,5,Mukhiya,"घंटी से दूर हट, वरना तेरी माँ नहीं बचेगी।"
+voice,21.18,23.46,2.83,6,"Boy, narration",मैं नाना के कंधों से नीचे उतर आया।
+sound,21.93,,,,Footstep with anklet,strength 0.9
+sound,22.78,,,,Footstep with anklet,strength 0.9
+sound,23.52,,,,Footstep with anklet,strength 0.9
+voice,24.02,26.68,3.50,7,"Boy, narration",तभी मुखिया ने अम्मा के गाल पर आँसू देखा।
+sound,25.70,,,,Small bright chime,strength 1
+sound,25.93,,,,Ghostly moan,strength 0.5
+music,27.17,,,,Mood changes,still
+voice,27.52,28.98,2.08,8,Mukhiya,पिशाच तो रोते नहीं।
+music,29.50,,,,Mood changes,dread
+voice,29.60,31.69,2.79,9,Mukhiya,मतलब तेरी माँ अब भी इंसान है।
+sound,30.62,,,,Deep impact,strength 0.7
+music,32.29,,,,Mood changes,warm
+voice,32.39,34.61,3.00,10,"Boy, narration",अम्मा को अब भी बचाया जा सकता था!
+sound,33.79,,,,Warm family melody,strength 0.9
+music,35.29,,,,Mood changes,tense
+voice,35.39,37.14,2.25,11,"Boy, narration",तभी मुझे दो चीज़ें दिखीं।
+sound,35.59,,,,Heartbeat,strength 1
+sound,36.39,,,,Heartbeat,strength 1
+voice,37.64,41.21,4.38,12,"Boy, narration","मुखिया के कान का मोम, और सीढ़ी पर जलता दीया।"
+sound,37.74,,,,Tick,strength 1
+sound,39.73,,,,Flame,strength 1.1
+music,41.92,,,,Mood changes,sad
+voice,42.02,44.57,3.25,13,"Boy, narration",मैंने अम्मा का कंगन नाना को दे दिया।
+sound,43.54,,,,Bangle clinks,strength 1
+sound,43.87,,,,Cloth moves,strength 1
+voice,45.27,47.76,3.00,14,Boy,"मैं आवाज़ दूँ, तो घंटी बजा देना।"
+voice,48.27,52.07,4.44,15,"Boy, narration","नाना ने कंगन ऊपर उठाया, ताकि मुखिया उन्हें ही देखता रहे।"
+sound,48.32,,,,Cloth moves,strength 1
+sound,49.67,,,,Bangle clinks,strength 1
+music,52.46,,,,Mood changes,dread
+voice,52.71,55.26,3.27,16,Mukhiya,"बजा ले बूढ़े, मुझे कुछ सुनाई नहीं देता!"
+sound,52.74,,,,Tick,strength 0.8
+sound,53.21,,,,Tick,strength 0.8
+sound,55.16,,,,Pishach laughs,strength 0.5
+music,55.88,,,,Mood changes,chase
+voice,55.98,58.13,2.75,17,"Boy, narration",उसे मेरे कदम भी सुनाई नहीं दिए।
+sound,56.08,,,,Crawling on all fours,strength 0.6
+sound,58.62,,,,Crawling on all fours,strength 1
+voice,58.73,61.75,3.62,18,"Boy, narration","मैं पहली बार, चारों हाथ पैरों पर दौड़ रहा था।"
+sound,59.12,,,,Breath,strength 1
+sound,60.44,,,,Crawling on all fours,strength 1
+music,62.25,,,,Mood changes,tense
+voice,62.35,64.70,2.87,19,"Boy, narration",उसे मेरी गंध तक नहीं आई।
+sound,62.83,,,,Breath,strength 1.5
+music,65.12,,,,Mood changes,chase
+voice,65.22,67.58,2.96,20,"Boy, narration",अम्मा के खून ने मुझे छुपा लिया था।
+sound,65.22,,,,Heartbeat,strength 1.1
+sound,66.03,,,,Heartbeat,strength 1.1
+sound,66.83,,,,Heartbeat,strength 1.1
+voice,68.18,70.85,3.25,21,"Boy, narration",मैंने जलता दीया उसके कान के पास कर दिया।
+sound,68.41,,,,Flame,strength 1.2
+sound,71.01,,,,Rising strings,strength 0.5
+music,71.33,,,,Mood changes,still
+sound,71.43,,,,Tick,strength 1.5
+voice,71.43,73.89,3.00,22,Boy,एक। दो। तीन।
+sound,72.43,,,,Tick,strength 1.5
+sound,73.43,,,,Tick,strength 1.6
+music,74.33,,,,Mood changes,tense
+sound,74.38,,,,Flame,strength 1.1
+voice,74.43,75.43,1.96,23,"Boy, narration",मोम पिघल गया।
+sound,74.68,,,,Drip,strength 1.2
+sound,75.08,,,,Drip,strength 1.2
+sound,75.48,,,,Drip,strength 1.2
+music,76.29,,,,Mood changes,chase
+sound,76.34,,,,Deep impact,strength 0.7
+voice,76.39,79.80,4.44,24,"Boy, narration","मुखिया पलटा, और उसने मेरी कलाई पकड़ ली।"
+sound,78.22,,,,Hand grabs,strength 1.3
+sound,78.22,,,,Horror sting,strength 0.9
+voice,80.83,82.58,2.31,25,Boy,"नाना, अब बजाओ!"
+sound,82.68,,,,Rising strings,strength 0.7
+music,83.04,,,,Mood changes,sad
+voice,83.14,84.31,2.67,26,"Boy, narration","दो बार धीरे,"
+sound,84.54,,,,"Temple bell, soft strike",strength 1.2
+sound,85.17,,,,"Temple bell, soft strike",strength 1.2
+voice,85.81,88.09,3.12,27,"Boy, narration","और तीसरी बार, अपनी बेटी के लिए!"
+sound,88.63,,,,Rising strings,strength 1
+sound,88.66,,,,"Temple bell, hard strike",strength 1.5
+sound,88.68,,,,Title toll,strength 1
+music,88.83,,,,Mood changes,still
+voice,88.93,91.09,3.25,28,"Boy, narration",मुखिया की मुस्कान वहीं जम गई।
+sound,89.03,,,,Deep impact,strength 0.6
+music,92.08,,,,Mood changes,tense
+voice,92.18,96.17,4.96,29,"Boy, narration","मैंने अम्मा की तरफ हाथ बढ़ाया, पर मेरा हाथ रुक गया।"
+sound,92.55,,,,Cloth moves,strength 0.9
+sound,94.91,,,,Horror sting,strength 0.6
+sound,94.91,,,,Deep impact,strength 0.8
+voice,97.14,100.57,4.54,30,"Boy, narration","मैं इतना बदल चुका था, कि घंटी ने मुझे भी रोक दिया।"
+sound,100.67,,,,Rising strings,strength 0.4
+music,101.58,,,,Mood changes,warm
+voice,101.68,104.26,3.46,31,"Boy, narration","और तभी, सूरज निकलने लगा।"
+sound,101.88,,,,Warm family melody,strength 0.6
+sound,102.08,,,,Morning birds,strength 0.9
+music,105.04,,,,Mood changes,dread
+voice,105.14,107.46,3.00,32,"Boy, narration","घंटी रुकी, तो मुखिया जाग जाएगा।"
+sound,107.14,,,,Snap,strength 0.5
+voice,108.14,111.89,4.54,33,"Boy, narration","घंटी बजती रही, तो मैं और अम्मा धूप में जल जाएँगे।"
+sound,108.95,,,,"Burning to ash, with a moan",strength 1.2
+sound,110.99,,,,"Burning to ash, with a moan",strength 1
+music,112.58,,,,Mood changes,sad
+voice,112.68,114.70,2.83,34,"Boy, narration",अब फैसला नाना के हाथ में था।
+sound,114.14,,,,Breath,strength 1.2
+voice,115.52,117.42,5.70,35,"Boy, narration",क्या नाना हमें बचा पाएँगे?
+sound,116.62,,,,Small bright chime,strength 1
+sound,118.12,,,,Rising strings,strength 0.5
+music,118.42,,,,Mood changes,dread
+sound,118.72,,,,"Burning to ash, with a moan",strength 0.7
+voice,121.22,123.15,3.83,37,"Boy, narration","तब तक, पलक मत झपकाना।"
+sound,121.22,,,,Heartbeat,strength 1.2
+sound,122.12,,,,Heartbeat,strength 1.2
+sound,124.09,,,,Deep impact,strength 1
+sound,124.11,,,,Horror sting,strength 0.8

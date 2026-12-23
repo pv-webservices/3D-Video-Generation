@@ -1,0 +1,5 @@
+**`take1.wav` — 84 seconds, generated successfully but not saved.**
+
+The local download failed with `PermissionError: [Errno 13] Permission denied`. The approval request also failed.
+
+Exactly one generation was made. No voice profile was created.

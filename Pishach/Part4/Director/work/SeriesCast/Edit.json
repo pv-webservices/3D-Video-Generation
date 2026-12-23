@@ -1,0 +1,326 @@
+[
+  {
+    "id": 401,
+    "role": "narrator",
+    "source": "local",
+    "in_time": 0.1,
+    "out_time": 3.79,
+    "speed": 1,
+    "line": "मेरी माँ एक पिशाचिनी है, और मैं आधा पिशाच हूँ।"
+  },
+  {
+    "id": 402,
+    "role": "narrator",
+    "source": "local",
+    "in_time": 4.308,
+    "out_time": 8.968,
+    "speed": 1,
+    "line": "पिछली बार मैंने मंदिर की घंटी बजाई, और पूरा गाँव थम गया।"
+  },
+  {
+    "id": 403,
+    "role": "narrator",
+    "source": "local",
+    "in_time": 9.558,
+    "out_time": 12.606,
+    "speed": 1,
+    "line": "बस मुखिया नहीं रुका, उसके कानों में मोम भरा था।"
+  },
+  {
+    "id": 404,
+    "role": "narrator",
+    "source": "local",
+    "in_time": 13.142,
+    "out_time": 15.798,
+    "speed": 1,
+    "line": "और उसका हाथ मेरी अम्मा की गर्दन पर था।"
+  },
+  {
+    "id": 405,
+    "role": "chief",
+    "source": "sc",
+    "in_time": 17.6,
+    "out_time": 20.655,
+    "speed": 1,
+    "line": "घंटी से दूर हट, वरना तेरी माँ नहीं बचेगी।"
+  },
+  {
+    "id": 406,
+    "role": "narrator",
+    "source": "local",
+    "in_time": 21.183,
+    "out_time": 23.448,
+    "speed": 1,
+    "line": "मैं नाना के कंधों से नीचे उतर आया।"
+  },
+  {
+    "id": 407,
+    "role": "narrator",
+    "source": "local",
+    "in_time": 24.017,
+    "out_time": 26.674,
+    "speed": 1,
+    "line": "तभी मुखिया ने अम्मा के गाल पर आँसू देखा।"
+  },
+  {
+    "id": 408,
+    "role": "chief",
+    "source": "sc",
+    "in_time": 27.517,
+    "out_time": 29.058,
+    "speed": 1,
+    "line": "पिशाच तो रोते नहीं।"
+  },
+  {
+    "id": 409,
+    "role": "chief",
+    "source": "sc",
+    "in_time": 29.6,
+    "out_time": 31.828,
+    "speed": 1,
+    "line": "मतलब तेरी माँ अब भी इंसान है।"
+  },
+  {
+    "id": 410,
+    "role": "narrator",
+    "source": "local",
+    "in_time": 32.392,
+    "out_time": 34.581,
+    "speed": 1,
+    "line": "अम्मा को अब भी बचाया जा सकता था!"
+  },
+  {
+    "id": 411,
+    "role": "narrator",
+    "source": "local",
+    "in_time": 35.392,
+    "out_time": 37.139,
+    "speed": 1,
+    "line": "तभी मुझे दो चीज़ें दिखीं।"
+  },
+  {
+    "id": 412,
+    "role": "narrator",
+    "source": "local",
+    "in_time": 37.642,
+    "out_time": 41.211,
+    "speed": 1,
+    "line": "मुखिया के कान का मोम, और सीढ़ी पर जलता दीया।"
+  },
+  {
+    "id": 413,
+    "role": "narrator",
+    "source": "local",
+    "in_time": 42.017,
+    "out_time": 44.546,
+    "speed": 1,
+    "line": "मैंने अम्मा का कंगन नाना को दे दिया।"
+  },
+  {
+    "id": 414,
+    "role": "boy",
+    "source": "local",
+    "in_time": 45.267,
+    "out_time": 47.764,
+    "speed": 1,
+    "line": "मैं आवाज़ दूँ, तो घंटी बजा देना।"
+  },
+  {
+    "id": 415,
+    "role": "narrator",
+    "source": "local",
+    "in_time": 48.267,
+    "out_time": 52.069,
+    "speed": 1,
+    "line": "नाना ने कंगन ऊपर उठाया, ताकि मुखिया उन्हें ही देखता रहे।"
+  },
+  {
+    "id": 416,
+    "role": "chief",
+    "source": "sc",
+    "in_time": 52.708,
+    "out_time": 55.383,
+    "speed": 1,
+    "line": "बजा ले बूढ़े, मुझे कुछ सुनाई नहीं देता!"
+  },
+  {
+    "id": 417,
+    "role": "narrator",
+    "source": "local",
+    "in_time": 55.975,
+    "out_time": 58.112,
+    "speed": 1,
+    "line": "उसे मेरे कदम भी सुनाई नहीं दिए।"
+  },
+  {
+    "id": 418,
+    "role": "narrator",
+    "source": "local",
+    "in_time": 58.725,
+    "out_time": 61.746,
+    "speed": 1,
+    "line": "मैं पहली बार, चारों हाथ पैरों पर दौड़ रहा था।"
+  },
+  {
+    "id": 419,
+    "role": "narrator",
+    "source": "local edit",
+    "in_time": 62.35,
+    "out_time": 64.307,
+    "speed": 1,
+    "line": "उसे मेरी गंध तक नहीं आई।"
+  },
+  {
+    "id": 420,
+    "role": "narrator",
+    "source": "local",
+    "in_time": 65.225,
+    "out_time": 67.561,
+    "speed": 1,
+    "line": "अम्मा के खून ने मुझे छुपा लिया था।"
+  },
+  {
+    "id": 421,
+    "role": "narrator",
+    "source": "local",
+    "in_time": 68.183,
+    "out_time": 70.851,
+    "speed": 1,
+    "line": "मैंने जलता दीया उसके कान के पास कर दिया।"
+  },
+  {
+    "id": 422,
+    "role": "boy",
+    "source": "local",
+    "in_time": 71.433,
+    "out_time": 73.884,
+    "speed": 1,
+    "line": "एक। दो। तीन।"
+  },
+  {
+    "id": 423,
+    "role": "narrator",
+    "source": "local edit",
+    "in_time": 74.433,
+    "out_time": 75.576,
+    "speed": 1,
+    "line": "मोम पिघल गया।"
+  },
+  {
+    "id": 424,
+    "role": "narrator",
+    "source": "local",
+    "in_time": 76.392,
+    "out_time": 79.79,
+    "speed": 1,
+    "line": "मुखिया पलटा, और उसने मेरी कलाई पकड़ ली।"
+  },
+  {
+    "id": 425,
+    "role": "boy",
+    "source": "local",
+    "in_time": 80.833,
+    "out_time": 82.582,
+    "speed": 1,
+    "line": "नाना, अब बजाओ!"
+  },
+  {
+    "id": 426,
+    "role": "narrator",
+    "source": "local edit",
+    "in_time": 83.142,
+    "out_time": 84.232,
+    "speed": 1,
+    "line": "दो बार धीरे,"
+  },
+  {
+    "id": 427,
+    "role": "narrator",
+    "source": "local",
+    "in_time": 85.808,
+    "out_time": 88.088,
+    "speed": 1,
+    "line": "और तीसरी बार, अपनी बेटी के लिए!"
+  },
+  {
+    "id": 428,
+    "role": "narrator",
+    "source": "local",
+    "in_time": 88.933,
+    "out_time": 91.086,
+    "speed": 1,
+    "line": "मुखिया की मुस्कान वहीं जम गई।"
+  },
+  {
+    "id": 429,
+    "role": "narrator",
+    "source": "local",
+    "in_time": 92.183,
+    "out_time": 96.162,
+    "speed": 1,
+    "line": "मैंने अम्मा की तरफ हाथ बढ़ाया, पर मेरा हाथ रुक गया।"
+  },
+  {
+    "id": 430,
+    "role": "narrator",
+    "source": "local",
+    "in_time": 97.142,
+    "out_time": 100.548,
+    "speed": 1,
+    "line": "मैं इतना बदल चुका था, कि घंटी ने मुझे भी रोक दिया।"
+  },
+  {
+    "id": 431,
+    "role": "narrator",
+    "source": "local",
+    "in_time": 101.683,
+    "out_time": 104.241,
+    "speed": 1,
+    "line": "और तभी, सूरज निकलने लगा।"
+  },
+  {
+    "id": 432,
+    "role": "narrator",
+    "source": "local",
+    "in_time": 105.142,
+    "out_time": 107.447,
+    "speed": 1,
+    "line": "घंटी रुकी, तो मुखिया जाग जाएगा।"
+  },
+  {
+    "id": 433,
+    "role": "narrator",
+    "source": "local",
+    "in_time": 108.142,
+    "out_time": 111.888,
+    "speed": 1,
+    "line": "घंटी बजती रही, तो मैं और अम्मा धूप में जल जाएँगे।"
+  },
+  {
+    "id": 434,
+    "role": "narrator",
+    "source": "local",
+    "in_time": 112.683,
+    "out_time": 114.686,
+    "speed": 1,
+    "line": "अब फैसला नाना के हाथ में था।"
+  },
+  {
+    "id": 435,
+    "role": "narrator",
+    "source": "local",
+    "in_time": 115.517,
+    "out_time": 117.42,
+    "speed": 1,
+    "line": "क्या नाना हमें बचा पाएँगे?"
+  },
+  {
+    "id": 437,
+    "role": "narrator",
+    "source": "Part 2 closing line",
+    "in_time": 121.217,
+    "out_time": 123.308,
+    "speed": 1,
+    "line": "तब तक, पलक मत झपकाना।"
+  }
+]

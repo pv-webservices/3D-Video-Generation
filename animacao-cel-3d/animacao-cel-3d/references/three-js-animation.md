@@ -132,3 +132,13 @@ When the entire leg follows the ankle, the upper calf can pass through the hem d
 ## Short Hindi takes
 
 Some short generated lines lose the opening sound, or the model substitutes an unrelated sentence. Rehearse the phrase with a lead-in and cut at a quiet boundary. Keep the alternate recording separate from the subtitle text. See `Bhabhi/Part1/retake.py`, `extras.txt` and `dialogue.py`. Recheck the first consonant and last vowel by ear after stretching and again in the final mix. Rebuild the lip envelope if the active part of the take moves.
+
+## Drawn facial features on a continuous head
+
+Separate eye spheres can look pasted on in three-quarter shots. In `Bhabhi/Part1/Director/portrait.js`, shape a single head in sections, recess the sockets, raise the cheek and nose planes and map the drawn features in angular coordinates. Clip each pupil to its changing lid contour. Weight lower-jaw displacement below the mouth. Keep the mapped material out of colour batching in `stage.js`. Check a blink, the widest speech vowel and the far eye during a turn at delivery size.
+
+If a hand belongs to a second actor, a close reverse shot can accidentally reset the elbow or leave bracelets on a different axis. In `stage.js`, `attach` derives the shoulder and wrist in world space and puts the bangles along the last arm segment. Keep that same arm in the cut-in. Compare the last wide frame and first close frame without captions. Check frames near 51 and 84.5 seconds in the Director cut.
+
+## Hands on the ground
+
+If the fingers disappear during a crawl, check the full torso rotation. Undoing the pitch alone still leaves the hand affected by roll and yaw. In `Pishach/Part1/Director/cast.js`, the crawl sets a ground-relative wrist position, transforms it by the inverse body quaternion and separately cancels the body rotation for the palm. Check the planted fingers and the opposite hand's lift from the low camera at 54–56 seconds. Check the stopped pose again after the bell.

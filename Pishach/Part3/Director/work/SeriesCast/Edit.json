@@ -1,0 +1,344 @@
+[
+  {
+    "id": 301,
+    "role": "narrator",
+    "source": "local",
+    "in_time": 0.1,
+    "out_time": 2.947,
+    "speed": 1,
+    "line": "रस्सी टूटते ही मुझे एक धड़कन सुनाई दी।"
+  },
+  {
+    "id": 302,
+    "role": "narrator",
+    "source": "local",
+    "in_time": 3.708,
+    "out_time": 4.874,
+    "speed": 1,
+    "line": "वो मेरी नहीं थी।"
+  },
+  {
+    "id": 303,
+    "role": "narrator",
+    "source": "local",
+    "in_time": 5.433,
+    "out_time": 7.554,
+    "speed": 1,
+    "line": "वो नाना के सीने से आ रही थी।"
+  },
+  {
+    "id": 304,
+    "role": "narrator",
+    "source": "local",
+    "in_time": 8.058,
+    "out_time": 10.559,
+    "speed": 1,
+    "line": "और उसे सुनकर मुझे भूख लग रही थी।"
+  },
+  {
+    "id": 305,
+    "role": "boy",
+    "source": "local",
+    "in_time": 12.183,
+    "out_time": 13.926,
+    "speed": 1,
+    "line": "नाना, मुझसे दूर हट जाओ!"
+  },
+  {
+    "id": 306,
+    "role": "narrator",
+    "source": "local",
+    "in_time": 14.433,
+    "out_time": 16.625,
+    "speed": 1,
+    "line": "उन्होंने अपना हाथ मेरे सामने रख दिया।"
+  },
+  {
+    "id": 307,
+    "role": "nana",
+    "source": "sg",
+    "in_time": 17.225,
+    "out_time": 18.987,
+    "speed": 1,
+    "line": "काटना है तो काट ले बेटा।"
+  },
+  {
+    "id": 308,
+    "role": "nana",
+    "source": "sg",
+    "in_time": 19.6,
+    "out_time": 20.847,
+    "speed": 1,
+    "line": "बस नीचे मत जाना।"
+  },
+  {
+    "id": 309,
+    "role": "narrator",
+    "source": "local",
+    "in_time": 21.558,
+    "out_time": 23.195,
+    "speed": 1,
+    "line": "मैंने उनका हाथ झटक दिया।"
+  },
+  {
+    "id": 310,
+    "role": "narrator",
+    "source": "local",
+    "in_time": 23.808,
+    "out_time": 26.911,
+    "speed": 1,
+    "line": "उन्हें बचाने के लिए मैं सीढ़ियाँ उतरने लगा।"
+  },
+  {
+    "id": 311,
+    "role": "narrator",
+    "source": "local",
+    "in_time": 27.725,
+    "out_time": 30.008,
+    "speed": 1,
+    "line": "नीचे अम्मा बाँहें फैलाए खड़ी थीं।"
+  },
+  {
+    "id": 312,
+    "role": "narrator",
+    "source": "local",
+    "in_time": 30.6,
+    "out_time": 32.74,
+    "speed": 1,
+    "line": "उनके पीछे मुखिया मुस्कुरा रहा था।"
+  },
+  {
+    "id": 313,
+    "role": "chief",
+    "source": "sc",
+    "in_time": 33.35,
+    "out_time": 35.205,
+    "speed": 1,
+    "line": "बस एक सीढ़ी और उतर जा।"
+  },
+  {
+    "id": 314,
+    "role": "chief",
+    "source": "sc",
+    "in_time": 35.558,
+    "out_time": 37.73,
+    "speed": 1,
+    "line": "फिर तुझे कभी भूख नहीं लगेगी।"
+  },
+  {
+    "id": 315,
+    "role": "narrator",
+    "source": "local",
+    "in_time": 38.412,
+    "out_time": 41.503,
+    "speed": 1,
+    "line": "मैंने पैर उठाया ही था कि अम्मा चिल्लाईं।"
+  },
+  {
+    "id": 316,
+    "role": "ma",
+    "source": "sm",
+    "in_time": 41.933,
+    "out_time": 43.313,
+    "speed": 1,
+    "line": "रुक जा बेटा!"
+  },
+  {
+    "id": 317,
+    "role": "boy",
+    "source": "local",
+    "in_time": 44.058,
+    "out_time": 45.917,
+    "speed": 1,
+    "line": "अभी तो आप मुझे बुला रही थीं!"
+  },
+  {
+    "id": 318,
+    "role": "narrator",
+    "source": "local",
+    "in_time": 46.35,
+    "out_time": 48.834,
+    "speed": 1,
+    "line": "अम्मा ने मेरी मुट्ठी की तरफ इशारा किया।"
+  },
+  {
+    "id": 319,
+    "role": "ma",
+    "source": "sm",
+    "in_time": 49.433,
+    "out_time": 51.022,
+    "speed": 1,
+    "line": "तेरे हाथ में क्या है?"
+  },
+  {
+    "id": 320,
+    "role": "narrator",
+    "source": "local",
+    "in_time": 51.892,
+    "out_time": 53.257,
+    "speed": 1,
+    "line": "वही चाँदी का कंगन।"
+  },
+  {
+    "id": 321,
+    "role": "narrator",
+    "source": "local",
+    "in_time": 54.058,
+    "out_time": 56.018,
+    "speed": 1,
+    "line": "बचपन में जब मुझे डर लगता था,"
+  },
+  {
+    "id": 322,
+    "role": "narrator",
+    "source": "local",
+    "in_time": 56.35,
+    "out_time": 58.838,
+    "speed": 1,
+    "line": "अम्मा इसी कंगन से थाली बजाती थीं।"
+  },
+  {
+    "id": 323,
+    "role": "narrator",
+    "source": "local",
+    "in_time": 59.308,
+    "out_time": 61.925,
+    "speed": 1,
+    "line": "दो बार धीरे, और तीसरी बार ज़ोर से।"
+  },
+  {
+    "id": 324,
+    "role": "narrator",
+    "source": "local",
+    "in_time": 62.933,
+    "out_time": 65.153,
+    "speed": 1,
+    "line": "मैंने पलटकर मंदिर की घंटी देखी।"
+  },
+  {
+    "id": 325,
+    "role": "boy",
+    "source": "local",
+    "in_time": 65.85,
+    "out_time": 68.254,
+    "speed": 1,
+    "line": "अम्मा, मैं आपको छोड़कर नहीं जाऊँगा।"
+  },
+  {
+    "id": 326,
+    "role": "ma",
+    "source": "sm",
+    "in_time": 68.808,
+    "out_time": 71.408,
+    "speed": 1,
+    "line": "तो फिर दौड़, और अपनी माँ को बचा ले!"
+  },
+  {
+    "id": 327,
+    "role": "narrator",
+    "source": "local",
+    "in_time": 72.308,
+    "out_time": 74.302,
+    "speed": 1,
+    "line": "मैं वापस नाना के पास भागा।"
+  },
+  {
+    "id": 328,
+    "role": "narrator",
+    "source": "local",
+    "in_time": 74.808,
+    "out_time": 77.011,
+    "speed": 1,
+    "line": "उन्होंने मुझे अपने कंधों पर उठा लिया।"
+  },
+  {
+    "id": 329,
+    "role": "narrator",
+    "source": "local",
+    "in_time": 77.725,
+    "out_time": 80.538,
+    "speed": 1,
+    "line": "मैंने कंगन से घंटी पर दो हल्की चोटें मारीं।"
+  },
+  {
+    "id": 330,
+    "role": "narrator",
+    "source": "local",
+    "in_time": 81.142,
+    "out_time": 83.057,
+    "speed": 1,
+    "line": "और तीसरी, पूरी ताकत से!"
+  },
+  {
+    "id": 331,
+    "role": "narrator",
+    "source": "local",
+    "in_time": 84.492,
+    "out_time": 85.763,
+    "speed": 1,
+    "line": "पूरा गाँव थम गया।"
+  },
+  {
+    "id": 332,
+    "role": "narrator",
+    "source": "local",
+    "in_time": 86.767,
+    "out_time": 89.126,
+    "speed": 1,
+    "line": "अम्मा के गाल पर आँसू तक रुक गया।"
+  },
+  {
+    "id": 333,
+    "role": "narrator",
+    "source": "local",
+    "in_time": 90.708,
+    "out_time": 92.825,
+    "speed": 1,
+    "line": "फिर किसी के हँसने की आवाज़ आई।"
+  },
+  {
+    "id": 334,
+    "role": "narrator",
+    "source": "local",
+    "in_time": 93.517,
+    "out_time": 95.951,
+    "speed": 1,
+    "line": "मुखिया के दोनों कानों में मोम भरा था।"
+  },
+  {
+    "id": 335,
+    "role": "narrator",
+    "source": "local",
+    "in_time": 96.6,
+    "out_time": 98.401,
+    "speed": 1,
+    "line": "वो मेरी तरफ नहीं देख रहा था।"
+  },
+  {
+    "id": 336,
+    "role": "narrator",
+    "source": "local",
+    "in_time": 98.892,
+    "out_time": 100.852,
+    "speed": 1,
+    "line": "उसका हाथ अम्मा की गर्दन पर था।"
+  },
+  {
+    "id": 337,
+    "role": "chief",
+    "source": "sc",
+    "in_time": 101.475,
+    "out_time": 103.099,
+    "speed": 1,
+    "line": "अब बजा अपनी घंटी।"
+  },
+  {
+    "id": 338,
+    "role": "narrator",
+    "source": "Part 2 closing line",
+    "in_time": 104.433,
+    "out_time": 106.525,
+    "speed": 1,
+    "line": "तब तक, पलक मत झपकाना।"
+  }
+]

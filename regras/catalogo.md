@@ -107,3 +107,28 @@ Keep the two missing canines clear of the nose ring at 60 seconds. Scale the new
 61. Keep the raised index finger centred over Maa’s lips in her head space. The same hand later has to stay over the narrator’s mouth through his final glance. Compare 51 and 85 seconds in [the first episode](../Bhabhi/Part1/README.md).
 62. The broken jewellery was hard to identify. Show an intact red bangle falling before the fragments bounce. Repeat the nose ring in the wedding portrait. Leave the owner of the broken bangle unresolved.
 63. Put the three knocks in the pause after the narration. Use the same contact times for the leaf motion and the sound. Make the third knock heavier than the first two.
+
+64. Hidden eyes should not reveal a strip of nose or a second pair of eyes through the part. Check the first half second and the tilt in the kitchen.
+65. The lantern needs fingers wrapped around the handle. Parent the bail to the gripping hand and rotate the lamp about the bail.
+66. An unexplained switch from lantern to vessel distracted the blind reader. Establish the vessel in the kitchen and show it leaving the grip before the escape.
+67. A backwards step is hard to read in isolation. Show the face, hem and toe direction in the same three-quarter shot, followed by a low insert.
+68. Repeated frontal portraits flatten the threat. Use a shoulder foreground and recoil, letting the distance close before cutting back to the eyes.
+69. A running character carrying an open hand looked like a walker. Bend the elbows, curl the hands, vary shoulder height and let the background travel.
+70. Keep the older woman's raised finger on the lips through head rotation. Draw the curled fingers and attach her wrist to the visible sleeve via the elbow.
+71. A foreground blanket read as a hidden body. Keep it low and flat in conversations.
+72. Tiny blank faces in the wedding portrait obscure the bride's identity. Repeat her hairline, forehead jewel, nose chain and dress, and distinguish the groom.
+73. Show a bangle intact with a suggestion of where it fell from before scattering the fragments.
+74. Mirror the two clasping hands. Keep their motion connected to the arms in the surrounding shot.
+75. When a hand silences another character, keep both faces and the reaching elbow in view at contact before tightening. Follow the hand out in front of the sari to prevent fingers cutting through embroidery.
+76. Inspect facial paint and costume accents at full size. Break rigid hair rhythms, mute mirror-like gold and use motivated warm and cool side light.
+77. If the bend in a wrist changes over a cut, leave the second actor in the scene and move the camera. Place bangles along the wrist-to-elbow direction. Compare proof frames 252 and 254.
+78. An insert of two similar bangled hands implied a different person on the bed. Stay on the speaking woman's gaze when identity is the question. Recheck the isolated shot and both adjacent cuts.
+
+79. Start the feast comparison with both plates visible. Reveal the different owners before isolating the roti.
+80. The chief and the boy read as doubles in identical shawls. Use different colours, collars and shoulder shapes. Give Amma her own diagonal sari border.
+81. Angle shoulders toward the acting partner. Keep the window and wall lamps as depth cues behind the close-ups and distinguish the two lamp tests.
+82. Test crawling contact in world space after torso rotation. Align palms to the ground, keep fingertips above it and stop the foot cycle at the bell.
+83. The back rim disappears into the costume if the offering is too close. Move the hands, plate and food forward as one group.
+84. The priest needs to pinch the bangle from both sides. Hide his resting hand, drive its arm to the lower rim and shake the grip with the silver.
+85. Keep the boy in the temple's doorway through the final push so the eye change does not imply an unexplained return to the house.
+86. Start the sari sash below the shoulder trim and keep the chief's tooth necklace darker than his eyes.

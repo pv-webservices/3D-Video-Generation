@@ -1,0 +1,9 @@
+# भाभी का घूँघट · भाग ५ · कुएँ का पानी
+
+[Watch with Hindi captions](Bhabhi-Ka-Ghoonghat-Part-5.mp4) · [Without captions](Bhabhi-Ka-Ghoonghat-Part-5-Clean.mp4) · [Cover](Cover.jpg) · [Hindi subtitles](Hindi.srt) · [English subtitles](English.srt)
+
+Bhabhi wants a witness, not revenge. He uncovers the old well and finds her anklet. Then his brother comes home with a new bride, and the well answers her.
+
+Both films are 720 × 1280 at 24 frames a second with the same Hindi sound. The version without captions still carries the channel handle.
+
+To rebuild, run `bash Bhabhi/Series/build.sh 5`. The shared tools are described in [the series notes](../Series/README.md).

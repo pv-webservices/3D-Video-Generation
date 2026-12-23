@@ -4,6 +4,17 @@
 
 The first film uses all the dialogue, effects and music from the supplied Story-3.mp4, normalized for playback. The animation is new. No image frames from the original were composited into the film. The local casting reel is a separate test for future dialogue.
 
+## Parts 2 to 7
+
+- Part 2: [अट्ठाईसवीं रोटी](Part2/Chhutki-Part-2.mp4) · [Caption-free](Part2/Chhutki-Part-2-Clean.mp4) · [Cover](Part2/Cover.jpg) · [Hindi](Part2/Hindi.srt) · [English](Part2/English.srt)
+- Part 3: [मेरी आवाज़ दरवाज़े पर](Part3/Chhutki-Part-3.mp4) · [Caption-free](Part3/Chhutki-Part-3-Clean.mp4) · [Cover](Part3/Cover.jpg) · [Hindi](Part3/Hindi.srt) · [English](Part3/English.srt)
+- Part 4: [किसने हाथ उठाया?](Part4/Chhutki-Part-4.mp4) · [Caption-free](Part4/Chhutki-Part-4-Clean.mp4) · [Cover](Part4/Cover.jpg) · [Hindi](Part4/Hindi.srt) · [English](Part4/English.srt)
+- Part 5: [रस्सी के तीन झटके](Part5/Chhutki-Part-5.mp4) · [Caption-free](Part5/Chhutki-Part-5-Clean.mp4) · [Cover](Part5/Cover.jpg) · [Hindi](Part5/Hindi.srt) · [English](Part5/English.srt)
+- Part 6: [दीवार पर कौन है?](Part6/Chhutki-Part-6.mp4) · [Caption-free](Part6/Chhutki-Part-6-Clean.mp4) · [Cover](Part6/Cover.jpg) · [Hindi](Part6/Hindi.srt) · [English](Part6/English.srt)
+- Part 7: [पहली बार रोने दो](Part7/Chhutki-Part-7.mp4) · [Caption-free](Part7/Chhutki-Part-7-Clean.mp4) · [Cover](Part7/Cover.jpg) · [Hindi](Part7/Hindi.srt) · [English](Part7/English.srt)
+
+[Series](Series/README.md) explains how they are built and how to replace their guide voices and sound.
+
 ## Story continuity
 
 The first six chapters follow the available [Darrr Naaa compilation](https://www.youtube.com/watch?v=L54i5P_MbSc). The second through sixth chapters were researched using its automatic Hindi captions. The girl at the well is a recurring representative of the group. The silhouette of the mimic and the ending after the empty wrap are original adaptation choices. The culprit who initially obtained Noori’s fangs remains unconfirmed. Keep Dai Maa, Badi Bi and the voice thief distinct.

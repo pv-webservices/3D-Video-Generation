@@ -1,0 +1,56 @@
+{
+  "Pishachon-Ka-Gaon-Part-3-Director-Series-Cast.mp4": {
+    "video": {
+      "codec_name": "h264",
+      "width": 720,
+      "height": 1280,
+      "r_frame_rate": "24/1",
+      "duration": "107.875000",
+      "nb_frames": "2589",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "audio": {
+      "codec_name": "aac",
+      "sample_rate": "48000",
+      "channels": 2,
+      "r_frame_rate": "0/0",
+      "duration": "107.875000",
+      "nb_frames": "5058"
+    },
+    "picture_hash": "SHA256=61e45bb3c88e487102a5de0568c5d2318f840645eab1da4951ae7e27207e23a2",
+    "audio_hash": "SHA256=f2bbb02cc9400aa8d8af2e35aa06236c870a4fa49a6d3697017e14810148a111",
+    "levels": {
+      "lufs": -16.1,
+      "peak": -1.8
+    }
+  },
+  "Pishachon-Ka-Gaon-Part-3-Director-Series-Cast-Clean.mp4": {
+    "video": {
+      "codec_name": "h264",
+      "width": 720,
+      "height": 1280,
+      "r_frame_rate": "24/1",
+      "duration": "107.874674",
+      "nb_frames": "2589",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "audio": {
+      "codec_name": "aac",
+      "sample_rate": "48000",
+      "channels": 2,
+      "r_frame_rate": "0/0",
+      "duration": "107.875000",
+      "nb_frames": "5058"
+    },
+    "picture_hash": "SHA256=5a9f9069efcf7c2c2fd23e40f739c94163b3a0ccc82564ba571d164da25591dd",
+    "audio_hash": "SHA256=f2bbb02cc9400aa8d8af2e35aa06236c870a4fa49a6d3697017e14810148a111",
+    "levels": {
+      "lufs": -16.1,
+      "peak": -1.8
+    }
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "Pishachon-Ka-Gaon-Part-3-Director.mp4": {
+    "video": {
+      "codec_name": "h264",
+      "width": 720,
+      "height": 1280,
+      "r_frame_rate": "24/1",
+      "duration": "107.875000",
+      "nb_frames": "2589",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "audio": {
+      "codec_name": "aac",
+      "sample_rate": "48000",
+      "channels": 2,
+      "r_frame_rate": "0/0",
+      "duration": "107.875000",
+      "nb_frames": "5058"
+    },
+    "levels": {
+      "lufs": -16.1,
+      "peak": -1.6
+    },
+    "brightness": [
+      50.55,
+      100.85
+    ],
+    "still": 0,
+    "markFrames": 2589,
+    "markContrastMin": 58.82,
+    "darkest": 27.62
+  },
+  "Pishachon-Ka-Gaon-Part-3-Director-Clean.mp4": {
+    "video": {
+      "codec_name": "h264",
+      "width": 720,
+      "height": 1280,
+      "r_frame_rate": "24/1",
+      "duration": "107.874674",
+      "nb_frames": "2589",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "audio": {
+      "codec_name": "aac",
+      "sample_rate": "48000",
+      "channels": 2,
+      "r_frame_rate": "0/0",
+      "duration": "107.875000",
+      "nb_frames": "5058"
+    },
+    "levels": {
+      "lufs": -16.1,
+      "peak": -1.6
+    },
+    "brightness": [
+      52.8,
+      103.11
+    ],
+    "still": 0,
+    "markFrames": 2589,
+    "markContrastMin": 58.99,
+    "darkest": 27.62
+  },
+  "accents": [
+    [
+      "snap",
+      0.07,
+      -27.25,
+      -20.66
+    ],
+    [
+      "sting",
+      0.11,
+      -42.34,
+      -21.67
+    ],
+    [
+      "sting",
+      22.25,
+      -36.72,
+      -24.09
+    ],
+    [
+      "sting",
+      41.4,
+      -35.75,
+      -22.99
+    ],
+    [
+      "bell",
+      83.29,
+      -32.6,
+      -12.23
+    ],
+    [
+      "sting",
+      91.65,
+      -43.18,
+      -21.05
+    ],
+    [
+      "crack",
+      106.47,
+      -34.53,
+      -18.96
+    ],
+    [
+      "sting",
+      106.48,
+      -35.01,
+      -18.89
+    ]
+  ],
+  "stems": {
+    "voice": -20.93,
+    "music": -29.77,
+    "foley": -30.81
+  }
+}

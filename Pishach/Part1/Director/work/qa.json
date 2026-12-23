@@ -1,0 +1,175 @@
+{
+  "Pishachon-Ka-Gaon-Part-1-Director.mp4": {
+    "video": {
+      "codec_name": "h264",
+      "width": 720,
+      "height": 1280,
+      "r_frame_rate": "24/1",
+      "duration": "101.000000",
+      "nb_frames": "2424",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "audio": {
+      "codec_name": "aac",
+      "sample_rate": "48000",
+      "channels": 2,
+      "r_frame_rate": "0/0",
+      "duration": "101.000000",
+      "nb_frames": "4736"
+    },
+    "levels": {
+      "lufs": -16.0,
+      "peak": -2.0
+    },
+    "brightness": [
+      44.73,
+      114.21
+    ],
+    "still": 0,
+    "markFrames": 2424,
+    "markContrastMin": 57.74
+  },
+  "Pishachon-Ka-Gaon-Part-1-Director-Clean.mp4": {
+    "video": {
+      "codec_name": "h264",
+      "width": 720,
+      "height": 1280,
+      "r_frame_rate": "24/1",
+      "duration": "101.000000",
+      "nb_frames": "2424",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "audio": {
+      "codec_name": "aac",
+      "sample_rate": "48000",
+      "channels": 2,
+      "r_frame_rate": "0/0",
+      "duration": "101.000000",
+      "nb_frames": "4736"
+    },
+    "levels": {
+      "lufs": -16.0,
+      "peak": -2.0
+    },
+    "brightness": [
+      45.94,
+      116.35
+    ],
+    "still": 0,
+    "markFrames": 2424,
+    "markContrastMin": 57.12
+  },
+  "Pishachon-Ka-Gaon-Part-1-Director-Project-Cast.mp4": {
+    "video": {
+      "codec_name": "h264",
+      "width": 720,
+      "height": 1280,
+      "r_frame_rate": "24/1",
+      "duration": "101.000000",
+      "nb_frames": "2424",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "audio": {
+      "codec_name": "aac",
+      "sample_rate": "48000",
+      "channels": 2,
+      "r_frame_rate": "0/0",
+      "duration": "101.000000",
+      "nb_frames": "4736"
+    },
+    "levels": {
+      "lufs": -16.1,
+      "peak": -2.1
+    },
+    "brightness": [
+      45.94,
+      116.35
+    ],
+    "still": 0,
+    "markFrames": 2424,
+    "markContrastMin": 57.12
+  },
+  "stems": {
+    "source centre": -18.25,
+    "music": -30.7,
+    "foley": -29.45
+  },
+  "accents": [
+    [
+      9.8,
+      -26.99,
+      -19.14
+    ],
+    [
+      23.41,
+      -27.44,
+      -20.01
+    ],
+    [
+      27.22,
+      -29.37,
+      -25.47
+    ],
+    [
+      33,
+      -37.0,
+      -20.5
+    ],
+    [
+      34.12,
+      -26.84,
+      -24.48
+    ],
+    [
+      35.34,
+      -25.94,
+      -24.78
+    ],
+    [
+      39.2,
+      -28.65,
+      -25.79
+    ],
+    [
+      45.64,
+      -29.01,
+      -23.36
+    ],
+    [
+      48.69,
+      -34.13,
+      -27.78
+    ],
+    [
+      58.96,
+      -23.34,
+      -14.27
+    ],
+    [
+      68.7,
+      -27.34,
+      -21.02
+    ],
+    [
+      74.77,
+      -31.75,
+      -22.52
+    ],
+    [
+      89.27,
+      -31.13,
+      -25.93
+    ],
+    [
+      100.09,
+      -30.73,
+      -15.41
+    ]
+  ]
+}

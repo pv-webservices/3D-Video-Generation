@@ -1,0 +1,308 @@
+[
+  {
+    "id": 601,
+    "role": "narrator",
+    "source": "s6",
+    "in_time": 0.1,
+    "out_time": 3.593,
+    "speed": 1,
+    "line": "मुखिया राख हो रहा था, फिर भी हँस रहा था।"
+  },
+  {
+    "id": 602,
+    "role": "narrator",
+    "source": "cast edit",
+    "in_time": 3.975,
+    "out_time": 8.275,
+    "speed": 1.04,
+    "line": "उसने पूछा, उस रात गाँव का दरवाज़ा अंदर से किसने खोला था?"
+  },
+  {
+    "id": 603,
+    "role": "narrator",
+    "source": "s6",
+    "in_time": 8.6,
+    "out_time": 11.451,
+    "speed": 1,
+    "line": "नाना के हाथ से अम्मा का कंगन गिर गया।"
+  },
+  {
+    "id": 604,
+    "role": "narrator",
+    "source": "s6",
+    "in_time": 12.1,
+    "out_time": 15.172,
+    "speed": 1,
+    "line": "और मैं समझ गया, नाना कुछ छुपा रहे हैं।"
+  },
+  {
+    "id": 605,
+    "role": "boy",
+    "source": "cast edit",
+    "in_time": 17.075,
+    "out_time": 20.22,
+    "speed": 1.039,
+    "line": "मैंने पूछा, नाना, दरवाज़ा किसने खोला था?"
+  },
+  {
+    "id": 606,
+    "role": "narrator",
+    "source": "s6",
+    "in_time": 20.767,
+    "out_time": 23.731,
+    "speed": 1,
+    "line": "नाना चुप रहे, पर जवाब अम्मा ने दिया।"
+  },
+  {
+    "id": 607,
+    "role": "ma",
+    "source": "sm",
+    "in_time": 24.483,
+    "out_time": 26.599,
+    "speed": 1,
+    "line": "दरवाज़ा मैंने खोला था।"
+  },
+  {
+    "id": 608,
+    "role": "ma",
+    "source": "sm",
+    "in_time": 27.408,
+    "out_time": 29.583,
+    "speed": 1,
+    "line": "क्योंकि बाहर तेरे पापा थे।"
+  },
+  {
+    "id": 609,
+    "role": "narrator",
+    "source": "cast edit",
+    "in_time": 30.475,
+    "out_time": 33.808,
+    "speed": 1,
+    "line": "दस साल पहले, पिशाच गाँव की तरफ आ रहे थे।"
+  },
+  {
+    "id": 610,
+    "role": "narrator",
+    "source": "s6",
+    "in_time": 34.308,
+    "out_time": 36.967,
+    "speed": 1,
+    "line": "नाना ने गाँव का दरवाज़ा बंद कर दिया।"
+  },
+  {
+    "id": 611,
+    "role": "narrator",
+    "source": "s6",
+    "in_time": 37.683,
+    "out_time": 39.56,
+    "speed": 1,
+    "line": "पर मेरे पापा बाहर रह गए थे।"
+  },
+  {
+    "id": 612,
+    "role": "narrator",
+    "source": "s6",
+    "in_time": 40.142,
+    "out_time": 42.074,
+    "speed": 1,
+    "line": "वो दरवाज़ा खटखटाने लगे।"
+  },
+  {
+    "id": 613,
+    "role": "narrator",
+    "source": "s6",
+    "in_time": 42.892,
+    "out_time": 45.639,
+    "speed": 1,
+    "line": "दो बार धीरे, और तीसरी बार ज़ोर से।"
+  },
+  {
+    "id": 614,
+    "role": "papa",
+    "source": "sp",
+    "in_time": 46.375,
+    "out_time": 48.459,
+    "speed": 1,
+    "line": "बाबूजी, दरवाज़ा खोल दो!"
+  },
+  {
+    "id": 615,
+    "role": "narrator",
+    "source": "s6",
+    "in_time": 49.1,
+    "out_time": 51.043,
+    "speed": 1,
+    "line": "नाना ने दरवाज़ा नहीं खोला।"
+  },
+  {
+    "id": 616,
+    "role": "narrator",
+    "source": "s6",
+    "in_time": 51.642,
+    "out_time": 53.14,
+    "speed": 1,
+    "line": "पर अम्मा ने खोल दिया।"
+  },
+  {
+    "id": 617,
+    "role": "narrator",
+    "source": "s6",
+    "in_time": 54.017,
+    "out_time": 57.101,
+    "speed": 1,
+    "line": "और पापा के पीछे, पिशाच भी अंदर आ गए।"
+  },
+  {
+    "id": 618,
+    "role": "narrator",
+    "source": "s6",
+    "in_time": 57.975,
+    "out_time": 60.685,
+    "speed": 1,
+    "line": "उसी रात हमारा गाँव खत्म हो गया।"
+  },
+  {
+    "id": 619,
+    "role": "ma",
+    "source": "sm",
+    "in_time": 61.667,
+    "out_time": 63.848,
+    "speed": 1,
+    "line": "बाबूजी, फिर उनका क्या हुआ?"
+  },
+  {
+    "id": 620,
+    "role": "narrator",
+    "source": "s6",
+    "in_time": 64.475,
+    "out_time": 66.391,
+    "speed": 1,
+    "line": "नाना ने अपनी नज़रें झुका लीं।"
+  },
+  {
+    "id": 621,
+    "role": "narrator",
+    "source": "s6",
+    "in_time": 67.267,
+    "out_time": 69.435,
+    "speed": 1,
+    "line": "तभी मैंने कोने में एक थाली देखी।"
+  },
+  {
+    "id": 622,
+    "role": "narrator",
+    "source": "s6",
+    "in_time": 70.017,
+    "out_time": 71.578,
+    "speed": 1,
+    "line": "उसमें एक रोटी रखी थी।"
+  },
+  {
+    "id": 623,
+    "role": "narrator",
+    "source": "s6",
+    "in_time": 72.267,
+    "out_time": 74.474,
+    "speed": 1,
+    "line": "पर नाना तो मंदिर में अकेले रहते थे।"
+  },
+  {
+    "id": 624,
+    "role": "narrator",
+    "source": "s6",
+    "in_time": 75.017,
+    "out_time": 76.894,
+    "speed": 1,
+    "line": "फिर ये रोटी किसके लिए थी?"
+  },
+  {
+    "id": 625,
+    "role": "narrator",
+    "source": "s6",
+    "in_time": 77.767,
+    "out_time": 79.601,
+    "speed": 1,
+    "line": "तभी फर्श के नीचे से आवाज़ आई।"
+  },
+  {
+    "id": 626,
+    "role": "narrator",
+    "source": "s6",
+    "in_time": 80.7,
+    "out_time": 81.873,
+    "speed": 1,
+    "line": "दो बार धीरे।"
+  },
+  {
+    "id": 627,
+    "role": "narrator",
+    "source": "s6",
+    "in_time": 83.058,
+    "out_time": 84.835,
+    "speed": 1,
+    "line": "और तीसरी बार ज़ोर से!"
+  },
+  {
+    "id": 628,
+    "role": "narrator",
+    "source": "ret56",
+    "in_time": 86.183,
+    "out_time": 88.396,
+    "speed": 1,
+    "line": "अम्मा उस दस्तक को पहचान गईं।"
+  },
+  {
+    "id": 629,
+    "role": "nana",
+    "source": "sg",
+    "in_time": 89.392,
+    "out_time": 91.868,
+    "speed": 1,
+    "line": "मैं उसे मार नहीं पाया, बेटी।"
+  },
+  {
+    "id": 630,
+    "role": "narrator",
+    "source": "s6",
+    "in_time": 92.683,
+    "out_time": 95.181,
+    "speed": 1,
+    "line": "पर पिशाच तो मंदिर में रह ही नहीं सकते।"
+  },
+  {
+    "id": 631,
+    "role": "narrator",
+    "source": "s6",
+    "in_time": 95.767,
+    "out_time": 98.339,
+    "speed": 1,
+    "line": "तो नीचे पिशाच था, या मेरे पापा?"
+  },
+  {
+    "id": 632,
+    "role": "papa",
+    "source": "sp",
+    "in_time": 99.525,
+    "out_time": 102.801,
+    "speed": 1,
+    "line": "बाबूजी, दस साल हो गए, अब दरवाज़ा खोल दो!"
+  },
+  {
+    "id": 633,
+    "role": "narrator",
+    "source": "s6",
+    "in_time": 103.558,
+    "out_time": 106.643,
+    "speed": 1,
+    "line": "अम्मा ने कंगन पहना, और कुंडी पर हाथ रख दिया।"
+  },
+  {
+    "id": 635,
+    "role": "narrator",
+    "source": "Part 2 closing line",
+    "in_time": 110.1,
+    "out_time": 112.191,
+    "speed": 1,
+    "line": "तब तक, पलक मत झपकाना।"
+  }
+]

@@ -1,0 +1,74 @@
+﻿[Script Info]
+ScriptType: v4.00+
+PlayResX: 720
+PlayResY: 1280
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Story,Nirmala UI,65,&H00E4F3FF,&H00FFFFFF,&H000D0616,&H52000000,-1,0,0,0,100,100,0,0,1,5,1,2,20,20,200,1
+Style: Mark,Arial,32,&H3BFFFFFF,&H00FFFFFF,&H50150C12,&H8C000000,-1,0,0,0,100,100,0,0,1,1.6,1,8,0,0,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:02.25,Story,,0,0,0,,{\an2\pos(360,1065)\fs61\1c&H30CEFF&\fad(37,36)}वो अँगूठी मेरी थी।
+Dialogue: 0,0:00:02.25,0:00:03.97,Story,,0,0,0,,{\an2\pos(360,1065)\fs72\1c&H30CEFF&\fad(37,36)}और उसे पहनते ही,
+Dialogue: 0,0:00:03.97,0:00:06.56,Story,,0,0,0,,{\an2\pos(360,1065)\fs61\1c&H30CEFF&\fad(37,36)}मुझे वो रात याद आ गई।
+Dialogue: 0,0:00:07.92,0:00:09.62,Story,,0,0,0,,{\an2\pos(360,1065)\fs61\1c&H30CEFF&\fad(37,36)}तीन साल पहले भाभी,
+Dialogue: 0,0:00:09.62,0:00:10.61,Story,,0,0,0,,{\an2\pos(360,1065)\fs72\1c&H30CEFF&\fad(37,36)}इस घर में दुल्हन
+Dialogue: 0,0:00:10.61,0:00:12.46,Story,,0,0,0,,{\an2\pos(360,1065)\fs72\1c&H30CEFF&\fad(37,36)}बनकर आई थी।
+Dialogue: 0,0:00:12.46,0:00:14.48,Story,,0,0,0,,{\an2\pos(360,1065)\fs52\1c&H30CEFF&\fad(37,36)}पहले ही दिन उसने मुझे,
+Dialogue: 0,0:00:14.48,0:00:16.29,Story,,0,0,0,,{\an2\pos(360,1065)\fs72\1c&H30CEFF&\fad(37,36)}वो अँगूठी पहनाई।
+Dialogue: 0,0:00:16.29,0:00:17.63,Story,,0,0,0,,{\an2\pos(360,1065)\fs72\1c&H30CEFF&\fad(37,36)}आज से तुम,
+Dialogue: 0,0:00:17.63,0:00:20.26,Story,,0,0,0,,{\an2\pos(360,1065)\fs72\1c&H30CEFF&\fad(37,36)}मेरे छोटे भाई हो।
+Dialogue: 0,0:00:20.42,0:00:21.18,Story,,0,0,0,,{\an2\pos(360,1065)\fs72\1c&H30CEFF&\fad(37,36)}पर भैया को
+Dialogue: 0,0:00:21.18,0:00:22.18,Story,,0,0,0,,{\an2\pos(360,1065)\fs72\1c&H30CEFF&\fad(37,36)}बीवी नहीं,
+Dialogue: 0,0:00:22.18,0:00:23.88,Story,,0,0,0,,{\an2\pos(360,1065)\fs72\1c&H30CEFF&\fad(37,36)}गाड़ी चाहिए थी।
+Dialogue: 0,0:00:23.88,0:00:25.31,Story,,0,0,0,,{\an2\pos(360,1065)\fs61\1c&H30CEFF&\fad(37,36)}हर रात उसके कमरे से,
+Dialogue: 0,0:00:25.31,0:00:27.44,Story,,0,0,0,,{\an2\pos(360,1065)\fs61\1c&H30CEFF&\fad(37,36)}रोने की आवाज़ आती।
+Dialogue: 0,0:00:27.58,0:00:28.77,Story,,0,0,0,,{\an2\pos(360,1065)\fs72\1c&H30CEFF&\fad(37,36)}और हर सुबह,
+Dialogue: 0,0:00:28.77,0:00:30.79,Story,,0,0,0,,{\an2\pos(360,1065)\fs61\1c&H30CEFF&\fad(37,36)}वो मुस्कुराकर पूछती।
+Dialogue: 0,0:00:30.79,0:00:31.95,Story,,0,0,0,,{\an2\pos(360,1065)\fs72\1c&H30CEFF&\fad(37,36)}देवर जी,
+Dialogue: 0,0:00:31.95,0:00:33.84,Story,,0,0,0,,{\an2\pos(360,1065)\fs72\1c&H30CEFF&\fad(37,36)}पानी चाहिए?
+Dialogue: 0,0:00:33.88,0:00:35.62,Story,,0,0,0,,{\an2\pos(360,1065)\fs72\1c&H30CEFF&\fad(37,36)}फिर वो रात आई।
+Dialogue: 0,0:00:35.62,0:00:36.21,Story,,0,0,0,,{\an2\pos(360,1065)\fs72\1c&H30CEFF&\fad(37,36)}माँ ने मुझे
+Dialogue: 0,0:00:36.21,0:00:37.62,Story,,0,0,0,,{\an2\pos(360,1065)\fs72\1c&H30CEFF&\fad(37,36)}नींद से उठाया।
+Dialogue: 0,0:00:37.62,0:00:38.69,Story,,0,0,0,,{\an2\pos(360,1065)\fs72\1c&H30CEFF&\fad(37,36)}जल्दी चल,
+Dialogue: 0,0:00:38.69,0:00:40.46,Story,,0,0,0,,{\an2\pos(360,1065)\fs61\1c&H30CEFF&\fad(37,36)}बहू को दौरा पड़ा है!
+Dialogue: 0,0:00:40.46,0:00:42.38,Story,,0,0,0,,{\an2\pos(360,1065)\fs61\1c&H30CEFF&\fad(37,36)}कमरे में अँधेरा था।
+Dialogue: 0,0:00:42.38,0:00:43.62,Story,,0,0,0,,{\an2\pos(360,1065)\fs72\1c&H30CEFF&\fad(37,36)}भैया ने उसका सिर
+Dialogue: 0,0:00:43.62,0:00:44.96,Story,,0,0,0,,{\an2\pos(360,1065)\fs72\1c&H30CEFF&\fad(37,36)}पकड़ रखा था।
+Dialogue: 0,0:00:44.96,0:00:46.42,Story,,0,0,0,,{\an2\pos(360,1065)\fs72\1c&H30CEFF&\fad(37,36)}इसके पैर पकड़!
+Dialogue: 0,0:00:46.42,0:00:47.40,Story,,0,0,0,,{\an2\pos(360,1065)\fs72\1c&H30CEFF&\fad(37,36)}और मैंने,
+Dialogue: 0,0:00:47.40,0:00:48.88,Story,,0,0,0,,{\an2\pos(360,1065)\fs72\1c&H30CEFF&\fad(37,36)}पकड़ लिए।
+Dialogue: 0,0:00:48.88,0:00:50.03,Story,,0,0,0,,{\an2\pos(360,1065)\fs72\1c&H30CEFF&\fad(37,36)}मुझे लगा मैं,
+Dialogue: 0,0:00:50.03,0:00:52.33,Story,,0,0,0,,{\an2\pos(360,1065)\fs61\1c&H30CEFF&\fad(37,36)}उसकी जान बचा रहा हूँ।
+Dialogue: 0,0:00:52.33,0:00:53.54,Story,,0,0,0,,{\an2\pos(360,1065)\fs72\1c&H30CEFF&\fad(37,36)}वो बस एक ही शब्द
+Dialogue: 0,0:00:53.54,0:00:54.88,Story,,0,0,0,,{\an2\pos(360,1065)\fs72\1c&H30CEFF&\fad(37,36)}बोल रही थी।
+Dialogue: 0,0:00:54.88,0:00:55.83,Story,,0,0,0,,{\an2\pos(360,1065)\fs72\1c&H30CEFF&\fad(37,36)}पानी,
+Dialogue: 0,0:00:55.83,0:00:58.29,Story,,0,0,0,,{\an2\pos(360,1065)\fs72\1c&H30CEFF&\fad(37,36)}देवर जी, पानी।
+Dialogue: 0,0:00:58.29,0:01:00.14,Story,,0,0,0,,{\an2\pos(360,1065)\fs72\1c&H30CEFF&\fad(37,36)}फिर एक आवाज़ आई।
+Dialogue: 0,0:01:00.50,0:01:02.05,Story,,0,0,0,,{\an2\pos(360,1065)\fs72\1c&H30CEFF&\fad(37,36)}और उसके पैर,
+Dialogue: 0,0:01:02.05,0:01:04.78,Story,,0,0,0,,{\an2\pos(360,1065)\fs52\1c&H30CEFF&\fad(37,36)}मेरे हाथों में शांत हो गए।
+Dialogue: 0,0:01:05.25,0:01:06.45,Story,,0,0,0,,{\an2\pos(360,1065)\fs72\1c&H30CEFF&\fad(37,36)}मैं पानी लेने
+Dialogue: 0,0:01:06.45,0:01:07.83,Story,,0,0,0,,{\an2\pos(360,1065)\fs72\1c&H30CEFF&\fad(37,36)}रसोई में भागा।
+Dialogue: 0,0:01:07.83,0:01:08.54,Story,,0,0,0,,{\an2\pos(360,1065)\fs72\1c&H30CEFF&\fad(37,36)}लौटा,
+Dialogue: 0,0:01:08.54,0:01:10.58,Story,,0,0,0,,{\an2\pos(360,1065)\fs61\1c&H30CEFF&\fad(37,36)}तो दरवाज़ा बंद था।
+Dialogue: 0,0:01:10.58,0:01:12.50,Story,,0,0,0,,{\an2\pos(360,1065)\fs72\1c&H30CEFF&\fad(37,36)}बहू मायके चली गई,
+Dialogue: 0,0:01:12.50,0:01:13.62,Story,,0,0,0,,{\an2\pos(360,1065)\fs72\1c&H30CEFF&\fad(37,36)}सो जा।
+Dialogue: 0,0:01:13.62,0:01:15.71,Story,,0,0,0,,{\an2\pos(360,1065)\fs61\1c&H30CEFF&\fad(37,36)}और मैंने मान लिया।
+Dialogue: 0,0:01:15.71,0:01:17.16,Story,,0,0,0,,{\an2\pos(360,1065)\fs72\1c&H30CEFF&\fad(37,36)}तीन साल तक मैंने,
+Dialogue: 0,0:01:17.16,0:01:19.00,Story,,0,0,0,,{\an2\pos(360,1065)\fs72\1c&H30CEFF&\fad(37,36)}खुद से झूठ बोला।
+Dialogue: 0,0:01:19.00,0:01:19.72,Story,,0,0,0,,{\an2\pos(360,1065)\fs72\1c&H30CEFF&\fad(37,36)}भाभी,
+Dialogue: 0,0:01:19.72,0:01:20.64,Story,,0,0,0,,{\an2\pos(360,1065)\fs72\1c&H30CEFF&\fad(37,36)}तुम्हारे पैर
+Dialogue: 0,0:01:20.64,0:01:22.71,Story,,0,0,0,,{\an2\pos(360,1065)\fs72\1c&H30CEFF&\fad(37,36)}मैंने पकड़े थे।
+Dialogue: 0,0:01:22.75,0:01:24.38,Story,,0,0,0,,{\an2\pos(360,1065)\fs72\1c&H30CEFF&\fad(37,36)}और मेरी गर्दन,
+Dialogue: 0,0:01:24.38,0:01:26.18,Story,,0,0,0,,{\an2\pos(360,1065)\fs72\1c&H30CEFF&\fad(37,36)}सीधी हो गई।
+Dialogue: 0,0:01:26.25,0:01:27.20,Story,,0,0,0,,{\an2\pos(360,1065)\fs72\1c&H30CEFF&\fad(37,36)}तभी मेरे पीछे से
+Dialogue: 0,0:01:27.20,0:01:28.96,Story,,0,0,0,,{\an2\pos(360,1065)\fs72\1c&H30CEFF&\fad(37,36)}आवाज़ आई।
+Dialogue: 0,0:01:28.96,0:01:30.70,Story,,0,0,0,,{\an2\pos(360,1065)\fs72\1c&H30CEFF&\fad(37,36)}जवाब तो मुझे
+Dialogue: 0,0:01:30.70,0:01:31.61,Story,,0,0,0,,{\an2\pos(360,1065)\fs72\1c&H30CEFF&\fad(37,36)}पता था,
+Dialogue: 0,0:01:31.61,0:01:33.63,Story,,0,0,0,,{\an2\pos(360,1065)\fs72\1c&H30CEFF&\fad(37,36)}देवर जी।
+Dialogue: 0,0:00:05.91,0:00:07.81,Story,,0,0,0,,{\an2\pos(360,330)\fs96\1c&H27C3FF&\bord7\fad(160,180)}भाभी का घूँघट
+Dialogue: 0,0:00:05.91,0:00:07.81,Story,,0,0,0,,{\an2\pos(360,404)\fs50\1c&HFFF6DF&\fad(240,180)}भाग ४ • वो रात
+Dialogue: 0,0:01:31.98,0:01:34.93,Story,,0,0,0,,{\an8\pos(360,124)\fs44\1c&H1ADDFF&\bord4\fad(140,50)}भाग ५ के लिए FOLLOW करें

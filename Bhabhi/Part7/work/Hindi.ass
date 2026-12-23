@@ -1,0 +1,63 @@
+﻿[Script Info]
+ScriptType: v4.00+
+PlayResX: 720
+PlayResY: 1280
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Story,Nirmala UI,65,&H00E4F3FF,&H00FFFFFF,&H000D0616,&H52000000,-1,0,0,0,100,100,0,0,1,5,1,2,20,20,200,1
+Style: Mark,Arial,32,&H3BFFFFFF,&H00FFFFFF,&H50150C12,&H8C000000,-1,0,0,0,100,100,0,0,1,1.6,1,8,0,0,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.47,Story,,0,0,0,,{\an2\pos(360,1065)\fs72\1c&H30CEFF&\fad(37,36)}सुनो जी,
+Dialogue: 0,0:00:01.47,0:00:03.42,Story,,0,0,0,,{\an2\pos(360,1065)\fs72\1c&H30CEFF&\fad(37,36)}पानी चाहिए?
+Dialogue: 0,0:00:03.42,0:00:04.67,Story,,0,0,0,,{\an2\pos(360,1065)\fs72\1c&H30CEFF&\fad(37,36)}भैया की साँस,
+Dialogue: 0,0:00:04.67,0:00:06.46,Story,,0,0,0,,{\an2\pos(360,1065)\fs72\1c&H30CEFF&\fad(37,36)}वहीं रुक गई।
+Dialogue: 0,0:00:07.83,0:00:08.27,Story,,0,0,0,,{\an2\pos(360,1065)\fs72\1c&H30CEFF&\fad(37,36)}तू तो
+Dialogue: 0,0:00:08.27,0:00:09.92,Story,,0,0,0,,{\an2\pos(360,1065)\fs72\1c&H30CEFF&\fad(37,36)}मर चुकी है!
+Dialogue: 0,0:00:09.92,0:00:12.96,Story,,0,0,0,,{\an2\pos(360,1065)\fs72\1c&H30CEFF&\fad(37,36)}मुझे किसने मारा?
+Dialogue: 0,0:00:12.96,0:00:14.88,Story,,0,0,0,,{\an2\pos(360,1065)\fs61\1c&H30CEFF&\fad(37,36)}तू तो खुद गिरी थी!
+Dialogue: 0,0:00:14.88,0:00:16.54,Story,,0,0,0,,{\an2\pos(360,1065)\fs72\1c&H30CEFF&\fad(37,36)}पहला झूठ,
+Dialogue: 0,0:00:16.54,0:00:18.26,Story,,0,0,0,,{\an2\pos(360,1065)\fs72\1c&H30CEFF&\fad(37,36)}पहला मोड़।
+Dialogue: 0,0:00:18.42,0:00:20.25,Story,,0,0,0,,{\an2\pos(360,1065)\fs61\1c&H30CEFF&\fad(37,36)}तुझे दौरा पड़ा था!
+Dialogue: 0,0:00:20.25,0:00:22.15,Story,,0,0,0,,{\an2\pos(360,1065)\fs72\1c&H30CEFF&\fad(37,36)}दूसरा झूठ,
+Dialogue: 0,0:00:22.15,0:00:24.09,Story,,0,0,0,,{\an2\pos(360,1065)\fs72\1c&H30CEFF&\fad(37,36)}दूसरा मोड़।
+Dialogue: 0,0:00:24.25,0:00:25.13,Story,,0,0,0,,{\an2\pos(360,1065)\fs72\1c&H30CEFF&\fad(37,36)}मैंने तुझे
+Dialogue: 0,0:00:25.13,0:00:26.62,Story,,0,0,0,,{\an2\pos(360,1065)\fs72\1c&H30CEFF&\fad(37,36)}छुआ भी नहीं!
+Dialogue: 0,0:00:26.62,0:00:28.68,Story,,0,0,0,,{\an2\pos(360,1065)\fs72\1c&H30CEFF&\fad(37,36)}और उनका चेहरा,
+Dialogue: 0,0:00:28.68,0:00:31.26,Story,,0,0,0,,{\an2\pos(360,1065)\fs61\1c&H30CEFF&\fad(37,36)}पीठ की तरफ घूम गया।
+Dialogue: 0,0:00:31.71,0:00:32.82,Story,,0,0,0,,{\an2\pos(360,1065)\fs72\1c&H30CEFF&\fad(37,36)}वो ज़िंदा थे,
+Dialogue: 0,0:00:32.82,0:00:33.59,Story,,0,0,0,,{\an2\pos(360,1065)\fs72\1c&H30CEFF&\fad(37,36)}पर अब सिर्फ
+Dialogue: 0,0:00:33.59,0:00:36.27,Story,,0,0,0,,{\an2\pos(360,1065)\fs72\1c&H30CEFF&\fad(37,36)}पीछे देख सकते थे।
+Dialogue: 0,0:00:36.33,0:00:37.77,Story,,0,0,0,,{\an2\pos(360,1065)\fs72\1c&H30CEFF&\fad(37,36)}मैंने कहा, माँ,
+Dialogue: 0,0:00:37.77,0:00:40.21,Story,,0,0,0,,{\an2\pos(360,1065)\fs72\1c&H30CEFF&\fad(37,36)}अब तो सच बोल दो।
+Dialogue: 0,0:00:40.21,0:00:42.02,Story,,0,0,0,,{\an2\pos(360,1065)\fs61\1c&H30CEFF&\fad(37,36)}हाँ, हमने मारा उसे,
+Dialogue: 0,0:00:42.02,0:00:43.90,Story,,0,0,0,,{\an2\pos(360,1065)\fs72\1c&H30CEFF&\fad(37,36)}दहेज के लिए।
+Dialogue: 0,0:00:43.96,0:00:45.50,Story,,0,0,0,,{\an2\pos(360,1065)\fs72\1c&H30CEFF&\fad(37,36)}और माँ की गर्दन,
+Dialogue: 0,0:00:45.50,0:00:47.34,Story,,0,0,0,,{\an2\pos(360,1065)\fs72\1c&H30CEFF&\fad(37,36)}सीधी हो गई।
+Dialogue: 0,0:00:47.71,0:00:49.59,Story,,0,0,0,,{\an2\pos(360,1065)\fs52\1c&H30CEFF&\fad(37,36)}सुबह पुलिस ने भाभी को,
+Dialogue: 0,0:00:49.59,0:00:52.01,Story,,0,0,0,,{\an2\pos(360,1065)\fs61\1c&H30CEFF&\fad(37,36)}कुएँ से बाहर निकाला।
+Dialogue: 0,0:00:52.46,0:00:53.86,Story,,0,0,0,,{\an2\pos(360,1065)\fs72\1c&H30CEFF&\fad(37,36)}हथकड़ी के लिए,
+Dialogue: 0,0:00:53.86,0:00:56.66,Story,,0,0,0,,{\an2\pos(360,1065)\fs52\1c&H30CEFF&\fad(37,36)}मैंने भी हाथ आगे कर दिए।
+Dialogue: 0,0:00:57.12,0:00:58.91,Story,,0,0,0,,{\an2\pos(360,1065)\fs61\1c&H30CEFF&\fad(37,36)}जाने से पहले मैंने,
+Dialogue: 0,0:00:58.91,0:01:01.35,Story,,0,0,0,,{\an2\pos(360,1065)\fs61\1c&H30CEFF&\fad(37,36)}एक गिलास पानी भरा।
+Dialogue: 0,0:01:02.21,0:01:02.94,Story,,0,0,0,,{\an2\pos(360,1065)\fs72\1c&H30CEFF&\fad(37,36)}भाभी,
+Dialogue: 0,0:01:02.94,0:01:05.55,Story,,0,0,0,,{\an2\pos(360,1065)\fs61\1c&H30CEFF&\fad(37,36)}ये उस रात का पानी है।
+Dialogue: 0,0:01:05.71,0:01:07.08,Story,,0,0,0,,{\an2\pos(360,1065)\fs72\1c&H30CEFF&\fad(37,36)}उसने गिलास लिया,
+Dialogue: 0,0:01:07.08,0:01:07.88,Story,,0,0,0,,{\an2\pos(360,1065)\fs72\1c&H30CEFF&\fad(37,36)}और उसका चेहरा
+Dialogue: 0,0:01:07.88,0:01:09.90,Story,,0,0,0,,{\an2\pos(360,1065)\fs72\1c&H30CEFF&\fad(37,36)}सीधा हो गया।
+Dialogue: 0,0:01:11.12,0:01:13.41,Story,,0,0,0,,{\an2\pos(360,1065)\fs72\1c&H30CEFF&\fad(37,36)}अब पीछे मत देखना,
+Dialogue: 0,0:01:13.41,0:01:15.38,Story,,0,0,0,,{\an2\pos(360,1065)\fs72\1c&H30CEFF&\fad(37,36)}छोटे भाई।
+Dialogue: 0,0:01:15.75,0:01:17.06,Story,,0,0,0,,{\an2\pos(360,1065)\fs72\1c&H30CEFF&\fad(37,36)}और पायल की आवाज़,
+Dialogue: 0,0:01:17.06,0:01:19.32,Story,,0,0,0,,{\an2\pos(360,1065)\fs61\1c&H30CEFF&\fad(37,36)}पहली बार दूर चली गई।
+Dialogue: 0,0:01:20.25,0:01:22.05,Story,,0,0,0,,{\an2\pos(360,1065)\fs61\1c&H30CEFF&\fad(37,36)}आज मैं जेल में हूँ,
+Dialogue: 0,0:01:22.05,0:01:23.79,Story,,0,0,0,,{\an2\pos(360,1065)\fs72\1c&H30CEFF&\fad(37,36)}और भैया भी।
+Dialogue: 0,0:01:23.96,0:01:25.53,Story,,0,0,0,,{\an2\pos(360,1065)\fs72\1c&H30CEFF&\fad(37,36)}कल रात उनकी पीठ,
+Dialogue: 0,0:01:25.53,0:01:27.38,Story,,0,0,0,,{\an2\pos(360,1065)\fs72\1c&H30CEFF&\fad(37,36)}मेरी तरफ थी।
+Dialogue: 0,0:01:27.54,0:01:28.86,Story,,0,0,0,,{\an2\pos(360,1065)\fs72\1c&H30CEFF&\fad(37,36)}फिर भी वो मुझे,
+Dialogue: 0,0:01:28.86,0:01:30.65,Story,,0,0,0,,{\an2\pos(360,1065)\fs72\1c&H30CEFF&\fad(37,36)}देख रहे थे।
+Dialogue: 0,0:00:05.81,0:00:07.71,Story,,0,0,0,,{\an2\pos(360,330)\fs96\1c&H27C3FF&\bord7\fad(160,180)}भाभी का घूँघट
+Dialogue: 0,0:00:05.81,0:00:07.71,Story,,0,0,0,,{\an2\pos(360,404)\fs50\1c&HFFF6DF&\fad(240,180)}भाग ७ • आखिरी सच
+Dialogue: 0,0:01:29.61,0:01:32.56,Story,,0,0,0,,{\an8\pos(360,124)\fs44\1c&H1ADDFF&\bord4\fad(140,50)}नई कहानी के लिए FOLLOW करें

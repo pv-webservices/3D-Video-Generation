@@ -1,0 +1,31 @@
+# दीवार पर कौन है?	Who is that on the wall?
+@ 46.2 dread
+narr	तीन झटके। / यानी असली आपा अब भी नीचे थीं।	Three tugs. / So the real Aapa was still down there.	.35	.3	tug@0 tug@.25 tug@.5 heart@1.6
+noori	तो फिर… / ये कौन है?	Then… / who is this?	.15	.35	rise@e.2*.7
+narr	मैं उस औरत की / पीठ के पीछे खड़ी थी।	I was standing / behind that woman’s back.	.15	.3	hush@0
+narr	फिर भी वो / मुझे घूर रही थी।	And still, she was / staring at me.	.15	.6	crack@.5 sting@.75
+girl	नूरी आपा… / इसके पाँव देखो।	Noori Aapa… / look at her feet.	.1	.3	heart@.2 heart@1
+narr	एड़ियाँ / आगे थीं।	Her heels / were in front.	.2	.55	boom@.3 sting@.35*.6
+bi	आपा… / तेरे हाथ इतने ठंडे क्यों हैं?	Aapa… / why are your hands so cold?	.15	.4	breath@.1
+@ 49 chase
+narr	मैंने रस्सी काट दी।	I cut the rope.	.15	.35	snap@e-.45
+narr	वो उछली, / और छत से जा चिपकी।	She sprang up / and clung to the roof.	.1	.35	gust@.2*1.3 crawl@.9 growl@1.1
+@ 46.2 dread
+shadow:ammi	नूरी बेटा… / छुटकी को दूध कब पिलाया था?	Noori dear… / when did you last feed Chhutki?	.25	.35	moan@0*.6
+narr	आवाज़ अम्मी की थी। / मुँह नहीं।	The voice was Ammi’s. / The mouth was not.	.1	.4	growl@.4*.7
+@ 49 chase
+bi	दीये उठाओ! / सब एक साथ!	Raise your lamps! / All together!	.05	.15	boom@0
+narr	सत्ताईस दीये / एक साथ उठे।	Twenty-seven lamps / rose as one.	.1	.35	flamelet@.3*1.3 rise@1.4*.8
+narr	वो चीख़ी, / और नीचे आ गिरी।	She shrieked, / and came crashing down.	.1	.5	shriek@.15 thud@e.0*1.4 boom@e.0
+@ 55 still
+narr	वहाँ बस / काले बाल बचे थे।	Only black hair / was left there.	.2	.4	ash@.1*.6
+aapa	छोटी… / वो अकेली नहीं थी।	Little one… / she wasn’t alone.	.4	.5	drip@.1 moan@e.0*.5
+@ 49 tense
+bi	गिनो! / सब लड़कियों को गिनो!	Count! / Count all the girls!	.05	.2	boom@0*.6
+narr	पच्चीस। छब्बीस। सत्ताईस। / कोई कम नहीं थी।	Twenty-five. Twenty-six. Twenty-seven. / No one was missing.	.15	.35
+girl	लड़कियाँ तो पूरी हैं, आपा। / पर एक परछाईं ज़्यादा है।	All the girls are here, Aapa. / But there’s one shadow too many.	.15	.5	sting@e.05*.7
+@ 46.2 dread
+narr	दीवार पर कोई बैठी थी। / उसकी बाहें झूल रही थीं।	Someone was sitting on the wall. / Her arms were swaying.	.2	.35	lullaby@.3*.55
+narr	जैसे किसी बच्चे को / सुला रही हो।	As if she were rocking / a baby to sleep.	.15	.45	creak@.5*.5
+narr	मैंने अपनी गोद देखी।	I looked down at my arms.	.2	.4	heart@.2 heart@1 hush@0
+narr	उसमें सिर्फ़ / कपड़ा था।	There was only / cloth.	.3	2.0	sting@e-.1 boom@e-.1*1.2

@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="hi">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>पिशाचों का गाँव • सभी आठ भाग</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#f4e7d5;background:radial-gradient(ellipse at 25% 18%,#35231f,transparent 53%),#110f10;font:16px/1.45 "Nirmala UI",system-ui,sans-serif}
+main{max-width:1020px;margin:auto;display:grid;grid-template-columns:minmax(300px,430px) 1fr;align-items:center;gap:clamp(28px,5vw,68px);padding:32px;min-height:100svh}
+video{display:block;width:100%;max-height:85svh;aspect-ratio:9/16;background:#090708;object-fit:contain;border-radius:7px;box-shadow:0 24px 72px #0009}
+h1{font-size:clamp(32px,4vw,48px);line-height:1.38;margin:4px 0 16px;font-weight:700}
+small{display:block;color:#dfae7b;font:600 11px/1.4 system-ui;letter-spacing:.17em}
+button,a{color:inherit;font:inherit;cursor:pointer}
+button{background:none;border:0}
+button:focus-visible,a:focus-visible,video:focus-visible{outline:3px solid #f7c080;outline-offset:3px}
+nav{border-top:1px solid #fff2;margin-top:20px}
+nav button{display:flex;width:100%;align-items:center;text-align:left;gap:14px;border-bottom:1px solid #fff2;padding:8px 12px;line-height:1.5}
+nav img{width:33px;height:58.667px;object-fit:contain;border-radius:3px}
+nav span{font-weight:600;flex:1}
+nav button:hover,nav button[aria-current=true]{background:#ffc38012}
+nav button[aria-current=true]{box-shadow:inset 3px 0 #e79656;color:#ffcb91}
+b,time{color:#c1b2a6;font:13px system-ui;font-variant-numeric:tabular-nums}
+#choice{display:flex;gap:5px}
+#choice button{padding:8px 18px;border:1px solid #ffffff40;border-radius:30px;font:600 14px system-ui}
+#choice button[aria-pressed=true]{background:#f0d3ae;color:#1c1514}
+footer{display:flex;gap:22px;margin-top:20px;flex-wrap:wrap}
+a{color:#e4c09e;font:14px system-ui;text-underline-offset:4px}
+@media(max-width:740px){main{max-width:520px;grid-template-columns:1fr;padding:14px 18px 32px;gap:18px}video{max-height:61svh;width:auto;max-width:100%;margin:auto}h1{margin-bottom:10px}nav button{padding:7px 8px;gap:10px}}
+</style>
+<main>
+<video controls playsinline preload="metadata" aria-label="पिशाचों का गाँव"></video>
+<section>
+<small lang="en">HINDI &nbsp; / &nbsp; 8 EPISODES</small>
+<h1>पिशाचों का गाँव</h1>
+<div id="choice" lang="en" role="group" aria-label="Video version"><button aria-pressed="true">Captioned</button><button aria-pressed="false">Clean</button></div>
+<nav aria-label="सभी भाग"></nav>
+<footer lang="en"><a download>Download captioned MP4</a><a download>Download clean MP4</a><a download>Download 9:16 thumbnail</a></footer>
+</section>
+</main>
+<script>
+const episodes=['पिशाचों का गाँव','अम्मा की रोटी का रहस्य','माँ या नाना?','आखिरी चोट','मोम सिर्फ एक के लिए','दरवाज़ा किसने खोला था?','पापा की दो आँखें','आखिरी रात'];
+const durations=['1:41','1:48','1:48','2:05','2:01','1:55','2:04','2:35'];
+const video=document.querySelector('video'),nav=document.querySelector('nav'),choices=[...document.querySelectorAll('#choice button')],links=document.querySelectorAll('a');
+let episode=0,clean=false;
+function base(n){return '../Part'+n+'/Director/'}
+function cover(n){return 'Thumbnails/Part-'+n+'.jpg'}
+function movie(n,bare){return base(n)+'Pishachon-Ka-Gaon-Part-'+n+'-Director-'+(n===2?'Final':'Series-Cast')+(bare?'-Clean':'')+'.mp4'}
+episodes.forEach((title,i)=>{
+ const row=document.createElement('button');
+ row.innerHTML='<b>0'+(i+1)+'</b><img alt="" src="'+cover(i+1)+'"><span>'+title+'</span><time>'+durations[i]+'</time>';
+ row.onclick=()=>select(i+1,clean,true,0);
+ nav.append(row);
+});
+function select(n,bare,play,t){
+ episode=n;clean=bare;
+ [...nav.children].forEach((el,i)=>el.setAttribute('aria-current',String(i===n-1)));
+ choices.forEach((el,i)=>el.setAttribute('aria-pressed',String(Boolean(i)===bare)));
+ links.forEach((el,i)=>el.href=i===2?cover(n):movie(n,Boolean(i)));
+ video.setAttribute('aria-label','भाग '+n+' · '+episodes[n-1]);
+ video.poster=cover(n);
+ video.src=movie(n,bare);
+ video.onloadedmetadata=()=>{if(t)video.currentTime=Math.min(t,video.duration)};
+ if(play)video.play().catch(()=>{});
+}
+choices.forEach((el,i)=>el.onclick=()=>{if(Boolean(i)!==clean)select(episode,Boolean(i),!video.paused,video.currentTime)});
+video.onended=()=>{if(episode<8)select(episode+1,clean,true,0)};
+select(1,false,false,0);
+</script>
+</html>

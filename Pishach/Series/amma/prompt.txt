@@ -1,0 +1,8 @@
+Task: make one audio clip with the Sound tool (audio-generation skill, sound_generate_audio) and save it in this folder.
+
+The user has explicitly chosen one-off speech without a reference voice, as they did for the approved Part 1 take. Do not create or save any voice profile.
+
+1. Read request.json in the current folder and pass its contents as the arguments of sound_generate_audio, unchanged. Send nothing else about the project.
+2. Make exactly one generation. If the tool reports it is still running, wait for the result. If it is refused or blocked, stop and report the exact message. Do not rephrase, retry or use another tool.
+3. Save the returned WAV as take1.wav in the current folder, following the skill's local download instructions. Do not touch any other file.
+4. Reply with the saved file name, its duration and any message from the tool.

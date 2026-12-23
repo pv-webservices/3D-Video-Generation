@@ -1,0 +1,177 @@
+{
+  "Bhabhi-Ka-Ghoonghat-Part-2.mp4": {
+    "video": {
+      "codec_name": "h264",
+      "width": 720,
+      "height": 1280,
+      "r_frame_rate": "24/1",
+      "duration": "96.625000",
+      "nb_frames": "2319",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "audio": {
+      "codec_name": "aac",
+      "sample_rate": "48000",
+      "channels": 2,
+      "r_frame_rate": "0/0",
+      "duration": "96.625000",
+      "nb_frames": "4531"
+    },
+    "levels": {
+      "lufs": -16.0,
+      "peak": -2.2
+    },
+    "brightness": [
+      19.44,
+      103.51
+    ],
+    "still": 0,
+    "markFrames": 2319,
+    "markContrastMin": 93.69,
+    "darkest": 77.42
+  },
+  "Bhabhi-Ka-Ghoonghat-Part-2-Clean.mp4": {
+    "video": {
+      "codec_name": "h264",
+      "width": 720,
+      "height": 1280,
+      "r_frame_rate": "24/1",
+      "duration": "96.625000",
+      "nb_frames": "2319",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "audio": {
+      "codec_name": "aac",
+      "sample_rate": "48000",
+      "channels": 2,
+      "r_frame_rate": "0/0",
+      "duration": "96.625000",
+      "nb_frames": "4531"
+    },
+    "levels": {
+      "lufs": -16.0,
+      "peak": -2.2
+    },
+    "brightness": [
+      20.09,
+      107.51
+    ],
+    "still": 0,
+    "markFrames": 2319,
+    "markContrastMin": 93.34,
+    "darkest": 77.75
+  },
+  "accents": [
+    [
+      "sting",
+      0.05,
+      -29.18,
+      -24.43
+    ],
+    [
+      "crack",
+      19.4,
+      -45.99,
+      -24.23
+    ],
+    [
+      "crack",
+      20.83,
+      -31.93,
+      -25.08
+    ],
+    [
+      "crack",
+      21.38,
+      -31.05,
+      -24.53
+    ],
+    [
+      "crack",
+      21.95,
+      -30.87,
+      -16.79
+    ],
+    [
+      "sting",
+      21.95,
+      -30.87,
+      -16.79
+    ],
+    [
+      "crack",
+      30.44,
+      -30.62,
+      -30.05
+    ],
+    [
+      "sting",
+      47.39,
+      -33.51,
+      -20.87
+    ],
+    [
+      "crack",
+      54.93,
+      -41.5,
+      -16.64
+    ],
+    [
+      "sting",
+      54.93,
+      -41.5,
+      -16.64
+    ],
+    [
+      "crack",
+      59.28,
+      -30.97,
+      -26.04
+    ],
+    [
+      "crack",
+      59.88,
+      -29.6,
+      -24.26
+    ],
+    [
+      "crack",
+      60.48,
+      -30.85,
+      -22.9
+    ],
+    [
+      "crack",
+      68.3,
+      -38.4,
+      -27.95
+    ],
+    [
+      "crack",
+      89.22,
+      -30.99,
+      -24.18
+    ],
+    [
+      "crack",
+      94.69,
+      -41.27,
+      -20.55
+    ],
+    [
+      "sting",
+      94.89,
+      -25.67,
+      -17.6
+    ]
+  ],
+  "stems": {
+    "voice": -20.84,
+    "music": -31.3,
+    "foley": -33.3
+  }
+}

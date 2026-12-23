@@ -1,0 +1,86 @@
+{
+  "": {
+    "streams": [
+      {
+        "codec_name": "h264",
+        "width": 720,
+        "height": 1280,
+        "r_frame_rate": "24/1",
+        "duration": "101.000000",
+        "nb_frames": "2424",
+        "side_data_list": [
+          {}
+        ]
+      },
+      {
+        "codec_name": "aac",
+        "sample_rate": "48000",
+        "channels": 2,
+        "r_frame_rate": "0/0",
+        "duration": "101.000000",
+        "nb_frames": "4736"
+      }
+    ],
+    "same_video": "SHA256=c6ccbc139c36c2457b49497aea849cbc8f4735e992f3f0da7a0fd6dc65eb8be3",
+    "levels": {
+      "lufs": -16.0,
+      "peak": -1.5
+    }
+  },
+  "-Clean": {
+    "streams": [
+      {
+        "codec_name": "h264",
+        "width": 720,
+        "height": 1280,
+        "r_frame_rate": "24/1",
+        "duration": "101.000000",
+        "nb_frames": "2424",
+        "side_data_list": [
+          {}
+        ]
+      },
+      {
+        "codec_name": "aac",
+        "sample_rate": "48000",
+        "channels": 2,
+        "r_frame_rate": "0/0",
+        "duration": "101.000000",
+        "nb_frames": "4736"
+      }
+    ],
+    "same_video": "SHA256=86ce8a06d124875a5823483d2282e0ad1e6dc6630385b852d832760817f2d602",
+    "levels": {
+      "lufs": -16.0,
+      "peak": -1.5
+    }
+  },
+  "-Project-Cast": {
+    "streams": [
+      {
+        "codec_name": "h264",
+        "width": 720,
+        "height": 1280,
+        "r_frame_rate": "24/1",
+        "duration": "101.000000",
+        "nb_frames": "2424",
+        "side_data_list": [
+          {}
+        ]
+      },
+      {
+        "codec_name": "aac",
+        "sample_rate": "48000",
+        "channels": 2,
+        "r_frame_rate": "0/0",
+        "duration": "101.000000",
+        "nb_frames": "4736"
+      }
+    ],
+    "same_video": "SHA256=9b24a1297dbc429431547b5ecf69f6a6b51c13565ebabb62d03b3fe4d73ac172",
+    "levels": {
+      "lufs": -15.9,
+      "peak": -1.7
+    }
+  }
+}

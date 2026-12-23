@@ -1,0 +1,165 @@
+{
+  "Pishachon-Ka-Gaon-Part-6-Director.mp4": {
+    "video": {
+      "codec_name": "h264",
+      "width": 720,
+      "height": 1280,
+      "r_frame_rate": "24/1",
+      "duration": "114.625000",
+      "nb_frames": "2751",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "audio": {
+      "codec_name": "aac",
+      "sample_rate": "48000",
+      "channels": 2,
+      "r_frame_rate": "0/0",
+      "duration": "114.625000",
+      "nb_frames": "5375"
+    },
+    "levels": {
+      "lufs": -16.1,
+      "peak": -1.5
+    },
+    "brightness": [
+      34.99,
+      101.08
+    ],
+    "still": 1,
+    "markFrames": 2751,
+    "markContrastMin": 68.3,
+    "darkest": 34.21
+  },
+  "Pishachon-Ka-Gaon-Part-6-Director-Clean.mp4": {
+    "video": {
+      "codec_name": "h264",
+      "width": 720,
+      "height": 1280,
+      "r_frame_rate": "24/1",
+      "duration": "114.625000",
+      "nb_frames": "2751",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "audio": {
+      "codec_name": "aac",
+      "sample_rate": "48000",
+      "channels": 2,
+      "r_frame_rate": "0/0",
+      "duration": "114.625000",
+      "nb_frames": "5375"
+    },
+    "levels": {
+      "lufs": -16.1,
+      "peak": -1.5
+    },
+    "brightness": [
+      37.36,
+      102.31
+    ],
+    "still": 2,
+    "markFrames": 2751,
+    "markContrastMin": 68.17,
+    "darkest": 34.21
+  },
+  "accents": [
+    [
+      "snap",
+      0.05,
+      -26.87,
+      -26.2
+    ],
+    [
+      "thud",
+      36.3,
+      -22.52,
+      -12.39
+    ],
+    [
+      "knock",
+      42.3,
+      -25.91,
+      -22.41
+    ],
+    [
+      "knock",
+      43.46,
+      -36.96,
+      -24.07
+    ],
+    [
+      "knock",
+      43.99,
+      -31.39,
+      -23.42
+    ],
+    [
+      "knock",
+      45.26,
+      -43.47,
+      -17.22
+    ],
+    [
+      "knock",
+      46.17,
+      -32.21,
+      -22.54
+    ],
+    [
+      "knock",
+      46.62,
+      -26.44,
+      -22.04
+    ],
+    [
+      "sting",
+      55.9,
+      -25.23,
+      -20.25
+    ],
+    [
+      "thud",
+      82.01,
+      -37.1,
+      -19.09
+    ],
+    [
+      "thud",
+      82.46,
+      -22.65,
+      -18.18
+    ],
+    [
+      "thud",
+      84.98,
+      -39.09,
+      -13.78
+    ],
+    [
+      "knock",
+      84.98,
+      -39.09,
+      -13.78
+    ],
+    [
+      "sting",
+      85.0,
+      -39.25,
+      -15.04
+    ],
+    [
+      "sting",
+      113.61,
+      -32.48,
+      -17.9
+    ]
+  ],
+  "stems": {
+    "voice": -21.19,
+    "music": -29.94,
+    "foley": -29.85
+  }
+}

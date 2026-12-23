@@ -1,0 +1,308 @@
+[
+  {
+    "id": 501,
+    "role": "narrator",
+    "source": "cast edit",
+    "in_time": 0.1,
+    "out_time": 4.296,
+    "speed": 1,
+    "line": "सूरज निकल रहा था, और मैं पत्थर की तरह जम चुका था।"
+  },
+  {
+    "id": 502,
+    "role": "narrator",
+    "source": "ret56",
+    "in_time": 4.892,
+    "out_time": 9.671,
+    "speed": 1,
+    "line": "मैंने मुखिया के एक कान का मोम पिघलाया, और नाना ने घंटी बजा दी।"
+  },
+  {
+    "id": 503,
+    "role": "narrator",
+    "source": "s5",
+    "in_time": 10.267,
+    "out_time": 13.86,
+    "speed": 1.051,
+    "line": "मुखिया रुक गया, पर साथ में मैं और अम्मा भी।"
+  },
+  {
+    "id": 504,
+    "role": "narrator",
+    "source": "s5",
+    "in_time": 14.183,
+    "out_time": 18.705,
+    "speed": 1,
+    "line": "घंटी रुकी तो मुखिया जागेगा, और बजती रही तो हम जल जाएँगे।"
+  },
+  {
+    "id": 505,
+    "role": "narrator",
+    "source": "s5",
+    "in_time": 20.433,
+    "out_time": 24.295,
+    "speed": 1.059,
+    "line": "नाना ने घंटी पर पूरी ताकत से एक आखिरी चोट मारी।"
+  },
+  {
+    "id": 506,
+    "role": "narrator",
+    "source": "s5",
+    "in_time": 25.225,
+    "out_time": 28.075,
+    "speed": 1.09,
+    "line": "जब तक ये गूँज है, मुखिया नहीं हिलेगा।"
+  },
+  {
+    "id": 507,
+    "role": "narrator",
+    "source": "ret56",
+    "in_time": 28.475,
+    "out_time": 30.485,
+    "speed": 1,
+    "line": "और वो सीढ़ियों से नीचे दौड़े।"
+  },
+  {
+    "id": 508,
+    "role": "narrator",
+    "source": "s5",
+    "in_time": 30.975,
+    "out_time": 33.852,
+    "speed": 1,
+    "line": "मुखिया का दूसरा कान अब भी मोम से बंद था।"
+  },
+  {
+    "id": 509,
+    "role": "narrator",
+    "source": "s5",
+    "in_time": 34.267,
+    "out_time": 36.032,
+    "speed": 1,
+    "line": "नाना ने वो मोम निकाल लिया।"
+  },
+  {
+    "id": 510,
+    "role": "narrator",
+    "source": "s5",
+    "in_time": 36.7,
+    "out_time": 38.663,
+    "speed": 1,
+    "line": "पर मोम सिर्फ एक के लिए था।"
+  },
+  {
+    "id": 511,
+    "role": "narrator",
+    "source": "s5",
+    "in_time": 39.225,
+    "out_time": 42.144,
+    "speed": 1,
+    "line": "एक तरफ उनकी बेटी थी, और दूसरी तरफ मैं।"
+  },
+  {
+    "id": 512,
+    "role": "narrator",
+    "source": "s5",
+    "in_time": 42.7,
+    "out_time": 47.013,
+    "speed": 1,
+    "line": "अम्मा हिल नहीं सकती थीं, पर उनकी नज़र मेरी तरफ घूम गई।"
+  },
+  {
+    "id": 513,
+    "role": "narrator",
+    "source": "s5",
+    "in_time": 47.767,
+    "out_time": 50.918,
+    "speed": 1,
+    "line": "नाना रो पड़े, और मोम मेरे कानों में भर दिया।"
+  },
+  {
+    "id": 514,
+    "role": "narrator",
+    "source": "s5",
+    "in_time": 51.842,
+    "out_time": 54.575,
+    "speed": 1,
+    "line": "सब कुछ चुप हो गया, और मेरा हाथ हिल गया!"
+  },
+  {
+    "id": 515,
+    "role": "narrator",
+    "source": "s5",
+    "in_time": 55.142,
+    "out_time": 57.794,
+    "speed": 1,
+    "line": "मैंने अम्मा को मुखिया की पकड़ से छुड़ा लिया।"
+  },
+  {
+    "id": 516,
+    "role": "narrator",
+    "source": "s5",
+    "in_time": 58.308,
+    "out_time": 61.973,
+    "speed": 1,
+    "line": "तभी धूप मेरे हाथ पर गिरी, पर मैं जला नहीं।"
+  },
+  {
+    "id": 517,
+    "role": "narrator",
+    "source": "s5",
+    "in_time": 62.558,
+    "out_time": 64.552,
+    "speed": 1,
+    "line": "और मेरी पलकें झपक गईं।"
+  },
+  {
+    "id": 518,
+    "role": "narrator",
+    "source": "cast edit",
+    "in_time": 65.433,
+    "out_time": 69.539,
+    "speed": 1,
+    "line": "सूरज निकलने तक घंटी बजी थी, इसलिए मैं इंसान बच गया था।"
+  },
+  {
+    "id": 519,
+    "role": "narrator",
+    "source": "s5",
+    "in_time": 70.475,
+    "out_time": 72.342,
+    "speed": 1,
+    "line": "पर अम्मा का हाथ जलने लगा।"
+  },
+  {
+    "id": 520,
+    "role": "narrator",
+    "source": "ret56",
+    "in_time": 72.933,
+    "out_time": 75.305,
+    "speed": 1.062,
+    "line": "हम उन्हें लेकर मंदिर की तरफ भागे।"
+  },
+  {
+    "id": 521,
+    "role": "narrator",
+    "source": "s5",
+    "in_time": 75.642,
+    "out_time": 77.688,
+    "speed": 1,
+    "line": "तभी घंटी की गूँज खत्म हो गई।"
+  },
+  {
+    "id": 522,
+    "role": "narrator",
+    "source": "s5",
+    "in_time": 78.475,
+    "out_time": 79.903,
+    "speed": 1,
+    "line": "और मुखिया जाग गया।"
+  },
+  {
+    "id": 523,
+    "role": "chief",
+    "source": "sc",
+    "in_time": 80.517,
+    "out_time": 82.959,
+    "speed": 1,
+    "line": "पिशाचिनी मंदिर के अंदर नहीं जा सकती!"
+  },
+  {
+    "id": 524,
+    "role": "boy",
+    "source": "s5",
+    "in_time": 83.583,
+    "out_time": 85.455,
+    "speed": 1,
+    "line": "मेरी माँ पिशाचिनी नहीं है!"
+  },
+  {
+    "id": 525,
+    "role": "narrator",
+    "source": "s5",
+    "in_time": 85.975,
+    "out_time": 88.618,
+    "speed": 1,
+    "line": "मैंने अम्मा को चौखट के पार खींच लिया।"
+  },
+  {
+    "id": 526,
+    "role": "narrator",
+    "source": "s5",
+    "in_time": 89.225,
+    "out_time": 91.106,
+    "speed": 1,
+    "line": "और मंदिर ने उन्हें नहीं रोका।"
+  },
+  {
+    "id": 527,
+    "role": "narrator",
+    "source": "s5",
+    "in_time": 92.142,
+    "out_time": 94.29,
+    "speed": 1,
+    "line": "पीछे धूप ने मुखिया को पकड़ लिया।"
+  },
+  {
+    "id": 528,
+    "role": "narrator",
+    "source": "s5",
+    "in_time": 94.808,
+    "out_time": 97.449,
+    "speed": 1,
+    "line": "राख होते हुए भी, वो हँस रहा था।"
+  },
+  {
+    "id": 529,
+    "role": "chief",
+    "source": "sc",
+    "in_time": 98.292,
+    "out_time": 101.565,
+    "speed": 1,
+    "line": "उस रात गाँव का दरवाज़ा अंदर से किसने खोला था?"
+  },
+  {
+    "id": 530,
+    "role": "chief",
+    "source": "sc",
+    "in_time": 102.258,
+    "out_time": 103.876,
+    "speed": 1,
+    "line": "जा, अपने नाना से पूछ।"
+  },
+  {
+    "id": 531,
+    "role": "narrator",
+    "source": "ret56",
+    "in_time": 105.308,
+    "out_time": 107.14,
+    "speed": 1.013,
+    "line": "मैंने पलटकर नाना को देखा।"
+  },
+  {
+    "id": 532,
+    "role": "narrator",
+    "source": "s5",
+    "in_time": 107.475,
+    "out_time": 109.926,
+    "speed": 1,
+    "line": "उनके हाथ से अम्मा का कंगन गिर गया।"
+  },
+  {
+    "id": 533,
+    "role": "narrator",
+    "source": "s5",
+    "in_time": 111.125,
+    "out_time": 112.894,
+    "speed": 1,
+    "line": "नाना हमसे कुछ छुपा रहे थे।"
+  },
+  {
+    "id": 535,
+    "role": "narrator",
+    "source": "Part 2 closing line",
+    "in_time": 116.35,
+    "out_time": 118.441,
+    "speed": 1,
+    "line": "तब तक, पलक मत झपकाना।"
+  }
+]

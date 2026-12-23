@@ -1,0 +1,52 @@
+{
+  "Bhabhi-Ka-Ghoonghat-Part-4.mp4": {
+    "video": {
+      "codec_name": "h264",
+      "width": 720,
+      "height": 1280,
+      "r_frame_rate": "24/1",
+      "duration": "95.083333",
+      "nb_frames": "2282",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "audio": {
+      "codec_name": "aac",
+      "sample_rate": "48000",
+      "channels": 2,
+      "r_frame_rate": "0/0",
+      "duration": "95.083000",
+      "nb_frames": "4459"
+    },
+    "levels": {
+      "lufs": -16.1,
+      "peak": -1.7
+    }
+  },
+  "Bhabhi-Ka-Ghoonghat-Part-4-Clean.mp4": {
+    "video": {
+      "codec_name": "h264",
+      "width": 720,
+      "height": 1280,
+      "r_frame_rate": "24/1",
+      "duration": "95.083333",
+      "nb_frames": "2282",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "audio": {
+      "codec_name": "aac",
+      "sample_rate": "48000",
+      "channels": 2,
+      "r_frame_rate": "0/0",
+      "duration": "95.083000",
+      "nb_frames": "4459"
+    },
+    "levels": {
+      "lufs": -16.1,
+      "peak": -1.7
+    }
+  }
+}

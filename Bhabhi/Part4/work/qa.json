@@ -1,0 +1,123 @@
+{
+  "Bhabhi-Ka-Ghoonghat-Part-4.mp4": {
+    "video": {
+      "codec_name": "h264",
+      "width": 720,
+      "height": 1280,
+      "r_frame_rate": "24/1",
+      "duration": "95.083333",
+      "nb_frames": "2282",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "audio": {
+      "codec_name": "aac",
+      "sample_rate": "48000",
+      "channels": 2,
+      "r_frame_rate": "0/0",
+      "duration": "95.083000",
+      "nb_frames": "4459"
+    },
+    "levels": {
+      "lufs": -16.1,
+      "peak": -1.7
+    },
+    "brightness": [
+      33.25,
+      105.02
+    ],
+    "still": 0,
+    "markFrames": 2282,
+    "markContrastMin": 55.85,
+    "darkest": 33.88
+  },
+  "Bhabhi-Ka-Ghoonghat-Part-4-Clean.mp4": {
+    "video": {
+      "codec_name": "h264",
+      "width": 720,
+      "height": 1280,
+      "r_frame_rate": "24/1",
+      "duration": "95.083333",
+      "nb_frames": "2282",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "audio": {
+      "codec_name": "aac",
+      "sample_rate": "48000",
+      "channels": 2,
+      "r_frame_rate": "0/0",
+      "duration": "95.083000",
+      "nb_frames": "4459"
+    },
+    "levels": {
+      "lufs": -16.1,
+      "peak": -1.7
+    },
+    "brightness": [
+      35.18,
+      107.97
+    ],
+    "still": 0,
+    "markFrames": 2282,
+    "markContrastMin": 55.65,
+    "darkest": 35.54
+  },
+  "accents": [
+    [
+      "sting",
+      5.83,
+      -29.01,
+      -22.99
+    ],
+    [
+      "sting",
+      44.98,
+      -28.82,
+      -19.73
+    ],
+    [
+      "crack",
+      59.59,
+      -45.72,
+      -16.0
+    ],
+    [
+      "thud",
+      69.35,
+      -28.54,
+      -18.86
+    ],
+    [
+      "crack",
+      83.1,
+      -29.94,
+      -25.11
+    ],
+    [
+      "crack",
+      83.55,
+      -26.27,
+      -24.95
+    ],
+    [
+      "sting",
+      89.06,
+      -31.19,
+      -18.95
+    ],
+    [
+      "sting",
+      93.98,
+      -27.67,
+      -17.84
+    ]
+  ],
+  "stems": {
+    "voice": -21.02,
+    "music": -30.6,
+    "foley": -34.45
+  }
+}

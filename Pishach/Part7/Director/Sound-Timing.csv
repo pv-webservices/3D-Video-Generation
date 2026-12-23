@@ -1,0 +1,125 @@
+﻿type,start,mouth stops,room until next voice,cue,who or what,text or detail
+music,0.00,,,,Mood changes,dread
+voice,0.10,3.66,4.00,1,"Boy, narration","मंदिर के फर्श के नीचे, कोई दस साल से बंद था।"
+sound,0.12,,,,Thud,strength 1.2
+sound,2.00,,,,Door creak,strength 0.9
+voice,4.10,7.24,3.62,2,"Boy, narration","उसने दस्तक दी, और अम्मा उसे पहचान गईं।"
+sound,4.15,,,,Thud,strength 1
+sound,4.50,,,,Thud,strength 1
+sound,5.05,,,,Thud,strength 1.4
+voice,7.72,10.59,3.57,3,"Boy, narration","अम्मा ने कंगन पहना, और कुंडी खोल दी।"
+sound,7.92,,,,Bangle clinks,strength 1
+sound,10.36,,,,Door bolt slides,strength 1.3
+music,11.04,,,,Mood changes,still
+voice,11.29,14.27,3.68,4,"Boy, narration","अंधेरे में एक आँख खुली, पर वो झपकी नहीं।"
+sound,11.96,,,,Horror sting,strength 0.7
+sound,12.57,,,,Pishach growl,strength 0.7
+voice,14.97,17.48,4.42,5,"Boy, narration","फिर दूसरी आँख खुली, और वो झपक गई।"
+sound,15.28,,,,Deep impact,strength 0.6
+sound,16.23,,,,Small bright chime,strength 0.9
+sound,17.84,,,,Main theme enters,strength 0.9
+sound,17.89,,,,Title toll,strength 0.6
+music,19.29,,,,Mood changes,dread
+voice,19.39,22.96,4.12,6,"Boy, narration","एक आँख पिशाच की थी, और दूसरी मेरे पापा की।"
+music,23.42,,,,Mood changes,sad
+sound,23.44,,,,Door creak,strength 1
+voice,23.52,26.98,4.37,7,"Boy, narration","पापा बाहर आए, और अम्मा को देखते रह गए।"
+sound,23.72,,,,Stone scrapes,strength 0.7
+sound,25.08,,,,Cloth moves,strength 1.1
+voice,27.88,30.95,3.76,8,Amma,मुझे दरवाज़ा खोलने में दस साल लग गए।
+sound,31.00,,,,Sob,strength 0.7
+music,31.54,,,,Mood changes,still
+voice,31.64,34.33,3.37,9,"Boy, narration",तभी पापा को मेरे दिल की धड़कन सुनाई दी।
+sound,31.64,,,,Heartbeat,strength 1.3
+sound,32.26,,,,Heartbeat,strength 1.42
+sound,32.88,,,,Heartbeat,strength 1.54
+sound,33.50,,,,Heartbeat,strength 1.6600000000000001
+sound,34.12,,,,Heartbeat,strength 1.78
+music,34.92,,,,Mood changes,dread
+voice,35.02,37.63,3.60,10,"Boy, narration",और उनकी पीली आँख मेरी तरफ घूम गई।
+sound,36.49,,,,Snap,strength 0.9
+sound,36.53,,,,Horror sting,strength 0.7
+sound,36.84,,,,Pishach growl,strength 0.9
+sound,38.52,,,,Deep impact,strength 0.9
+voice,38.62,40.14,2.11,11,Papa,मुझसे दूर हट जाओ!
+sound,38.72,,,,Cloth moves,strength 1.2
+music,40.62,,,,Mood changes,tense
+voice,40.73,42.07,1.83,12,"Boy, narration",पर मैं पीछे नहीं हटा।
+sound,41.36,,,,Footstep with anklet,strength 0.9
+music,42.46,,,,Mood changes,warm
+voice,42.56,45.00,3.04,13,"Boy, narration",मैंने नाना की थाली से वो रोटी उठाई।
+sound,43.67,,,,Cloth moves,strength 0.8
+voice,45.60,47.39,2.57,14,"Boy, narration",और पापा के सामने रख दी।
+sound,46.50,,,,Small bright chime,strength 1.2
+sound,48.08,,,,Warm family melody,strength 0.7
+voice,48.17,49.85,2.47,15,Boy,"पापा, भूख लगी है ना?"
+music,50.54,,,,Mood changes,sad
+voice,50.64,53.52,4.38,16,"Boy, narration","पापा ने रोटी को देखा, और रोने लगे।"
+sound,52.48,,,,Sob,strength 1
+music,54.42,,,,Mood changes,release
+sound,54.82,,,,Warm family melody,strength 1
+voice,55.02,56.15,2.25,17,Papa,सूरज बेटा।
+voice,57.27,60.65,4.02,18,"Boy, narration","मैंने बाहर देखा, पर वो धूप की बात नहीं कर रहे थे।"
+sound,57.47,,,,Morning birds,strength 0.8
+music,61.04,,,,Mood changes,warm
+voice,61.29,62.63,2.23,19,"Boy, narration",सूरज मेरा नाम था।
+sound,62.73,,,,Small bright chime,strength 0.8
+voice,63.52,68.34,5.83,20,"Boy, narration","दस साल में पहली बार, किसी ने मुझे मेरे नाम से बुलाया।"
+sound,63.62,,,,Lullaby,strength 1
+music,69.25,,,,Mood changes,tense
+voice,69.35,72.24,3.33,21,Nana,"बेटी, इसे अब भी बचाया जा सकता है।"
+sound,72.34,,,,Rising strings,strength 0.4
+voice,72.68,75.79,3.71,22,Nana,बस सूरज निकलने तक घंटी बजती रहनी चाहिए।
+sound,74.44,,,,"Temple bell, soft strike",strength 0.6
+music,76.29,,,,Mood changes,warm
+voice,76.39,78.47,2.58,23,"Boy, narration",मैं भी इसी तरह इंसान बना था।
+sound,76.44,,,,"Temple bell, hard strike",strength 0.9
+sound,77.84,,,,Warm family melody,strength 0.6
+sound,78.88,,,,Gust of wind,strength 1
+music,78.88,,,,Mood changes,dread
+voice,78.97,83.98,6.07,24,"Boy, narration","पर रात होते ही, पापा की दूसरी आँख भी पीली होने लगी।"
+sound,81.83,,,,Pishach growl,strength 0.9
+sound,84.18,,,,Rising strings,strength 0.7
+voice,85.04,87.78,3.56,25,"Boy, narration",तभी दूर अंधेरे में दो आँखें चमकीं।
+sound,86.65,,,,Snap,strength 0.6
+sound,86.65,,,,Deep impact,strength 0.9
+voice,88.60,90.54,3.12,26,"Boy, narration","फिर दस, और फिर सौ।"
+sound,88.75,,,,Deep impact,strength 0.9
+sound,89.91,,,,Horror sting,strength 1
+sound,90.06,,,,Ghostly moan,strength 1.1
+music,91.62,,,,Mood changes,chase
+voice,91.72,93.85,2.62,27,"Boy, narration",मुखिया तो सिर्फ एक गाँव का था।
+sound,91.72,,,,Marching feet,strength 1
+music,94.25,,,,Mood changes,dread
+voice,94.35,96.52,3.25,28,"Boy, narration",मुखिया को इन्हीं ने पिशाच बनाया था।
+sound,94.35,,,,Deep impact,strength 1
+sound,94.90,,,,Marching feet,strength 1.3
+sound,95.88,,,,Pishach growl,strength 1.2
+sound,96.20,,,,Ghostly moan,strength 1
+music,97.50,,,,Mood changes,tense
+voice,97.60,99.54,2.46,29,"Boy, narration",घंटी की रस्सी टूट चुकी थी।
+sound,97.80,,,,Door creak,strength 1
+voice,100.06,103.42,3.96,30,"Boy, narration",किसी को पूरी रात बाहर खड़े होकर घंटी बजानी थी।
+sound,100.36,,,,Heartbeat,strength 1.1
+sound,101.36,,,,Heartbeat,strength 1.1
+music,103.92,,,,Mood changes,sad
+voice,104.02,107.85,4.62,31,"Boy, narration","नाना कंगन लेकर बाहर गए, और दरवाज़ा बंद कर लिया।"
+sound,104.58,,,,Bangle clinks,strength 1.1
+sound,106.35,,,,Footstep with anklet,strength 0.9
+sound,106.57,,,,Door creak,strength 0.9
+voice,108.63,111.46,4.34,32,Nana,"इस बार, दरवाज़े के बाहर मैं रहूँगा।"
+sound,111.67,,,,Stone scrapes,strength 1
+sound,112.28,,,,Door bolt slides,strength 1.5
+sound,112.28,,,,Thud,strength 1.2
+sound,112.33,,,,Deep impact,strength 0.8
+music,112.88,,,,Mood changes,dread
+voice,112.97,115.53,6.04,33,"Boy, narration",क्या नाना सूरज निकलने तक बच पाएँगे?
+sound,112.97,,,,Gust of wind,strength 1.2
+sound,114.29,,,,Marching feet,strength 0.9
+voice,119.02,120.95,4.53,35,"Boy, narration","तब तक, पलक मत झपकाना।"
+sound,119.32,,,,Heartbeat,strength 1.2
+sound,120.22,,,,Heartbeat,strength 1.2
+sound,121.89,,,,"Temple bell, hard strike",strength 1.4
+sound,122.64,,,,Snap,strength 0.8
+sound,122.65,,,,Horror sting,strength 1.2
+sound,122.74,,,,Pishach growl,strength 1

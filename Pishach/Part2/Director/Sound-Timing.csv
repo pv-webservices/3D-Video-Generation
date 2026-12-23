@@ -1,0 +1,112 @@
+﻿type,start,mouth stops,room until next voice,cue,who or what,text or detail
+music,0.00,,,,Mood changes,dread
+sound,0.05,,,,Horror sting,strength 0.5
+sound,0.20,,,,Main theme enters,strength 1
+voice,0.30,3.88,4.01,1,"Boy, narration","उस रात पहली बार, मुझे अम्मा की रोटी से डर लगा।"
+voice,4.31,6.99,4.39,2,Amma,"बेटा, भूख लगी है ना?"
+sound,7.04,,,,Ghostly moan,strength 0.6
+sound,7.11,,,,Title toll,strength 0.7
+music,8.50,,,,Mood changes,tense
+voice,8.70,12.32,4.03,3,"Boy, narration","मैं सीढ़ी उतरने लगा, तो पुजारी ने मेरी कलाई पकड़ ली।"
+sound,8.75,,,,Footstep with anklet,strength 0.8
+sound,9.12,,,,Footstep with anklet,strength 0.9
+sound,9.50,,,,Footstep with anklet,strength 1
+sound,10.56,,,,Hand grabs,strength 1.1
+sound,10.56,,,,Horror sting,strength 0.55
+voice,12.72,15.72,3.50,4,Nana,"सीढ़ी मत उतरना, वो मंदिर के अंदर नहीं आ सकती।"
+sound,14.79,,,,Pishach growl,strength 0.6
+voice,16.23,19.91,3.96,5,"Boy, narration","मैंने पूछा, अगर आपकी बेटी को पिशाचिनी खा गई थी,"
+sound,19.29,,,,Heartbeat,strength 0.8
+voice,20.18,22.80,3.33,6,"Boy, narration",तो उनका कंगन अम्मा के पास कैसे आया?
+sound,20.20,,,,Bangle clinks,strength 0.8
+sound,22.85,,,,Deep impact,strength 0.6
+music,23.42,,,,Mood changes,sad
+voice,23.52,25.06,2.21,7,"Boy, narration",पुजारी की आँखें भर आईं।
+sound,23.82,,,,Breath,strength 1
+voice,25.73,27.36,2.25,8,Nana,मैंने तुमसे झूठ कहा था।
+sound,27.38,,,,Deep impact,strength 0.7
+music,27.88,,,,Mood changes,chase
+voice,27.98,31.86,4.33,9,Nana,"दस साल पहले, पिशाचों ने हमारे गाँव पर हमला किया।"
+sound,28.96,,,,Deep impact,strength 1
+sound,29.05,,,,Crawling on all fours,strength 1
+sound,29.18,,,,Pishach growl,strength 1
+sound,30.48,,,,Crawling on all fours,strength 1.1
+voice,32.31,34.61,2.71,10,Nana,मेरी बेटी अपने बच्चे को लेकर भागी।
+sound,32.41,,,,Heartbeat,strength 1
+sound,32.51,,,,Crawling on all fours,strength 0.8
+sound,33.11,,,,Heartbeat,strength 1
+sound,33.71,,,,Heartbeat,strength 1
+music,34.92,,,,Mood changes,sad
+voice,35.02,37.15,3.08,11,Nana,बच्चे को बचाने के लिए वो रुक गई।
+sound,36.05,,,,Sob,strength 0.7
+music,37.75,,,,Mood changes,dread
+voice,38.10,40.30,3.08,12,Nana,उन्होंने तो उसे पिशाचिनी बना दिया।
+sound,39.32,,,,Crack,strength 1
+sound,39.32,,,,Horror sting,strength 1
+sound,39.48,,,,Pishach growl,strength 1
+voice,41.18,43.82,3.46,13,Nana,"और वो बच्चा, फिर कभी नहीं मिला।"
+sound,41.57,,,,Bangle clinks,strength 1.2
+sound,42.12,,,,Bangle clinks,strength 0.4
+music,44.54,,,,Mood changes,sad
+voice,44.64,47.73,3.88,14,"Boy, narration","मेरे हाथ काँपने लगे, क्योंकि वो बच्चा मैं था।"
+sound,44.64,,,,Heartbeat,strength 1
+sound,45.34,,,,Heartbeat,strength 1
+sound,47.75,,,,Deep impact,strength 0.8
+sound,48.47,,,,Lullaby,strength 0.9
+voice,48.52,52.17,4.67,15,"Boy, narration","अम्मा मेरी सगी माँ थीं। और ये, मेरे नाना।"
+music,53.08,,,,Mood changes,tense
+voice,53.18,57.86,5.12,16,"Boy, narration","तभी मुझे याद आया, अम्मा आटा गूँधते वक्त मुझे बाहर क्यों भेजती थीं।"
+sound,56.16,,,,Door creak,strength 0.8
+sound,57.95,,,,Thud,strength 0.6
+music,58.21,,,,Mood changes,dread
+voice,58.31,62.41,4.79,17,"Boy, narration",अम्मा दस साल से मेरी रोटी में अपने खून की बूँदें मिला रही थीं।
+sound,60.29,,,,Drip,strength 1.2
+sound,60.29,,,,Deep impact,strength 0.5
+sound,61.29,,,,Drip,strength 1.2
+sound,62.10,,,,Drip,strength 1.3
+voice,63.10,65.62,2.96,18,"Boy, narration",ताकि मेरी गंध भी पिशाचों जैसी हो जाए।
+sound,63.20,,,,Breath,strength 1.4
+sound,64.18,,,,Pishach growl,strength 0.5
+sound,64.30,,,,Breath,strength 1.4
+sound,66.01,,,,Tick,strength 1
+voice,66.06,68.61,3.08,19,"Boy, narration","पर मेरी गंध के साथ, मैं भी बदल रहा था।"
+sound,68.91,,,,Rising strings,strength 0.6
+voice,69.14,71.98,3.75,20,"Boy, narration","मैंने अपनी पलकें छुईं, वो हिल ही नहीं रही थीं।"
+sound,70.17,,,,Breath,strength 1.2
+sound,70.73,,,,Heartbeat,strength 0.9
+sound,71.67,,,,Heartbeat,strength 0.9
+music,72.79,,,,Mood changes,chase
+sound,72.81,,,,Deep impact,strength 0.7
+voice,72.89,76.49,4.21,21,"Boy, then Nana","नाना चिल्लाए, सूरज निकलने तक घंटी बजाते रहो!"
+sound,76.58,,,,"Temple bell, hard strike",strength 0.85
+voice,77.10,79.76,3.38,22,Nana,वरना तुम पूरी तरह पिशाच बन जाओगे।
+sound,77.88,,,,"Temple bell, soft strike",strength 1
+sound,79.03,,,,"Temple bell, soft strike",strength 0.7
+music,80.38,,,,Mood changes,sad
+voice,80.47,82.22,2.25,23,"Boy, narration",नीचे अम्मा रो रही थीं।
+sound,80.58,,,,Sob,strength 1.1
+voice,82.72,85.36,3.50,24,Amma,"बेटा, सुबह की धूप तुझे जला देगी।"
+sound,84.03,,,,Flame,strength 0.8
+voice,86.22,87.76,2.54,25,Amma,मेरे पास आ जा।
+music,88.67,,,,Mood changes,tense
+voice,88.77,92.23,3.96,26,"Boy, narration","मेरा एक हाथ रस्सी पर था, और दूसरा अम्मा की तरफ।"
+sound,89.46,,,,Rope strains,strength 0.8
+voice,92.72,94.75,3.81,27,"Boy, narration",तभी मुझे एक आवाज़ सुनाई दी।
+sound,92.83,,,,Rope strains,strength 1.1
+sound,95.63,,,,Snap,strength 1.2
+music,96.08,,,,Mood changes,dread
+sound,96.43,,,,Thud,strength 0.8
+voice,96.53,98.00,2.36,28,"Boy, narration",घंटी की रस्सी टूट गई।
+sound,98.05,,,,Horror sting,strength 0.6
+music,98.79,,,,Mood changes,sad
+voice,98.89,100.28,1.92,29,"Boy, narration",अब मैं किसके पास जाऊँ?
+sound,98.99,,,,Heartbeat,strength 1
+sound,99.89,,,,Heartbeat,strength 1
+voice,100.81,103.25,3.90,30,"Boy, narration","माँ के पास, या नाना के पास?"
+sound,102.17,,,,Heartbeat,strength 1
+music,103.96,,,,Mood changes,dread
+sound,104.06,,,,Crack,strength 0.9
+sound,104.08,,,,Horror sting,strength 1
+sound,104.26,,,,Pishach growl,strength 0.6
+voice,104.71,106.64,3.42,31,"Boy, narration","तब तक, पलक मत झपकाना।"
+sound,106.74,,,,Deep impact,strength 1

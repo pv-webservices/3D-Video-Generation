@@ -1,0 +1,60 @@
+﻿[Script Info]
+ScriptType: v4.00+
+PlayResX: 720
+PlayResY: 1280
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Story,Nirmala UI,65,&H00E4F3FF,&H00FFFFFF,&H000D0616,&H52000000,-1,0,0,0,100,100,0,0,1,5,1,2,20,20,200,1
+Style: Mark,Arial,32,&H3BFFFFFF,&H00FFFFFF,&H50150C12,&H8C000000,-1,0,0,0,100,100,0,0,1,1.6,1,8,0,0,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.28,0:00:01.57,Story,,0,0,0,,{\an2\pos(360,1080)\fs70\1c&H30CEFF&\bord4\fad(37,38)}उस ज़माने में
+Dialogue: 0,0:00:01.57,0:00:03.25,Story,,0,0,0,,{\an2\pos(360,1080)\fs61\1c&H30CEFF&\bord4\fad(37,38)}इस कुएँ में पानी था।
+Dialogue: 0,0:00:03.25,0:00:05.08,Story,,0,0,0,,{\an2\pos(360,1080)\fs70\1c&H30CEFF&\bord4\fad(37,38)}फिर आप बचीं कैसे?
+Dialogue: 0,0:00:05.11,0:00:05.94,Story,,0,0,0,,{\an2\pos(360,1080)\fs70\1c&H30CEFF&\bord4\fad(37,38)}मेरी आपा
+Dialogue: 0,0:00:05.94,0:00:08.21,Story,,0,0,0,,{\an2\pos(360,1080)\fs61\1c&H30CEFF&\bord4\fad(37,38)}मेरे पीछे कूद गई थी।
+Dialogue: 0,0:00:08.24,0:00:10.57,Story,,0,0,0,,{\an2\pos(360,1080)\fs52\1c&H30CEFF&\bord4\fad(37,38)}आपा ने उन्हें ऊपर धकेल दिया।
+Dialogue: 0,0:00:10.57,0:00:12.50,Story,,0,0,0,,{\an2\pos(360,1080)\fs61\1c&H30CEFF&\bord4\fad(37,38)}और ख़ुद नीचे रह गईं।
+Dialogue: 0,0:00:12.50,0:00:13.42,Story,,0,0,0,,{\an2\pos(360,1080)\fs70\1c&H30CEFF&\bord4\fad(37,38)}नीचे कहाँ?
+Dialogue: 0,0:00:13.42,0:00:15.46,Story,,0,0,0,,{\an2\pos(360,1080)\fs52\1c&H30CEFF&\bord4\fad(37,38)}कुआँ तो यहीं ख़त्म होता है।
+Dialogue: 0,0:00:15.49,0:00:16.94,Story,,0,0,0,,{\an2\pos(360,1080)\fs61\1c&H30CEFF&\bord4\fad(37,38)}बड़ी बी नीचे उतरीं
+Dialogue: 0,0:00:16.94,0:00:19.04,Story,,0,0,0,,{\an2\pos(360,1080)\fs61\1c&H30CEFF&\bord4\fad(37,38)}और एक पल्ला खींचा।
+Dialogue: 0,0:00:19.07,0:00:20.10,Story,,0,0,0,,{\an2\pos(360,1080)\fs70\1c&H30CEFF&\bord4\fad(37,38)}उसके नीचे
+Dialogue: 0,0:00:20.10,0:00:21.83,Story,,0,0,0,,{\an2\pos(360,1080)\fs70\1c&H30CEFF&\bord4\fad(37,38)}एक और कुआँ था।
+Dialogue: 0,0:00:21.86,0:00:23.66,Story,,0,0,0,,{\an2\pos(360,1080)\fs61\1c&H30CEFF&\bord4\fad(37,38)}साठ साल से, हर रात,
+Dialogue: 0,0:00:23.66,0:00:25.92,Story,,0,0,0,,{\an2\pos(360,1080)\fs52\1c&H30CEFF&\bord4\fad(37,38)}मैं इसमें खाना उतारती हूँ।
+Dialogue: 0,0:00:25.92,0:00:27.11,Story,,0,0,0,,{\an2\pos(360,1080)\fs70\1c&H30CEFF&\bord4\fad(37,38)}हमारी रोटी का
+Dialogue: 0,0:00:27.11,0:00:28.25,Story,,0,0,0,,{\an2\pos(360,1080)\fs70\1c&H30CEFF&\bord4\fad(37,38)}पहला कौर…
+Dialogue: 0,0:00:28.28,0:00:29.35,Story,,0,0,0,,{\an2\pos(360,1080)\fs70\1c&H30CEFF&\bord4\fad(37,38)}एक झटका,
+Dialogue: 0,0:00:29.35,0:00:31.08,Story,,0,0,0,,{\an2\pos(360,1080)\fs61\1c&H30CEFF&\bord4\fad(37,38)}यानी खाना मिल गया।
+Dialogue: 0,0:00:31.11,0:00:32.18,Story,,0,0,0,,{\an2\pos(360,1080)\fs70\1c&H30CEFF&\bord4\fad(37,38)}दो झटके,
+Dialogue: 0,0:00:32.18,0:00:34.21,Story,,0,0,0,,{\an2\pos(360,1080)\fs61\1c&H30CEFF&\bord4\fad(37,38)}यानी मुझे ऊपर खींच लो।
+Dialogue: 0,0:00:34.21,0:00:35.46,Story,,0,0,0,,{\an2\pos(360,1080)\fs70\1c&H30CEFF&\bord4\fad(37,38)}और तीन?
+Dialogue: 0,0:00:35.59,0:00:36.99,Story,,0,0,0,,{\an2\pos(360,1080)\fs70\1c&H30CEFF&\bord4\fad(37,38)}तीन झटके लगें,
+Dialogue: 0,0:00:36.99,0:00:39.04,Story,,0,0,0,,{\an2\pos(360,1080)\fs61\1c&H30CEFF&\bord4\fad(37,38)}तो रस्सी काट देना।
+Dialogue: 0,0:00:39.07,0:00:40.67,Story,,0,0,0,,{\an2\pos(360,1080)\fs70\1c&H30CEFF&\bord4\fad(37,38)}साठ साल से हर रात
+Dialogue: 0,0:00:40.67,0:00:42.88,Story,,0,0,0,,{\an2\pos(360,1080)\fs61\1c&H30CEFF&\bord4\fad(37,38)}बस एक ही झटका आता था।
+Dialogue: 0,0:00:42.90,0:00:45.01,Story,,0,0,0,,{\an2\pos(360,1080)\fs52\1c&H30CEFF&\bord4\fad(37,38)}उस रात भी पोटली नीचे गई।
+Dialogue: 0,0:00:45.01,0:00:46.71,Story,,0,0,0,,{\an2\pos(360,1080)\fs70\1c&H30CEFF&\bord4\fad(37,38)}एक झटका आया।
+Dialogue: 0,0:00:46.79,0:00:47.20,Story,,0,0,0,,{\an2\pos(360,1080)\fs70\1c&H30CEFF&\bord4\fad(37,38)}और फिर…
+Dialogue: 0,0:00:47.20,0:00:48.54,Story,,0,0,0,,{\an2\pos(360,1080)\fs70\1c&H30CEFF&\bord4\fad(37,38)}दूसरा।
+Dialogue: 0,0:00:48.57,0:00:49.88,Story,,0,0,0,,{\an2\pos(360,1080)\fs70\1c&H30CEFF&\bord4\fad(37,38)}आपा…
+Dialogue: 0,0:00:49.88,0:00:50.52,Story,,0,0,0,,{\an2\pos(360,1080)\fs70\1c&H30CEFF&\bord4\fad(37,38)}खींचो!
+Dialogue: 0,0:00:50.52,0:00:52.04,Story,,0,0,0,,{\an2\pos(360,1080)\fs70\1c&H30CEFF&\bord4\fad(37,38)}सब मिलकर खींचो!
+Dialogue: 0,0:00:52.04,0:00:53.54,Story,,0,0,0,,{\an2\pos(360,1080)\fs70\1c&H30CEFF&\bord4\fad(37,38)}सत्ताईस लड़कियाँ।
+Dialogue: 0,0:00:53.54,0:00:54.54,Story,,0,0,0,,{\an2\pos(360,1080)\fs70\1c&H30CEFF&\bord4\fad(37,38)}और मैं।
+Dialogue: 0,0:00:54.57,0:00:56.74,Story,,0,0,0,,{\an2\pos(360,1080)\fs52\1c&H30CEFF&\bord4\fad(37,38)}अँधेरे से सफ़ेद बाल निकले।
+Dialogue: 0,0:00:56.74,0:00:58.33,Story,,0,0,0,,{\an2\pos(360,1080)\fs70\1c&H30CEFF&\bord4\fad(37,38)}फिर एक चेहरा।
+Dialogue: 0,0:00:58.46,0:00:58.98,Story,,0,0,0,,{\an2\pos(360,1080)\fs70\1c&H30CEFF&\bord4\fad(37,38)}छोटी…
+Dialogue: 0,0:00:58.98,0:01:00.75,Story,,0,0,0,,{\an2\pos(360,1080)\fs70\1c&H30CEFF&\bord4\fad(37,38)}मुझे पहचाना?
+Dialogue: 0,0:01:00.75,0:01:02.00,Story,,0,0,0,,{\an2\pos(360,1080)\fs70\1c&H30CEFF&\bord4\fad(37,38)}आपा!
+Dialogue: 0,0:01:02.08,0:01:03.39,Story,,0,0,0,,{\an2\pos(360,1080)\fs70\1c&H30CEFF&\bord4\fad(37,38)}साठ साल बाद
+Dialogue: 0,0:01:03.39,0:01:05.41,Story,,0,0,0,,{\an2\pos(360,1080)\fs61\1c&H30CEFF&\bord4\fad(37,38)}दो बहनें गले मिलीं।
+Dialogue: 0,0:01:05.50,0:01:06.96,Story,,0,0,0,,{\an2\pos(360,1080)\fs70\1c&H30CEFF&\bord4\fad(37,38)}तभी मेरे हाथ में
+Dialogue: 0,0:01:06.96,0:01:08.42,Story,,0,0,0,,{\an2\pos(360,1080)\fs70\1c&H30CEFF&\bord4\fad(37,38)}रस्सी फिर हिली।
+Dialogue: 0,0:01:08.70,0:01:09.83,Story,,0,0,0,,{\an2\pos(360,1080)\fs70\1c&H30CEFF&\bord4\fad(37,38)}एक।
+Dialogue: 0,0:01:10.11,0:01:11.38,Story,,0,0,0,,{\an2\pos(360,1080)\fs70\1c&H30CEFF&\bord4\fad(37,38)}दो।
+Dialogue: 0,0:01:11.80,0:01:13.33,Story,,0,0,0,,{\an2\pos(360,1080)\fs70\1c&H30CEFF&\bord4\fad(37,38)}तीन।

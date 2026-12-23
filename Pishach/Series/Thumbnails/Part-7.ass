@@ -1,0 +1,20 @@
+﻿[Script Info]
+ScriptType: v4.00+
+PlayResX: 720
+PlayResY: 1280
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Story,Nirmala UI,65,&H00E4F3FF,&H00FFFFFF,&H000D0616,&H52000000,-1,0,0,0,100,100,0,0,1,5,1,2,20,20,200,1
+Style: Mark,Arial,32,&H3BFFFFFF,&H00FFFFFF,&H50150C12,&H8C000000,-1,0,0,0,100,100,0,0,1,1.6,1,8,0,0,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:02.00,Mark,,0,0,0,,{\an8\pos(360,30)\fs29}@the.horror.storiesss
+Dialogue: 0,0:00:00.00,0:00:02.00,Story,,0,0,0,,{\an7\pos(0,0)\p1\shad0\bord0\1c&H5FBDF7&}m 95 1087 l 205 1085 210 1087 205 1089 95 1087 m 510 1087 l 515 1085 625 1087 515 1089 510 1087 m 215 1087 l 222 1080 229 1087 222 1094 215 1087 m 491 1087 l 498 1080 505 1087 498 1094 491 1087
+Dialogue: 0,0:00:00.00,0:00:02.00,Story,,0,0,0,,{\an7\pos(0,0)\p1\shad0\bord2\1c&H5FBDF7&}m 231 1087 l 256 1050 464 1050 489 1087 464 1124 256 1124 231 1087
+Dialogue: 0,0:00:00.00,0:00:02.00,Story,,0,0,0,,{\an7\pos(0,0)\p1\shad0\bord0\1c&H110D79&}m 235 1087 l 258 1053 462 1053 485 1087 462 1121 258 1121 235 1087
+Dialogue: 0,0:00:00.00,0:00:02.00,Story,,0,0,0,,{\an7\pos(0,0)\p1\shad0\bord0\1c&H0D0951&}m 235 1087 l 485 1087 462 1121 258 1121 235 1087
+Dialogue: 0,0:00:00.00,0:00:02.00,Story,,0,0,0,,{\an5\pos(360,1086)\fnImpact\b0\fs67\fsp2\bord1.6\shad1.6\1c&HE7F5FF&}Part-7
+Dialogue: 0,0:00:00.00,0:00:02.00,Story,,0,0,0,,{\an5\pos(360,1174)\fs46\bord2.5\shad1\1c&HD8EBFF&}इनमें से एक पापा की है...

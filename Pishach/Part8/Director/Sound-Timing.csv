@@ -1,0 +1,157 @@
+﻿type,start,mouth stops,room until next voice,cue,who or what,text or detail
+music,0.00,,,,Mood changes,dread
+sound,0.06,,,,Door bolt slides,strength 1
+sound,0.08,,,,Thud,strength 0.9
+voice,0.10,4.54,4.88,1,"Boy, narration","पापा को बचाने के लिए, नाना मंदिर के बाहर अकेले खड़े थे।"
+sound,2.68,,,,Gust of wind,strength 1
+voice,4.97,8.48,4.06,2,"Boy, narration","सूरज निकलने तक, घंटी रुकनी नहीं चाहिए थी।"
+sound,6.85,,,,"Temple bell, soft strike",strength 0.8
+sound,8.98,,,,Horror sting,strength 0.8
+voice,9.03,12.41,4.28,3,"Boy, narration","पर एक पिशाच, पहले से उनके सामने खड़ा था।"
+sound,9.13,,,,Pishach growl,strength 1
+music,13.21,,,,Mood changes,tense
+voice,13.31,16.76,4.75,4,"Boy, narration","नाना ने पूरी ताकत से, कंगन घंटी पर मारा।"
+sound,16.76,,,,Rising strings,strength 1
+sound,16.81,,,,"Temple bell, hard strike",strength 1.6
+sound,16.83,,,,Title toll,strength 1
+music,17.96,,,,Mood changes,still
+sound,18.06,,,,Deep impact,strength 0.7
+voice,18.06,21.95,5.88,5,"Boy, narration","और पिशाच का हाथ, उनके गले से एक इंच दूर रुक गया।"
+sound,19.72,,,,Breath,strength 1.2
+sound,22.23,,,,Main theme enters,strength 1
+sound,22.28,,,,Title toll,strength 0.7
+music,23.83,,,,Mood changes,dread
+voice,23.93,26.33,2.96,6,"Boy, narration","घंटी की आवाज़ आते ही, वो जम जाते।"
+sound,24.03,,,,Deep impact,strength 0.5
+voice,26.89,30.57,4.79,7,"Boy, narration","पर गूँज खत्म होते ही, वो एक कदम और पास आ जाते।"
+sound,28.95,,,,Marching feet,strength 1
+sound,28.95,,,,Deep impact,strength 0.9
+sound,29.95,,,,Marching feet,strength 1.1
+sound,29.95,,,,Deep impact,strength 1
+sound,30.96,,,,Deep impact,strength 1.2
+sound,30.96,,,,Pishach growl,strength 1
+music,31.58,,,,Mood changes,tense
+voice,31.68,35.10,4.10,8,"Boy, narration","अंदर, पापा की दूसरी आँख भी पीली हो रही थी।"
+sound,33.18,,,,Pishach growl,strength 0.8
+music,35.58,,,,Mood changes,sad
+voice,35.78,38.92,3.73,9,Papa,"सूरज बेटा, मेरे हाथ बाँध दो।"
+sound,35.88,,,,Heartbeat,strength 1
+voice,39.52,43.39,4.46,10,"Boy, narration","अम्मा ने घंटी की टूटी रस्सी से, पापा के हाथ बाँध दिए।"
+sound,40.31,,,,Rope creaks,strength 1.1
+sound,41.87,,,,Rope creaks,strength 1.1
+music,43.88,,,,Mood changes,still
+voice,43.98,46.32,2.96,11,"Boy, narration",तभी बाहर से घंटी की आवाज़ आई।
+sound,44.47,,,,"Temple bell, soft strike",strength 0.6
+music,46.83,,,,Mood changes,warm
+voice,46.93,49.56,3.71,12,"Boy, narration","दो बार धीरे, और तीसरी बार ज़ोर से।"
+sound,47.20,,,,"Temple bell, soft strike",strength 1.2
+sound,47.95,,,,"Temple bell, soft strike",strength 1.2
+sound,49.39,,,,"Temple bell, hard strike",strength 1.3
+voice,50.64,52.61,2.62,13,"Boy, narration",यानी नाना अब भी ज़िंदा थे।
+sound,50.74,,,,Warm family melody,strength 0.9
+music,53.17,,,,Mood changes,sad
+voice,53.27,56.23,3.75,14,"Boy, narration","पूरी रात, मैं वही दस्तक गिनता रहा।"
+sound,53.67,,,,"Temple bell, soft strike",strength 0.35
+sound,54.27,,,,"Temple bell, soft strike",strength 0.35
+sound,55.07,,,,"Temple bell, hard strike",strength 0.35
+music,56.92,,,,Mood changes,tense
+voice,57.02,59.18,2.67,15,Boy,एक। दो। तीन।
+sound,57.18,,,,"Temple bell, soft strike",strength 1
+sound,57.88,,,,Heartbeat,strength 1.2
+sound,58.68,,,,Deep impact,strength 0.9
+music,59.58,,,,Mood changes,still
+voice,59.68,62.98,5.63,16,"Boy, narration","पर सुबह से ठीक पहले, सिर्फ दो आवाज़ें आईं।"
+sound,63.17,,,,"Temple bell, soft strike",strength 0.9
+sound,63.92,,,,"Temple bell, soft strike",strength 0.6
+voice,65.32,66.80,2.49,17,"Boy, narration",तीसरी आवाज़ नहीं आई।
+sound,65.42,,,,Heartbeat,strength 1.2
+sound,66.42,,,,Heartbeat,strength 1.2
+music,67.71,,,,Mood changes,sad
+voice,67.81,70.92,3.79,18,"Boy, narration","बाहर, नाना का हाथ नीचे गिर चुका था।"
+sound,68.66,,,,Cloth moves,strength 1.1
+sound,69.60,,,,Bangle clinks,strength 0.9
+sound,69.68,,,,Thud,strength 0.8
+music,71.50,,,,Mood changes,chase
+sound,71.55,,,,Marching feet,strength 1.4
+voice,71.60,75.13,4.12,19,"Boy, narration",और सारे पिशाच फिर चलने लगे।
+sound,71.80,,,,Pishach growl,strength 1.2
+sound,73.77,,,,Marching feet,strength 1.4
+music,75.62,,,,Mood changes,dread
+sound,75.67,,,,Rope strains,strength 1.1
+voice,75.72,77.17,2.32,20,"Boy, narration",पापा ने रस्सी तोड़ दी।
+sound,76.53,,,,Snap,strength 1.5
+sound,76.56,,,,Horror sting,strength 0.9
+voice,78.04,80.02,2.77,21,"Boy, narration",अब उनकी दोनों आँखें पीली थीं।
+sound,78.38,,,,Deep impact,strength 0.8
+sound,78.96,,,,Pishach growl,strength 1.1
+music,80.71,,,,Mood changes,sad
+voice,80.81,85.52,5.25,22,"Boy, narration","दस साल पहले, नाना ने पापा की दस्तक का जवाब नहीं दिया था।"
+sound,80.86,,,,Knock,strength 0.8
+sound,81.21,,,,Knock,strength 0.8
+sound,83.60,,,,Deep impact,strength 0.6
+music,85.96,,,,Mood changes,chase
+sound,86.06,,,,Footstep with anklet,strength 0.9
+voice,86.06,87.80,2.33,23,"Boy, narration","इस बार, दस्तक मैंने दी।"
+sound,86.38,,,,Footstep with anklet,strength 0.9
+sound,86.70,,,,Footstep with anklet,strength 0.9
+sound,87.97,,,,Knock,strength 1
+music,88.29,,,,Mood changes,tense
+voice,88.39,92.21,5.42,24,Boy,"दो बार धीरे, और तीसरी बार, अपने नाना के लिए!"
+sound,88.72,,,,Knock,strength 1.1
+sound,89.59,,,,Knock,strength 1.1
+sound,92.66,,,,Rising strings,strength 0.9
+sound,92.71,,,,Knock,strength 2.2
+sound,92.73,,,,Deep impact,strength 1
+music,93.71,,,,Mood changes,sad
+voice,93.81,95.17,2.68,25,"Boy, narration",और नाना ने सुन लिया।
+sound,94.66,,,,Breath,strength 1.4
+sound,94.66,,,,Heartbeat,strength 1.2
+voice,96.48,98.00,2.62,26,Nana,"मुझे माफ़ कर देना, बेटा।"
+sound,98.11,,,,Sob,strength 0.5
+voice,99.10,101.77,4.38,27,"Boy, narration",नाना ने घंटी पर अपनी आखिरी चोट मारी।
+sound,101.83,,,,Rising strings,strength 1
+sound,101.88,,,,"Temple bell, hard strike",strength 1.8
+sound,101.89,,,,Title toll,strength 1.3
+music,103.38,,,,Mood changes,release
+voice,103.47,106.00,3.71,28,"Boy, narration","और उसी गूँज में, सूरज निकल आया।"
+sound,103.67,,,,Warm family melody,strength 1
+sound,103.78,,,,Morning birds,strength 1.1
+music,107.08,,,,Mood changes,dread
+voice,107.18,109.20,3.12,29,"Boy, narration",सारे पिशाच धूप में राख हो गए।
+sound,107.28,,,,"Burning to ash, with a moan",strength 1.3
+sound,107.48,,,,Ghostly moan,strength 1
+sound,108.40,,,,"Burning to ash, with a moan",strength 1.3
+sound,109.27,,,,"Burning to ash, with a moan",strength 1
+music,110.00,,,,Mood changes,warm
+voice,110.30,112.54,3.55,30,"Boy, narration",और पापा की दोनों आँखें झपक गईं।
+sound,111.88,,,,Small bright chime,strength 1.2
+sound,112.06,,,,Warm family melody,strength 0.9
+music,113.75,,,,Mood changes,sad
+voice,113.85,117.35,4.39,31,"Boy, narration","हमने दरवाज़ा खोला, तो नाना घंटी के नीचे बैठे थे।"
+sound,113.85,,,,Door creak,strength 1
+sound,114.00,,,,Stone scrapes,strength 0.6
+voice,118.24,121.74,4.61,32,"Boy, narration","उनकी आँखें खुली थीं, पर वो पलक नहीं झपका रहे थे।"
+voice,122.85,125.63,3.70,33,"Boy, narration","मैं डर गया, पर धूप ने उन्हें नहीं जलाया।"
+sound,123.05,,,,Heartbeat,strength 1
+sound,124.50,,,,Breath,strength 0.8
+music,126.25,,,,Mood changes,release
+sound,126.45,,,,Lullaby,strength 1
+voice,126.55,128.90,3.64,34,"Boy, narration",नाना आखिरी साँस तक इंसान ही थे।
+music,129.79,,,,Mood changes,sad
+voice,130.19,132.21,3.22,35,Amma,"बाबूजी, अब आप सो जाइए।"
+sound,132.26,,,,Sob,strength 0.5
+voice,133.41,137.17,5.15,36,"Boy, narration","और अम्मा ने, अपने हाथ से उनकी आँखें बंद कर दीं।"
+sound,136.10,,,,Breath,strength 1.2
+sound,136.46,,,,"Temple bell, soft strike",strength 0.35
+music,138.46,,,,Mood changes,warm
+sound,138.56,,,,Morning birds,strength 1
+voice,138.56,142.06,4.50,37,"Boy, narration","उस सुबह, हम तीनों ने धूप में बैठकर रोटी खाई।"
+sound,138.86,,,,Lullaby,strength 1
+voice,143.06,145.56,6.42,38,"Boy, narration","पर इस बार, रोटी में कुछ भी नहीं मिला था।"
+sound,143.16,,,,Small bright chime,strength 0.7
+sound,144.75,,,,Warm family melody,strength 0.9
+music,146.54,,,,Mood changes,release
+sound,146.74,,,,Morning birds,strength 0.8
+voice,149.47,152.44,5.57,40,"Boy, narration","और अब, तुम अपनी पलकें झपका सकते हो।"
+sound,153.54,,,,Small bright chime,strength 1.2
+sound,153.69,,,,"Temple bell, soft strike",strength 0.6

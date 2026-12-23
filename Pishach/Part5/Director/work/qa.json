@@ -1,0 +1,129 @@
+{
+  "Pishachon-Ka-Gaon-Part-5-Director.mp4": {
+    "video": {
+      "codec_name": "h264",
+      "width": 720,
+      "height": 1280,
+      "r_frame_rate": "24/1",
+      "duration": "120.583333",
+      "nb_frames": "2894",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "audio": {
+      "codec_name": "aac",
+      "sample_rate": "48000",
+      "channels": 2,
+      "r_frame_rate": "0/0",
+      "duration": "120.583000",
+      "nb_frames": "5654"
+    },
+    "levels": {
+      "lufs": -16.1,
+      "peak": -1.7
+    },
+    "brightness": [
+      44.46,
+      129.73
+    ],
+    "still": 1,
+    "markFrames": 2894,
+    "markContrastMin": 64.64,
+    "darkest": 101.92
+  },
+  "Pishachon-Ka-Gaon-Part-5-Director-Clean.mp4": {
+    "video": {
+      "codec_name": "h264",
+      "width": 720,
+      "height": 1280,
+      "r_frame_rate": "24/1",
+      "duration": "120.583333",
+      "nb_frames": "2894",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "audio": {
+      "codec_name": "aac",
+      "sample_rate": "48000",
+      "channels": 2,
+      "r_frame_rate": "0/0",
+      "duration": "120.583000",
+      "nb_frames": "5654"
+    },
+    "levels": {
+      "lufs": -16.1,
+      "peak": -1.7
+    },
+    "brightness": [
+      45.27,
+      132.74
+    ],
+    "still": 0,
+    "markFrames": 2894,
+    "markContrastMin": 64.48,
+    "darkest": 101.92
+  },
+  "accents": [
+    [
+      "snap",
+      0.06,
+      -26.42,
+      -25.06
+    ],
+    [
+      "bell",
+      9.09,
+      -28.92,
+      -13.55
+    ],
+    [
+      "bell",
+      24.18,
+      -28.96,
+      -12.18
+    ],
+    [
+      "thud",
+      35.61,
+      -29.04,
+      -26.54
+    ],
+    [
+      "thud",
+      57.32,
+      -26.7,
+      -21.41
+    ],
+    [
+      "sting",
+      70.5,
+      -31.69,
+      -24.25
+    ],
+    [
+      "snap",
+      79.23,
+      -42.16,
+      -16.05
+    ],
+    [
+      "sting",
+      79.25,
+      -41.58,
+      -16.31
+    ],
+    [
+      "sting",
+      119.98,
+      -31.23,
+      -18.42
+    ]
+  ],
+  "stems": {
+    "voice": -20.99,
+    "music": -29.99,
+    "foley": -28.96
+  }
+}

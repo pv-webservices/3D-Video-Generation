@@ -1,0 +1,34 @@
+# किसने हाथ उठाया?	Who raised a hand?
+@ 46.2 dread
+shadow:ammi	छुटकी भूखी होगी, नूरी। / उसे ऊपर भेज दे।	Chhutki must be hungry, Noori. / Send her up.	.3	.3	drip@.2 moan@.1*.5
+bi	अपनी उँगली / उसकी मुट्ठी में दे। अभी!	Put your finger / in her fist. Now!	.1	.2	boom@0*.6
+narr	छुटकी ने मेरी उँगली / कसकर पकड़ ली।	Chhutki gripped my finger / tight.	.1	.3	heart@.4 heart@1.3
+bi	अगर ये रो पड़ी, / तो ऊपर वाली को जवाब मिल जाएगा।	If she cries, / the one above gets her answer.	.1	.25
+noori	जवाब मिला तो?	And if she does?	.1	.2
+bi	फिर उसे दरवाज़े की / ज़रूरत नहीं पड़ेगी।	Then she won’t need / a door anymore.	.15	.45	sting@e.0*.6
+@ 49 still
+narr	मैंने साँस रोक ली। / छुटकी सो रही थी।	I held my breath. / Chhutki was asleep.	.2	.4	breath@.1 hush@0
+narr	फिर भी एक बच्ची रोई।	And still, a baby cried.	1.5	.4	wail@.1 rise@.2*.6
+noori	ये छुटकी नहीं है!	That isn’t Chhutki!	.1	.2	heart@0 heart@.7
+@ 55 sad
+narr	पास वाली लड़की ने / धीरे से हाथ उठाया।	The girl beside me / slowly raised her hand.	.15	.3	cloth@.8
+girl	ये मैं हूँ।	That’s me.	.15	.4
+girl	अब दो हिचकियाँ आएँगी।	Now there’ll be two hiccups.	.1	.15
+narr	और दो हिचकियाँ आईं।	And two hiccups came.	1.35	.3	hic@.15 hic@.75
+girl	ये मेरी पहली रात का / रोना है।	That’s my cry / from my first night.	.15	.5	boom@e.0*.6
+narr	ऊपर वाली के पास / हर बच्ची का रोना था।	The one above had / every baby’s cry.	.15	.3	moan@.2*.7
+@ 49 tense
+narr	दूसरा रोना। / दूसरा हाथ।	A second cry. / A second hand.	.75	.15	wail2@.05*.8 cloth@1.9
+narr	पाँचवाँ। / दसवाँ। / बीसवाँ।	The fifth. / The tenth. / The twentieth.	.4	.2	wail3@.0*.6 wail@.6*.5 wail2@1.4*.6
+narr	सत्ताईस रोने। / और सत्ताईस हाथ।	Twenty-seven cries. / And twenty-seven hands.	.2	.6	wail3@.1*.6 wail@.7*.6 boom@e.05
+noori	अब तो कोई नहीं बचा।	Now there’s no one left.	.2	.5	hush@0
+@ 46.2 dread
+narr	तभी एक और बच्ची रोई।	Then one more baby cried.	1.6	.35	wail4@.05
+noori	ये किसकी आवाज़ है?	Whose voice is that?	.1	.25
+narr	नीचे किसी ने / हाथ नहीं उठाया।	No one down here / raised a hand.	.15	.35	drip@.6
+girl	नूरी आपा… / ऊपर देखो।	Noori Aapa… / look up.	.15	.3	rise@e.2
+narr	मुंडेर पर एक बूढ़ा हाथ / उठा हुआ था।	At the rim of the well, / an old hand was raised.	.2	.55	boom@.15 sting@.15*.5
+@ 55 sad
+noori	बड़ी बी… आपकी अम्मी ने भी / आपको यहाँ छिपाया था?	Badi Bi… did your Ammi / hide you here too?	.15	.3
+narr	उन्होंने सिर हिलाया। / नहीं।	She shook her head. / No.	.2	.5
+bi	मुझे सच में / फेंका गया था।	I really was / thrown in.	.35	1.9	splash@e.15 boom@e.15

@@ -12,8 +12,8 @@ export const palette={
 }
 const ring=(g,p,r,w,c)=>M(g,new T.TorusGeometry(r,w,8,40),c,p)
 const list=(n,f)=>Array.from({length:n},(_,i)=>f(i/(n-1)))
-export function woman(scene,id){
- const [skin,cloth,hem,hair]=palette[id],old=['dai','bi','aapa'].includes(id),girl=id==='girl',witch=id==='shadow'
+export function woman(scene,id,look=id){
+ const [skin,cloth,hem,hair]=palette[look],old=['dai','bi','aapa'].includes(id),girl=id==='girl',witch=id==='shadow'
  const root=G(scene,id),g=G(root,'bodice'),head=G(g,'head',[0,0,1.55]),paint=face(head,id,skin)
  const trim=witch?'5d5273':id==='bi'||id==='aapa'?'dddae6':gold
  head.scale.set(id==='ammi'?1.045:girl?1.09:id==='aapa'?.93:1,1,girl?.925:id==='bi'?1.06:1)

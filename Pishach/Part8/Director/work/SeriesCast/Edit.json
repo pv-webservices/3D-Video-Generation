@@ -1,0 +1,353 @@
+[
+  {
+    "id": 801,
+    "role": "narrator",
+    "source": "s8a",
+    "in_time": 0.1,
+    "out_time": 4.513,
+    "speed": 1,
+    "line": "पापा को बचाने के लिए, नाना मंदिर के बाहर अकेले खड़े थे।"
+  },
+  {
+    "id": 802,
+    "role": "narrator",
+    "source": "s8a",
+    "in_time": 4.975,
+    "out_time": 8.46,
+    "speed": 1,
+    "line": "सूरज निकलने तक, घंटी रुकनी नहीं चाहिए थी।"
+  },
+  {
+    "id": 803,
+    "role": "narrator",
+    "source": "s8a",
+    "in_time": 9.033,
+    "out_time": 12.454,
+    "speed": 1,
+    "line": "पर एक पिशाच, पहले से उनके सामने खड़ा था।"
+  },
+  {
+    "id": 804,
+    "role": "narrator",
+    "source": "s8a",
+    "in_time": 13.308,
+    "out_time": 16.919,
+    "speed": 1.046,
+    "line": "नाना ने पूरी ताकत से, कंगन घंटी पर मारा।"
+  },
+  {
+    "id": 805,
+    "role": "narrator",
+    "source": "s8a",
+    "in_time": 18.058,
+    "out_time": 22.113,
+    "speed": 1.041,
+    "line": "और पिशाच का हाथ, उनके गले से एक इंच दूर रुक गया।"
+  },
+  {
+    "id": 806,
+    "role": "narrator",
+    "source": "s8a",
+    "in_time": 23.933,
+    "out_time": 26.405,
+    "speed": 1,
+    "line": "घंटी की आवाज़ आते ही, वो जम जाते।"
+  },
+  {
+    "id": 807,
+    "role": "narrator",
+    "source": "s8a",
+    "in_time": 26.892,
+    "out_time": 30.628,
+    "speed": 1,
+    "line": "पर गूँज खत्म होते ही, वो एक कदम और पास आ जाते।"
+  },
+  {
+    "id": 808,
+    "role": "narrator",
+    "source": "cast edit",
+    "in_time": 31.683,
+    "out_time": 35.263,
+    "speed": 1.037,
+    "line": "अंदर, पापा की दूसरी आँख भी पीली हो रही थी।"
+  },
+  {
+    "id": 809,
+    "role": "papa",
+    "source": "sp",
+    "in_time": 35.783,
+    "out_time": 38.646,
+    "speed": 1,
+    "line": "सूरज बेटा, मेरे हाथ बाँध दो।"
+  },
+  {
+    "id": 810,
+    "role": "narrator",
+    "source": "s8a",
+    "in_time": 39.517,
+    "out_time": 43.439,
+    "speed": 1,
+    "line": "अम्मा ने घंटी की टूटी रस्सी से, पापा के हाथ बाँध दिए।"
+  },
+  {
+    "id": 811,
+    "role": "narrator",
+    "source": "s8a",
+    "in_time": 43.975,
+    "out_time": 46.22,
+    "speed": 1,
+    "line": "तभी बाहर से घंटी की आवाज़ आई।"
+  },
+  {
+    "id": 812,
+    "role": "narrator",
+    "source": "s8a",
+    "in_time": 46.933,
+    "out_time": 49.629,
+    "speed": 1,
+    "line": "दो बार धीरे, और तीसरी बार ज़ोर से।"
+  },
+  {
+    "id": 813,
+    "role": "narrator",
+    "source": "ret8",
+    "in_time": 50.642,
+    "out_time": 52.634,
+    "speed": 1,
+    "line": "यानी नाना अब भी ज़िंदा थे।"
+  },
+  {
+    "id": 814,
+    "role": "narrator",
+    "source": "s8a",
+    "in_time": 53.267,
+    "out_time": 56.238,
+    "speed": 1,
+    "line": "पूरी रात, मैं वही दस्तक गिनता रहा।"
+  },
+  {
+    "id": 815,
+    "role": "boy",
+    "source": "s8a",
+    "in_time": 57.017,
+    "out_time": 59.329,
+    "speed": 1,
+    "line": "एक। दो। तीन।"
+  },
+  {
+    "id": 816,
+    "role": "narrator",
+    "source": "cast edit",
+    "in_time": 59.683,
+    "out_time": 62.829,
+    "speed": 1,
+    "line": "पर सुबह से ठीक पहले, सिर्फ दो आवाज़ें आईं।"
+  },
+  {
+    "id": 817,
+    "role": "narrator",
+    "source": "s8a",
+    "in_time": 65.317,
+    "out_time": 66.707,
+    "speed": 1,
+    "line": "तीसरी आवाज़ नहीं आई।"
+  },
+  {
+    "id": 818,
+    "role": "narrator",
+    "source": "s8a",
+    "in_time": 67.808,
+    "out_time": 71.013,
+    "speed": 1,
+    "line": "बाहर, नाना का हाथ नीचे गिर चुका था।"
+  },
+  {
+    "id": 819,
+    "role": "narrator",
+    "source": "s8a",
+    "in_time": 71.6,
+    "out_time": 75.277,
+    "speed": 1,
+    "line": "और सारे पिशाच फिर चलने लगे।"
+  },
+  {
+    "id": 820,
+    "role": "narrator",
+    "source": "ret8",
+    "in_time": 75.725,
+    "out_time": 77.242,
+    "speed": 1,
+    "line": "पापा ने रस्सी तोड़ दी।"
+  },
+  {
+    "id": 821,
+    "role": "narrator",
+    "source": "s8a",
+    "in_time": 78.042,
+    "out_time": 80.135,
+    "speed": 1,
+    "line": "अब उनकी दोनों आँखें पीली थीं।"
+  },
+  {
+    "id": 822,
+    "role": "narrator",
+    "source": "cast edit",
+    "in_time": 80.808,
+    "out_time": 85.408,
+    "speed": 1,
+    "line": "दस साल पहले, नाना ने पापा की दस्तक का जवाब नहीं दिया था।"
+  },
+  {
+    "id": 823,
+    "role": "narrator",
+    "source": "s8b",
+    "in_time": 86.058,
+    "out_time": 87.893,
+    "speed": 1,
+    "line": "इस बार, दस्तक मैंने दी।"
+  },
+  {
+    "id": 824,
+    "role": "boy",
+    "source": "s8b",
+    "in_time": 88.392,
+    "out_time": 92.265,
+    "speed": 1,
+    "line": "दो बार धीरे, और तीसरी बार, अपने नाना के लिए!"
+  },
+  {
+    "id": 825,
+    "role": "narrator",
+    "source": "s8b",
+    "in_time": 93.808,
+    "out_time": 95.226,
+    "speed": 1,
+    "line": "और नाना ने सुन लिया।"
+  },
+  {
+    "id": 826,
+    "role": "nana",
+    "source": "sg",
+    "in_time": 96.483,
+    "out_time": 98.09,
+    "speed": 1,
+    "line": "मुझे माफ़ कर देना, बेटा।"
+  },
+  {
+    "id": 827,
+    "role": "narrator",
+    "source": "ret8",
+    "in_time": 99.1,
+    "out_time": 101.81,
+    "speed": 1,
+    "line": "नाना ने घंटी पर अपनी आखिरी चोट मारी।"
+  },
+  {
+    "id": 828,
+    "role": "narrator",
+    "source": "ret8",
+    "in_time": 103.475,
+    "out_time": 106.103,
+    "speed": 1,
+    "line": "और उसी गूँज में, सूरज निकल आया।"
+  },
+  {
+    "id": 829,
+    "role": "narrator",
+    "source": "s8b",
+    "in_time": 107.183,
+    "out_time": 109.362,
+    "speed": 1.089,
+    "line": "सारे पिशाच धूप में राख हो गए।"
+  },
+  {
+    "id": 830,
+    "role": "narrator",
+    "source": "cast edit",
+    "in_time": 110.3,
+    "out_time": 112.533,
+    "speed": 1,
+    "line": "और पापा की दोनों आँखें झपक गईं।"
+  },
+  {
+    "id": 831,
+    "role": "narrator",
+    "source": "ret8",
+    "in_time": 113.85,
+    "out_time": 117.346,
+    "speed": 1,
+    "line": "हमने दरवाज़ा खोला, तो नाना घंटी के नीचे बैठे थे।"
+  },
+  {
+    "id": 832,
+    "role": "narrator",
+    "source": "ret8",
+    "in_time": 118.242,
+    "out_time": 121.746,
+    "speed": 1,
+    "line": "उनकी आँखें खुली थीं, पर वो पलक नहीं झपका रहे थे।"
+  },
+  {
+    "id": 833,
+    "role": "narrator",
+    "source": "s8b",
+    "in_time": 122.85,
+    "out_time": 125.694,
+    "speed": 1,
+    "line": "मैं डर गया, पर धूप ने उन्हें नहीं जलाया।"
+  },
+  {
+    "id": 834,
+    "role": "narrator",
+    "source": "ret8",
+    "in_time": 126.55,
+    "out_time": 128.949,
+    "speed": 1,
+    "line": "नाना आखिरी साँस तक इंसान ही थे।"
+  },
+  {
+    "id": 835,
+    "role": "ma",
+    "source": "sm",
+    "in_time": 130.192,
+    "out_time": 132.367,
+    "speed": 1,
+    "line": "बाबूजी, अब आप सो जाइए।"
+  },
+  {
+    "id": 836,
+    "role": "narrator",
+    "source": "s8b",
+    "in_time": 133.408,
+    "out_time": 137.147,
+    "speed": 1,
+    "line": "और अम्मा ने, अपने हाथ से उनकी आँखें बंद कर दीं।"
+  },
+  {
+    "id": 837,
+    "role": "narrator",
+    "source": "ret8",
+    "in_time": 138.558,
+    "out_time": 142.075,
+    "speed": 1,
+    "line": "उस सुबह, हम तीनों ने धूप में बैठकर रोटी खाई।"
+  },
+  {
+    "id": 838,
+    "role": "narrator",
+    "source": "ret8",
+    "in_time": 143.058,
+    "out_time": 145.556,
+    "speed": 1,
+    "line": "पर इस बार, रोटी में कुछ भी नहीं मिला था।"
+  },
+  {
+    "id": 840,
+    "role": "narrator",
+    "source": "s8b",
+    "in_time": 149.475,
+    "out_time": 152.509,
+    "speed": 1,
+    "line": "और अब, तुम अपनी पलकें झपका सकते हो।"
+  }
+]

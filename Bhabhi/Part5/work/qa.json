@@ -1,0 +1,117 @@
+{
+  "Bhabhi-Ka-Ghoonghat-Part-5.mp4": {
+    "video": {
+      "codec_name": "h264",
+      "width": 720,
+      "height": 1280,
+      "r_frame_rate": "24/1",
+      "duration": "87.458333",
+      "nb_frames": "2099",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "audio": {
+      "codec_name": "aac",
+      "sample_rate": "48000",
+      "channels": 2,
+      "r_frame_rate": "0/0",
+      "duration": "87.458000",
+      "nb_frames": "4101"
+    },
+    "levels": {
+      "lufs": -16.1,
+      "peak": -1.9
+    },
+    "brightness": [
+      38.34,
+      99.08
+    ],
+    "still": 3,
+    "markFrames": 2099,
+    "markContrastMin": 81.66,
+    "darkest": 86.29
+  },
+  "Bhabhi-Ka-Ghoonghat-Part-5-Clean.mp4": {
+    "video": {
+      "codec_name": "h264",
+      "width": 720,
+      "height": 1280,
+      "r_frame_rate": "24/1",
+      "duration": "87.458333",
+      "nb_frames": "2099",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "audio": {
+      "codec_name": "aac",
+      "sample_rate": "48000",
+      "channels": 2,
+      "r_frame_rate": "0/0",
+      "duration": "87.458000",
+      "nb_frames": "4101"
+    },
+    "levels": {
+      "lufs": -16.1,
+      "peak": -1.9
+    },
+    "brightness": [
+      39.89,
+      101.47
+    ],
+    "still": 2,
+    "markFrames": 2099,
+    "markContrastMin": 81.44,
+    "darkest": 86.29
+  },
+  "accents": [
+    [
+      "sting",
+      0.05,
+      -28.41,
+      -23.02
+    ],
+    [
+      "thud",
+      11.48,
+      -40.14,
+      -24.58
+    ],
+    [
+      "sting",
+      45.56,
+      -31.13,
+      -20.27
+    ],
+    [
+      "sting",
+      54.45,
+      -32.91,
+      -20.95
+    ],
+    [
+      "thud",
+      68.06,
+      -26.42,
+      -20.81
+    ],
+    [
+      "sting",
+      82.96,
+      -43.65,
+      -24.16
+    ],
+    [
+      "sting",
+      86.44,
+      -28.37,
+      -17.46
+    ]
+  ],
+  "stems": {
+    "voice": -21.32,
+    "music": -30.82,
+    "foley": -32.1
+  }
+}

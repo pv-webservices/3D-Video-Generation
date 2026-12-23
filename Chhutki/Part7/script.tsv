@@ -1,0 +1,44 @@
+# पहली बार रोने दो	Let her cry
+@ 46.2 dread
+noori	दीये नीचे करो! / सब लोग!	Lower your lamps! / Everyone!	.2	.2	boom@0*.8
+narr	सबकी परछाइयाँ हिलीं। / बस एक नहीं हिली।	Everyone’s shadow moved. / Only one did not.	.15	.45	flamelet@.1*.6 sting@e-.4*.6
+narr	वो छुटकी को / झुलाती रही।	She went on / rocking Chhutki.	.1	.35	lullaby@.1*.5
+@ 49 tense
+narr	उसके कंधे से एक काला बाल / फ़र्श तक आया था।	From her shoulder, a single black hair / ran down to the floor.	.15	.3	creak@.8*.5
+narr	मैंने दीया पास रखा। / बाल सिकुड़ गया।	I held my lamp to it. / The hair shrivelled.	.15	.35	flamelet@.9*1.2 growl@1.7*.6
+narr	और पल्ले के नीचे से / हिचकी आई।	And from under the hatch / came a hiccup.	.15	.95	hic@e.25 hush@0
+noori	छुटकी!	Chhutki!	.05	.2	creak@.1*1.4 boom@.05*.6
+@ 55 sad
+narr	नीचे एक ताक पर / दो बूढ़े हाथ उसे थामे थे।	On a ledge below, / two old hands were holding her.	.2	.4	drip@.3
+narr	कलाई पर हमारी रोटी की / पोटली का कपड़ा था।	Around the wrist was the cloth / from our bundle of rotis.	.15	.35
+bi	आपा?	Aapa?	.25	.4
+@ 49 chase
+shadow:noori	मत खींचना! / वो आपा नहीं है!	Don’t pull! / That isn’t Aapa!	.1	.25	growl@0 boom@0*.7
+narr	इस बार बड़ी बी ने / ऊपर देखा तक नहीं।	This time, Badi Bi / didn’t even look up.	.1	.3
+bi	मेरी आपा ने कभी / किसी बच्ची को नहीं छोड़ा।	My Aapa has never / let go of a child.	.15	.35
+narr	उन्होंने अपनी ओढ़नी / नीचे उतार दी।	She lowered / her own shawl.	.1	.3	cloth@.5 cloth@1.1
+narr	दो झटके आए।	Two tugs came.	.75	.2	tug@.1 tug@.42
+noori	खींचो!	Pull!	.05	.35	strain@.1 boom@0*.7
+narr	पहले छुटकी ऊपर आई। / फिर एक कलाई।	First came Chhutki. / Then a wrist.	.1	.3	rope@0 grab@e-.3
+narr	सत्ताईस लड़कियों ने / एक-दूसरे की कमर पकड़ ली।	Twenty-seven girls / held each other by the waist.	.1	.45	strain@.2*1.2 rise@e.3
+@ 73.4 warm
+narr	इस बार / सही बहन ऊपर आई।	This time, / the right sister came up.	.25	.4	thud@.05*.6 home@.4*.9
+aapa	छोटी… / तू बूढ़ी हो गई।	Little one… / you’ve grown old.	.25	.4
+bi	तेरा इंतज़ार / करते-करते, आपा।	Waiting for you, / Aapa.	.2	.7
+narr	तभी छुटकी ने / रोने के लिए मुँह खोला।	Just then, Chhutki opened / her mouth to cry.	.1	.2
+noori	नहीं, नहीं! श्श्श!	No, no! Shh!	.05	.2	heart@.1
+dai	आज इसे रोने दे, नूरी।	Let her cry today, Noori.	.2	.3
+narr	और छुटकी / ज़ोर से रोई।	And Chhutki / cried out loud.	.1	1.5	wail@e.0*1.3
+@ 65.4 release
+narr	ऊपर पूरी बस्ती खड़ी थी। / हर माँ ने वो रोने सुने थे।	The whole village stood above. / Every mother had heard those cries.	.2	.35	gust@.1*.6
+girl	अम्मी! / मैं यहाँ हूँ!	Ammi! / I’m down here!	.15	.4	bells@.2
+narr	इतने दीये जले / कि आख़िरी परछाईं भी जल गई।	So many lamps were lit / that even the last shadow burned.	.1	.35	flamelet@.1*1.4 ash@1.6*.6
+narr	और राख में / मेरे दोनों दाँत पड़े थे।	And in the ashes / lay both my fangs.	.15	.5	ting@.8
+@ 73.4 warm
+noori	आज कितनी रोटियाँ, / अम्मी?	How many rotis today, / Ammi?	.45	.25	birds@.1 birds@1.3
+narr	बाहर एक माँ तवा लाई थी। / दूसरी आटा।	Outside, one mother had brought a pan. / Another, flour.	.1	.35	knock@.05*.5 clink@1.1
+ammi	तू अपनी बहन को सँभाल। / आज रोटी हर घर में बनेगी।	You look after your sister. / Today, every home will make roti.	.15	.45
+narr	बड़ी बी ने / रोटी का पहला कौर तोड़ा।	Badi Bi broke off / the first bite.	.15	.25	birds@.4
+narr	और इस बार / आपा के हाथ में रखा।	And this time, / she put it in Aapa’s hand.	.1	.6	home@.2
+narr	मेरी बहन / एक दिन की हो गई थी।	My sister / was one day old.	.2	.3
+narr	और उसके मुँह में / अब भी एक दाँत नहीं था।	And she still / didn’t have a single tooth.	.1	2.6	giggle@e.1 lullaby@e-.4

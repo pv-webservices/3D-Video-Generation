@@ -1,0 +1,290 @@
+[
+ {
+  "n": 1,
+  "role": "boy",
+  "start": 0.3,
+  "end": 3.858,
+  "picture_end": 3.858,
+  "natural": 3.63,
+  "tempo": 1.0
+ },
+ {
+  "n": 2,
+  "role": "amma",
+  "start": 4.308333333333333,
+  "end": 6.277,
+  "picture_end": 6.988,
+  "natural": 1.97,
+  "tempo": 1.0
+ },
+ {
+  "n": 3,
+  "role": "boy",
+  "start": 8.7,
+  "end": 12.052,
+  "picture_end": 12.348,
+  "natural": 3.35,
+  "tempo": 1.0
+ },
+ {
+  "n": 4,
+  "role": "nana",
+  "start": 12.725,
+  "end": 15.755,
+  "picture_end": 15.755,
+  "natural": 3.12,
+  "tempo": 1.0
+ },
+ {
+  "n": 5,
+  "role": "boy",
+  "start": 16.225,
+  "end": 19.826,
+  "picture_end": 19.949,
+  "natural": 3.6,
+  "tempo": 1.0
+ },
+ {
+  "n": 6,
+  "role": "boy",
+  "start": 20.183333333333334,
+  "end": 22.639,
+  "picture_end": 22.843,
+  "natural": 2.46,
+  "tempo": 1.0
+ },
+ {
+  "n": 7,
+  "role": "boy",
+  "start": 23.51666666666667,
+  "end": 24.989,
+  "picture_end": 25.098,
+  "natural": 1.47,
+  "tempo": 1.0
+ },
+ {
+  "n": 8,
+  "role": "nana",
+  "start": 25.725,
+  "end": 27.847,
+  "picture_end": 27.481,
+  "natural": 2.32,
+  "tempo": 1.064
+ },
+ {
+  "n": 9,
+  "role": "nana",
+  "start": 27.975,
+  "end": 31.857,
+  "picture_end": 31.897,
+  "natural": 3.88,
+  "tempo": 1.0
+ },
+ {
+  "n": 10,
+  "role": "nana",
+  "start": 32.30833333333334,
+  "end": 34.542,
+  "picture_end": 34.727,
+  "natural": 2.23,
+  "tempo": 1.0
+ },
+ {
+  "n": 11,
+  "role": "nana",
+  "start": 35.016666666666666,
+  "end": 37.406,
+  "picture_end": 37.274,
+  "natural": 2.87,
+  "tempo": 1.0
+ },
+ {
+  "n": 12,
+  "role": "nana",
+  "start": 38.1,
+  "end": 40.502,
+  "picture_end": 40.33,
+  "natural": 2.81,
+  "tempo": 1.0
+ },
+ {
+  "n": 13,
+  "role": "nana",
+  "start": 41.18333333333334,
+  "end": 43.942,
+  "picture_end": 43.942,
+  "natural": 2.8,
+  "tempo": 1.0
+ },
+ {
+  "n": 14,
+  "role": "boy",
+  "start": 44.641666666666666,
+  "end": 48.133,
+  "picture_end": 47.766,
+  "natural": 4.1,
+  "tempo": 1.0
+ },
+ {
+  "n": 15,
+  "role": "boy",
+  "start": 48.516666666666666,
+  "end": 52.206,
+  "picture_end": 52.206,
+  "natural": 3.89,
+  "tempo": 1.0
+ },
+ {
+  "n": 16,
+  "role": "boy",
+  "start": 53.18333333333334,
+  "end": 57.445,
+  "picture_end": 57.897,
+  "natural": 4.26,
+  "tempo": 1.0
+ },
+ {
+  "n": 17,
+  "role": "boy",
+  "start": 58.30833333333334,
+  "end": 62.229,
+  "picture_end": 62.447,
+  "natural": 3.92,
+  "tempo": 1.0
+ },
+ {
+  "n": 18,
+  "role": "boy",
+  "start": 63.1,
+  "end": 65.471,
+  "picture_end": 65.603,
+  "natural": 2.37,
+  "tempo": 1.0
+ },
+ {
+  "n": 19,
+  "role": "boy",
+  "start": 66.05833333333332,
+  "end": 68.667,
+  "picture_end": 68.648,
+  "natural": 2.89,
+  "tempo": 1.0
+ },
+ {
+  "n": 20,
+  "role": "boy",
+  "start": 69.14166666666667,
+  "end": 72.019,
+  "picture_end": 72.019,
+  "natural": 3.06,
+  "tempo": 1.0
+ },
+ {
+  "n": 21,
+  "role": "boy",
+  "start": 72.89166666666667,
+  "end": 73.832,
+  "picture_end": 73.96,
+  "natural": 0.94,
+  "tempo": 1.0
+ },
+ {
+  "n": 32,
+  "role": "nana",
+  "start": 74.03,
+  "end": 76.79,
+  "picture_end": 76.57,
+  "natural": 2.76,
+  "tempo": 1.0
+ },
+ {
+  "n": 22,
+  "role": "nana",
+  "start": 77.1,
+  "end": 79.882,
+  "picture_end": 79.882,
+  "natural": 2.79,
+  "tempo": 1.0
+ },
+ {
+  "n": 23,
+  "role": "boy",
+  "start": 80.475,
+  "end": 82.044,
+  "picture_end": 82.239,
+  "natural": 1.57,
+  "tempo": 1.0
+ },
+ {
+  "n": 24,
+  "role": "amma",
+  "start": 82.725,
+  "end": 85.928,
+  "picture_end": 85.478,
+  "natural": 4.58,
+  "tempo": 1.075
+ },
+ {
+  "n": 25,
+  "role": "amma",
+  "start": 86.225,
+  "end": 87.589,
+  "picture_end": 87.584,
+  "natural": 1.88,
+  "tempo": 1.0
+ },
+ {
+  "n": 26,
+  "role": "boy",
+  "start": 88.76666666666667,
+  "end": 92.577,
+  "picture_end": 92.269,
+  "natural": 4.29,
+  "tempo": 1.0
+ },
+ {
+  "n": 27,
+  "role": "boy",
+  "start": 92.725,
+  "end": 94.375,
+  "picture_end": 95.037,
+  "natural": 1.65,
+  "tempo": 1.0
+ },
+ {
+  "n": 28,
+  "role": "boy",
+  "start": 96.53333333333333,
+  "end": 98.013,
+  "picture_end": 98.119,
+  "natural": 1.48,
+  "tempo": 1.0
+ },
+ {
+  "n": 29,
+  "role": "boy",
+  "start": 98.89166666666667,
+  "end": 100.675,
+  "picture_end": 100.318,
+  "natural": 1.98,
+  "tempo": 1.1
+ },
+ {
+  "n": 30,
+  "role": "boy",
+  "start": 100.80833333333332,
+  "end": 103.035,
+  "picture_end": 103.29,
+  "natural": 2.23,
+  "tempo": 1.0
+ },
+ {
+  "n": 31,
+  "role": "boy",
+  "start": 104.70833333333333,
+  "end": 106.811,
+  "picture_end": 106.76,
+  "natural": 2.51,
+  "tempo": 1.0
+ }
+]

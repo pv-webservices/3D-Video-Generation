@@ -1,0 +1,59 @@
+﻿[Script Info]
+ScriptType: v4.00+
+PlayResX: 720
+PlayResY: 1280
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Story,Nirmala UI,65,&H00E4F3FF,&H00FFFFFF,&H000D0616,&H52000000,-1,0,0,0,100,100,0,0,1,5,1,2,20,20,200,1
+Style: Mark,Arial,32,&H3BFFFFFF,&H00FFFFFF,&H50150C12,&H8C000000,-1,0,0,0,100,100,0,0,1,1.6,1,8,0,0,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.18,0:00:02.24,Story,,0,0,0,,{\an2\pos(360,1080)\fs61\1c&H30CEFF&\bord4\fad(37,38)}छुटकी भूखी होगी, नूरी।
+Dialogue: 0,0:00:02.24,0:00:03.79,Story,,0,0,0,,{\an2\pos(360,1080)\fs70\1c&H30CEFF&\bord4\fad(37,38)}उसे ऊपर भेज दे।
+Dialogue: 0,0:00:03.79,0:00:04.89,Story,,0,0,0,,{\an2\pos(360,1080)\fs70\1c&H30CEFF&\bord4\fad(37,38)}अपनी उँगली
+Dialogue: 0,0:00:04.89,0:00:07.04,Story,,0,0,0,,{\an2\pos(360,1080)\fs52\1c&H30CEFF&\bord4\fad(37,38)}उसकी मुट्ठी में दे। अभी!
+Dialogue: 0,0:00:07.04,0:00:08.80,Story,,0,0,0,,{\an2\pos(360,1080)\fs61\1c&H30CEFF&\bord4\fad(37,38)}छुटकी ने मेरी उँगली
+Dialogue: 0,0:00:08.80,0:00:10.25,Story,,0,0,0,,{\an2\pos(360,1080)\fs70\1c&H30CEFF&\bord4\fad(37,38)}कसकर पकड़ ली।
+Dialogue: 0,0:00:10.25,0:00:11.62,Story,,0,0,0,,{\an2\pos(360,1080)\fs70\1c&H30CEFF&\bord4\fad(37,38)}अगर ये रो पड़ी,
+Dialogue: 0,0:00:11.62,0:00:14.42,Story,,0,0,0,,{\an2\pos(360,1080)\fs46\1c&H30CEFF&\bord4\fad(37,38)}तो ऊपर वाली को जवाब मिल जाएगा।
+Dialogue: 0,0:00:14.42,0:00:16.00,Story,,0,0,0,,{\an2\pos(360,1080)\fs70\1c&H30CEFF&\bord4\fad(37,38)}जवाब मिला तो?
+Dialogue: 0,0:00:16.03,0:00:17.46,Story,,0,0,0,,{\an2\pos(360,1080)\fs61\1c&H30CEFF&\bord4\fad(37,38)}फिर उसे दरवाज़े की
+Dialogue: 0,0:00:17.46,0:00:19.58,Story,,0,0,0,,{\an2\pos(360,1080)\fs61\1c&H30CEFF&\bord4\fad(37,38)}ज़रूरत नहीं पड़ेगी।
+Dialogue: 0,0:00:19.66,0:00:21.10,Story,,0,0,0,,{\an2\pos(360,1080)\fs61\1c&H30CEFF&\bord4\fad(37,38)}मैंने साँस रोक ली।
+Dialogue: 0,0:00:21.10,0:00:22.75,Story,,0,0,0,,{\an2\pos(360,1080)\fs70\1c&H30CEFF&\bord4\fad(37,38)}छुटकी सो रही थी।
+Dialogue: 0,0:00:24.13,0:00:26.25,Story,,0,0,0,,{\an2\pos(360,1080)\fs61\1c&H30CEFF&\bord4\fad(37,38)}फिर भी एक बच्ची रोई।
+Dialogue: 0,0:00:26.25,0:00:27.96,Story,,0,0,0,,{\an2\pos(360,1080)\fs70\1c&H30CEFF&\bord4\fad(37,38)}ये छुटकी नहीं है!
+Dialogue: 0,0:00:27.99,0:00:29.57,Story,,0,0,0,,{\an2\pos(360,1080)\fs70\1c&H30CEFF&\bord4\fad(37,38)}पास वाली लड़की ने
+Dialogue: 0,0:00:29.57,0:00:31.42,Story,,0,0,0,,{\an2\pos(360,1080)\fs61\1c&H30CEFF&\bord4\fad(37,38)}धीरे से हाथ उठाया।
+Dialogue: 0,0:00:31.45,0:00:32.79,Story,,0,0,0,,{\an2\pos(360,1080)\fs70\1c&H30CEFF&\bord4\fad(37,38)}ये मैं हूँ।
+Dialogue: 0,0:00:32.79,0:00:34.54,Story,,0,0,0,,{\an2\pos(360,1080)\fs61\1c&H30CEFF&\bord4\fad(37,38)}अब दो हिचकियाँ आएँगी।
+Dialogue: 0,0:00:35.77,0:00:37.71,Story,,0,0,0,,{\an2\pos(360,1080)\fs61\1c&H30CEFF&\bord4\fad(37,38)}और दो हिचकियाँ आईं।
+Dialogue: 0,0:00:37.74,0:00:39.11,Story,,0,0,0,,{\an2\pos(360,1080)\fs61\1c&H30CEFF&\bord4\fad(37,38)}ये मेरी पहली रात का
+Dialogue: 0,0:00:39.11,0:00:40.33,Story,,0,0,0,,{\an2\pos(360,1080)\fs70\1c&H30CEFF&\bord4\fad(37,38)}रोना है।
+Dialogue: 0,0:00:40.36,0:00:41.43,Story,,0,0,0,,{\an2\pos(360,1080)\fs70\1c&H30CEFF&\bord4\fad(37,38)}ऊपर वाली के पास
+Dialogue: 0,0:00:41.43,0:00:43.54,Story,,0,0,0,,{\an2\pos(360,1080)\fs61\1c&H30CEFF&\bord4\fad(37,38)}हर बच्ची का रोना था।
+Dialogue: 0,0:00:44.17,0:00:45.32,Story,,0,0,0,,{\an2\pos(360,1080)\fs70\1c&H30CEFF&\bord4\fad(37,38)}दूसरा रोना।
+Dialogue: 0,0:00:45.32,0:00:46.46,Story,,0,0,0,,{\an2\pos(360,1080)\fs70\1c&H30CEFF&\bord4\fad(37,38)}दूसरा हाथ।
+Dialogue: 0,0:00:46.74,0:00:47.49,Story,,0,0,0,,{\an2\pos(360,1080)\fs70\1c&H30CEFF&\bord4\fad(37,38)}पाँचवाँ।
+Dialogue: 0,0:00:47.49,0:00:47.78,Story,,0,0,0,,{\an2\pos(360,1080)\fs70\1c&H30CEFF&\bord4\fad(37,38)}दसवाँ।
+Dialogue: 0,0:00:47.78,0:00:48.71,Story,,0,0,0,,{\an2\pos(360,1080)\fs70\1c&H30CEFF&\bord4\fad(37,38)}बीसवाँ।
+Dialogue: 0,0:00:48.79,0:00:50.08,Story,,0,0,0,,{\an2\pos(360,1080)\fs70\1c&H30CEFF&\bord4\fad(37,38)}सत्ताईस रोने।
+Dialogue: 0,0:00:50.08,0:00:52.00,Story,,0,0,0,,{\an2\pos(360,1080)\fs70\1c&H30CEFF&\bord4\fad(37,38)}और सत्ताईस हाथ।
+Dialogue: 0,0:00:52.08,0:00:54.21,Story,,0,0,0,,{\an2\pos(360,1080)\fs61\1c&H30CEFF&\bord4\fad(37,38)}अब तो कोई नहीं बचा।
+Dialogue: 0,0:00:55.69,0:00:57.88,Story,,0,0,0,,{\an2\pos(360,1080)\fs61\1c&H30CEFF&\bord4\fad(37,38)}तभी एक और बच्ची रोई।
+Dialogue: 0,0:00:57.88,0:00:59.71,Story,,0,0,0,,{\an2\pos(360,1080)\fs61\1c&H30CEFF&\bord4\fad(37,38)}ये किसकी आवाज़ है?
+Dialogue: 0,0:00:59.74,0:01:01.02,Story,,0,0,0,,{\an2\pos(360,1080)\fs70\1c&H30CEFF&\bord4\fad(37,38)}नीचे किसी ने
+Dialogue: 0,0:01:01.02,0:01:02.50,Story,,0,0,0,,{\an2\pos(360,1080)\fs70\1c&H30CEFF&\bord4\fad(37,38)}हाथ नहीं उठाया।
+Dialogue: 0,0:01:02.53,0:01:03.36,Story,,0,0,0,,{\an2\pos(360,1080)\fs70\1c&H30CEFF&\bord4\fad(37,38)}नूरी आपा…
+Dialogue: 0,0:01:03.36,0:01:04.54,Story,,0,0,0,,{\an2\pos(360,1080)\fs70\1c&H30CEFF&\bord4\fad(37,38)}ऊपर देखो।
+Dialogue: 0,0:01:04.62,0:01:06.65,Story,,0,0,0,,{\an2\pos(360,1080)\fs61\1c&H30CEFF&\bord4\fad(37,38)}मुंडेर पर एक बूढ़ा हाथ
+Dialogue: 0,0:01:06.65,0:01:08.04,Story,,0,0,0,,{\an2\pos(360,1080)\fs70\1c&H30CEFF&\bord4\fad(37,38)}उठा हुआ था।
+Dialogue: 0,0:01:08.07,0:01:10.08,Story,,0,0,0,,{\an2\pos(360,1080)\fs52\1c&H30CEFF&\bord4\fad(37,38)}बड़ी बी… आपकी अम्मी ने भी
+Dialogue: 0,0:01:10.08,0:01:11.92,Story,,0,0,0,,{\an2\pos(360,1080)\fs61\1c&H30CEFF&\bord4\fad(37,38)}आपको यहाँ छिपाया था?
+Dialogue: 0,0:01:12.00,0:01:13.66,Story,,0,0,0,,{\an2\pos(360,1080)\fs61\1c&H30CEFF&\bord4\fad(37,38)}उन्होंने सिर हिलाया।
+Dialogue: 0,0:01:13.66,0:01:14.42,Story,,0,0,0,,{\an2\pos(360,1080)\fs70\1c&H30CEFF&\bord4\fad(37,38)}नहीं।
+Dialogue: 0,0:01:14.65,0:01:15.94,Story,,0,0,0,,{\an2\pos(360,1080)\fs70\1c&H30CEFF&\bord4\fad(37,38)}मुझे सच में
+Dialogue: 0,0:01:15.94,0:01:17.67,Story,,0,0,0,,{\an2\pos(360,1080)\fs70\1c&H30CEFF&\bord4\fad(37,38)}फेंका गया था।

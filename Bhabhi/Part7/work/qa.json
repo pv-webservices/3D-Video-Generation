@@ -1,0 +1,177 @@
+{
+  "Bhabhi-Ka-Ghoonghat-Part-7.mp4": {
+    "video": {
+      "codec_name": "h264",
+      "width": 720,
+      "height": 1280,
+      "r_frame_rate": "24/1",
+      "duration": "92.708333",
+      "nb_frames": "2225",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "audio": {
+      "codec_name": "aac",
+      "sample_rate": "48000",
+      "channels": 2,
+      "r_frame_rate": "0/0",
+      "duration": "92.708000",
+      "nb_frames": "4347"
+    },
+    "levels": {
+      "lufs": -16.1,
+      "peak": -1.6
+    },
+    "brightness": [
+      38.63,
+      160.24
+    ],
+    "still": 0,
+    "markFrames": 2225,
+    "markContrastMin": 49.71,
+    "darkest": 68.79
+  },
+  "Bhabhi-Ka-Ghoonghat-Part-7-Clean.mp4": {
+    "video": {
+      "codec_name": "h264",
+      "width": 720,
+      "height": 1280,
+      "r_frame_rate": "24/1",
+      "duration": "92.708333",
+      "nb_frames": "2225",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "audio": {
+      "codec_name": "aac",
+      "sample_rate": "48000",
+      "channels": 2,
+      "r_frame_rate": "0/0",
+      "duration": "92.708000",
+      "nb_frames": "4347"
+    },
+    "levels": {
+      "lufs": -16.1,
+      "peak": -1.6
+    },
+    "brightness": [
+      40.25,
+      162.78
+    ],
+    "still": 0,
+    "markFrames": 2225,
+    "markContrastMin": 49.81,
+    "darkest": 68.83
+  },
+  "accents": [
+    [
+      "sting",
+      0.05,
+      -28.79,
+      -21.98
+    ],
+    [
+      "crack",
+      14.99,
+      -41.48,
+      -19.26
+    ],
+    [
+      "sting",
+      14.99,
+      -41.48,
+      -19.26
+    ],
+    [
+      "crack",
+      20.37,
+      -40.41,
+      -18.41
+    ],
+    [
+      "sting",
+      20.37,
+      -40.41,
+      -18.41
+    ],
+    [
+      "crack",
+      26.73,
+      -42.52,
+      -24.82
+    ],
+    [
+      "crack",
+      27.12,
+      -25.61,
+      -22.31
+    ],
+    [
+      "crack",
+      27.57,
+      -24.44,
+      -14.7
+    ],
+    [
+      "sting",
+      27.57,
+      -24.44,
+      -14.7
+    ],
+    [
+      "thud",
+      32.81,
+      -29.89,
+      -22.74
+    ],
+    [
+      "thud",
+      36.38,
+      -40.07,
+      -27.25
+    ],
+    [
+      "crack",
+      44.56,
+      -31.57,
+      -25.45
+    ],
+    [
+      "crack",
+      45.06,
+      -28.13,
+      -26.82
+    ],
+    [
+      "crack",
+      45.56,
+      -29.43,
+      -26.06
+    ],
+    [
+      "crack",
+      68.42,
+      -34.61,
+      -29.61
+    ],
+    [
+      "sting",
+      89.55,
+      -40.33,
+      -15.85
+    ],
+    [
+      "crack",
+      89.55,
+      -40.33,
+      -15.85
+    ]
+  ],
+  "stems": {
+    "voice": -21.57,
+    "music": -30.97,
+    "foley": -32.83
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "Bhabhi-Ka-Ghoonghat-Part-6.mp4": {
+    "video": {
+      "codec_name": "h264",
+      "width": 720,
+      "height": 1280,
+      "r_frame_rate": "24/1",
+      "duration": "84.041667",
+      "nb_frames": "2017",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "audio": {
+      "codec_name": "aac",
+      "sample_rate": "48000",
+      "channels": 2,
+      "r_frame_rate": "0/0",
+      "duration": "84.041000",
+      "nb_frames": "3941"
+    },
+    "levels": {
+      "lufs": -16.1,
+      "peak": -1.8
+    },
+    "brightness": [
+      17.15,
+      95.4
+    ],
+    "still": 0,
+    "markFrames": 2017,
+    "markContrastMin": 64.49,
+    "darkest": 73.92
+  },
+  "Bhabhi-Ka-Ghoonghat-Part-6-Clean.mp4": {
+    "video": {
+      "codec_name": "h264",
+      "width": 720,
+      "height": 1280,
+      "r_frame_rate": "24/1",
+      "duration": "84.041667",
+      "nb_frames": "2017",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "audio": {
+      "codec_name": "aac",
+      "sample_rate": "48000",
+      "channels": 2,
+      "r_frame_rate": "0/0",
+      "duration": "84.041000",
+      "nb_frames": "3941"
+    },
+    "levels": {
+      "lufs": -16.1,
+      "peak": -1.8
+    },
+    "brightness": [
+      18.8,
+      97.8
+    ],
+    "still": 0,
+    "markFrames": 2017,
+    "markContrastMin": 64.17,
+    "darkest": 77.33
+  },
+  "accents": [
+    [
+      "sting",
+      2.98,
+      -30.26,
+      -23.03
+    ],
+    [
+      "crack",
+      25.15,
+      -27.42,
+      -27.15
+    ],
+    [
+      "thud",
+      28.88,
+      -34.37,
+      -20.41
+    ],
+    [
+      "thud",
+      32.39,
+      -27.96,
+      -19.65
+    ],
+    [
+      "sting",
+      35.75,
+      -31.54,
+      -21.0
+    ],
+    [
+      "crack",
+      51.8,
+      -28.03,
+      -23.03
+    ],
+    [
+      "crack",
+      52.25,
+      -25.93,
+      -17.87
+    ],
+    [
+      "sting",
+      52.25,
+      -25.93,
+      -17.87
+    ],
+    [
+      "sting",
+      57.56,
+      -30.02,
+      -21.36
+    ],
+    [
+      "thud",
+      64.91,
+      -29.24,
+      -15.98
+    ],
+    [
+      "sting",
+      77.3,
+      -40.24,
+      -16.26
+    ],
+    [
+      "sting",
+      82.96,
+      -28.67,
+      -17.61
+    ]
+  ],
+  "stems": {
+    "voice": -21.12,
+    "music": -31.25,
+    "foley": -31.53
+  }
+}

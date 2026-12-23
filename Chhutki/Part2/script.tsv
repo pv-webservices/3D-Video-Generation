@@ -1,0 +1,35 @@
+# अट्ठाईसवीं रोटी	The twenty-eighth roti
+@ 49 dread
+narr	उसी रात अम्मी ने / छुटकी को बाल्टी में लिटा दिया।	That same night, Ammi / laid Chhutki in a bucket.	.25	.15	drip@.4 bucket@1.6*.6
+narr	और बाल्टी कुएँ में उतारने लगीं।	And began lowering it into the well.	.1	.2	rope@.1*1.2
+noori	अम्मी! / ये क्या कर रही हैं आप?	Ammi! / What are you doing?	.1	.1	sting@0*.6
+narr	मैंने रस्सी पकड़ ली।	I grabbed the rope.	.1	.2	grab@.35 creak@.5
+noori	दाई माँ ने इसे बचाया था। / और आप इसे फेंक रही हैं?	Dai Maa saved her. / And you’re throwing her away?	.1	.35
+@ 55 still
+ammi	नूरी… / मैं रोज़ कितनी रोटियाँ बनाती हूँ?	Noori… how many rotis / do I make every day?	.2	.2
+noori	सत्ताईस। / कुत्तों के लिए।	Twenty-seven. / For the dogs.	.15	.25
+ammi	और इस बस्ती में / तूने कभी एक भी कुत्ता देखा है?	And in this village, / have you ever seen a single dog?	.1	.55
+narr	मैंने बहुत सोचा। / एक भी नहीं।	I thought hard. / Not one.	.2	.3	gust@0*.8
+ammi	अब नीचे देख।	Now look down.	.1	.35
+@ 55 dread
+narr	कुएँ के अँधेरे में / एक दीया जला।	In the darkness of the well, / one lamp lit up.	.4	.3	match@1.5 hush@0
+narr	फिर दूसरा। / फिर पूरे सत्ताईस।	Then a second. / Then all twenty-seven.	.1	.5	match@.2 match@.9 flamelet@1.3 rise@e.3*.8
+@ 73.4 warm
+narr	कुआँ सूखा था। / और नीचे लड़कियाँ बैठी थीं।	The well was dry. / And girls were sitting below.	.15	.3	lullaby@.4*.8
+girl	आ गई! / नई वाली आ गई!	She’s here! / The new one’s here!	.1	.25	bells@.1
+ammi	हर घर समझता है, / उसकी बच्ची मर चुकी है।	Every home believes / its daughter is dead.	.15	.3
+ammi	दाई माँ उन्हें बचाती हैं। / और मैं उन्हें खिलाती हूँ।	Dai Maa saves them. / And I feed them.	.1	.35
+narr	एक लड़की ने छुटकी को उठाकर / सीने से लगा लिया।	One girl lifted Chhutki / and held her to her chest.	.1	.25	cloth@.5
+girl	इसका नाम क्या है?	What’s her name?	.1	.15
+noori	छुटकी।	Chhutki.	.1	.3
+girl	यहाँ हम सब / पहले छुटकी ही थीं।	Down here, we were all / Chhutki once.	.15	.6
+@ 49 tense
+narr	तभी दाई माँ / दौड़ती हुई आईं।	Just then Dai Maa / came running.	.15	.1	foot@.1 foot@.4 foot@.7 foot@1.0
+dai	बड़ी बी घर-घर जाकर / दाँत गिन रही हैं!	Badi Bi is going house to house / counting teeth!	.1	.3	boom@.1*.7
+narr	और मेरे मुँह में / दो कम थे।	And my mouth / was missing two.	.15	.55	sting@.2*.7
+@ 73.4 sad
+ammi	कल से एक रोटी / और सेंकनी होगी।	From tomorrow, I’ll have to make / one more roti.	.2	.3
+noori	अम्मी, छुटकी तो / अभी दूध पीती है।	But Ammi, Chhutki / only drinks milk.	.1	.25
+narr	अम्मी ने मुझे / कसकर भींच लिया।	Ammi pulled me / into a tight embrace.	.15	.4	cloth@.4
+ammi	वो रोटी छुटकी की नहीं है।	That roti isn’t for Chhutki.	.2	.5	heart@e.05
+narr	वो रोटी मेरी थी।	That roti was mine.	.3	1.6	boom@e.15 sting@e.15*.6

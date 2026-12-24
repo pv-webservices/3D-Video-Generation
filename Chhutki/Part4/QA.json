@@ -1,0 +1,34 @@
+{
+  "captions": {
+    "count": 46,
+    "minimumMargin": 94
+  },
+  "speech": {
+    "lines": 27,
+    "quietest": -19.1
+  },
+  "Chhutki-Part-4.mp4": {
+    "seconds": 78.875,
+    "frames": 1893,
+    "lufs": -16.1,
+    "truePeak": -2.9,
+    "minimumMarkContrast": 94.5,
+    "brightness": [
+      36.9,
+      129.2
+    ],
+    "longestStillFrames": 0
+  },
+  "Chhutki-Part-4-Clean.mp4": {
+    "seconds": 78.875,
+    "frames": 1893,
+    "lufs": -16.1,
+    "truePeak": -2.9,
+    "minimumMarkContrast": 94.6,
+    "brightness": [
+      36.2,
+      129.5
+    ],
+    "longestStillFrames": 0
+  }
+}

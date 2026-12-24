@@ -28,10 +28,15 @@ try{
  if(mode==='full'){
   // Two browsers, one half each, meeting on a cut.
   const count=Math.round(24*total),cut=starts.map(a=>Math.round(24*a)).reduce((m,a)=>Math.abs(a-count/2)<Math.abs(m-count/2)?a:m),other=await open()
-  await Promise.all([stretch(page,0,cut,work+'half0.mp4'),stretch(other,cut,count,work+'half1.mp4')])
-  writeFileSync(work+'halves.txt',"file 'half0.mp4'\nfile 'half1.mp4'\n")
+  // 'full second' keeps the finished first half and draws only the rest.
+  const parts=['half0.mp4','half1.mp4'],mid=Math.round((cut+count)/2)
+  if(rest[0]==='second'){
+   parts.push('half2.mp4');execFileSync('ffmpeg',['-v','error','-y','-i',work+'film0.mp4','-c','copy','-frames:v',cut,work+parts[0]])
+   await Promise.all([stretch(page,cut,mid,work+parts[1]),stretch(other,mid,count,work+parts[2])])
+  }else await Promise.all([stretch(page,0,cut,work+parts[0]),stretch(other,cut,count,work+parts[1])])
+  writeFileSync(work+'halves.txt',parts.map(f=>`file '${f}'\n`).join(''))
   execFileSync('ffmpeg',['-v','error','-y','-f','concat','-i',work+'halves.txt','-c','copy',work+'film0.mp4'])
-  for(const f of ['half0.mp4','half1.mp4','halves.txt'])unlinkSync(work+f)
+  for(const f of [...parts,'halves.txt'])unlinkSync(work+f)
   console.log(count,'frames',Math.round((Date.now()-stamp)/1000)+'s')
  }else if(mode==='cover')writeFileSync(work+'cover-frame.jpg',await draw(page,+rest[0]))
  else{

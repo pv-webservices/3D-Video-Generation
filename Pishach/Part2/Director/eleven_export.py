@@ -53,7 +53,7 @@ def export(tag, track):
     return film, result
 
 
-if __name__ == '__main__':
+def main():
     films = [f'{BASE}-ElevenLabs{tag}.mp4' for tag in ('', '-Clean')]
     if any(Path(f).exists() for f in films):
         raise SystemExit('A finished film already exists. Move it away first.')
@@ -63,3 +63,7 @@ if __name__ == '__main__':
     (OUT / 'verified.json').write_text(json.dumps(report, indent=1))
     for film, r in report.items():
         print(film, r['levels'], 'picture unchanged:', r['picture_unchanged'], [(s['codec_type'], s['duration'], s.get('nb_frames')) for s in r['streams']])
+
+
+if __name__ == '__main__':
+    main()

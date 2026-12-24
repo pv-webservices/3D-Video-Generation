@@ -6469,6 +6469,1641 @@
   "mtime": 1798047812,
   "sha256": "baf69c1f64c63b56f1ce831721b6697a02680631349fbda4739aa52a8c64b764"
  },
+ "Chhutki/Part2/Chhutki-Part-2-Clean.mp4": {
+  "size": 96927214,
+  "mtime": 1798051663,
+  "sha256": "8374ef52e5402a282bfa973d712a6d8fbae9e89a7ef14042f0c31dcd463c37da"
+ },
+ "Chhutki/Part2/Chhutki-Part-2.mp4": {
+  "size": 73390574,
+  "mtime": 1798051735,
+  "sha256": "a2dbfae63ca2890e2fde103e38be5be4a942e890f9e67c73b9801fdcebc6a43e"
+ },
+ "Chhutki/Part2/Cover.jpg": {
+  "size": 227612,
+  "mtime": 1798051739,
+  "sha256": "d04bd01165f5a0bc11a8f0cee44399370de2eb5c2a3d6c1494bc3a3bd7f0386d"
+ },
+ "Chhutki/Part2/work/captions.jpg": {
+  "size": 722813,
+  "mtime": 1798051820,
+  "sha256": "8d55d7a2a5044f13ecdee0c32ce175d625776aa32e3d867e394958795ec937ce"
+ },
+ "Chhutki/Part2/work/covers.jpg": {
+  "size": 94270,
+  "mtime": 1798051811,
+  "sha256": "6bc34e576f3d068b82b1920130d5ca6d49b6330e7db631da281d09a8be9be37c"
+ },
+ "Chhutki/Part2/work/effects.wav": {
+  "size": 7476044,
+  "mtime": 1798051140,
+  "sha256": "7951e74492f29da7e79c9ba3a454c1331e204c079d572182a6d3e52b84d619dd"
+ },
+ "Chhutki/Part2/work/film0.mp4": {
+  "size": 94989015,
+  "mtime": 1798051582,
+  "sha256": "34385f20a4f0fdcdc7bb7f6cc1741fb13606a5a5735d483481041dcd12823340"
+ },
+ "Chhutki/Part2/work/look1.jpg": {
+  "size": 215558,
+  "mtime": 1798050247,
+  "sha256": "c4f709d18a80729279627dd2ea50348c3b429657f0b389733fd3b18cf1f6fe6f"
+ },
+ "Chhutki/Part2/work/master.m4a": {
+  "size": 1922641,
+  "mtime": 1798086900,
+  "sha256": "a2dd4dcc2a632cb2f04c4ea4c594e39763ae414fade64240aa4bbd93480f0788"
+ },
+ "Chhutki/Part2/work/mix.wav": {
+  "size": 7476044,
+  "mtime": 1798086900,
+  "sha256": "cc9da133b31d3b7d9daa36a5796700927a08f07f15a4c4ba455078d6f471627c"
+ },
+ "Chhutki/Part2/work/performance.wav": {
+  "size": 3738044,
+  "mtime": 1798051125,
+  "sha256": "9dc647e5b207ccef5b3ffc5f2043e5c42b57bad40ad86a45f70488a5b3259ff5"
+ },
+ "Chhutki/Part2/work/proof/f0.jpg": {
+  "size": 301018,
+  "mtime": 1798050242,
+  "sha256": "3365b10dfbb6433a4ccb9aa706c8f737de1984059a8b5f3ea28b8d4a5b1ccef9"
+ },
+ "Chhutki/Part2/work/proof/f1.jpg": {
+  "size": 316786,
+  "mtime": 1798050242,
+  "sha256": "320cb4629c63f125d4a826e3e8972710ad7bc04fa33dd93b95ff9fdb48a478b3"
+ },
+ "Chhutki/Part2/work/proof/f10.jpg": {
+  "size": 350362,
+  "mtime": 1798050243,
+  "sha256": "21db0480a5ddac374b55b2532144032a1017839de49e2f447657f665b901a793"
+ },
+ "Chhutki/Part2/work/proof/f11.jpg": {
+  "size": 364556,
+  "mtime": 1798050243,
+  "sha256": "780b38371a3d15ca3f19cffc2214240b0ab573a5308ee8b6e7b0ce9af958d6ab"
+ },
+ "Chhutki/Part2/work/proof/f12.jpg": {
+  "size": 348153,
+  "mtime": 1798050243,
+  "sha256": "17538309d3bf41f08af26837c4154a28e55c91507c92370228e7ab5af9ad9e2e"
+ },
+ "Chhutki/Part2/work/proof/f13.jpg": {
+  "size": 380450,
+  "mtime": 1798050244,
+  "sha256": "b30a1b931858683c55c50ae8686d986af8d7ef18fc33f4d97fe7c2d1fedc226c"
+ },
+ "Chhutki/Part2/work/proof/f14.jpg": {
+  "size": 393321,
+  "mtime": 1798050244,
+  "sha256": "18bc2a54c2c6762738206c9bbfe140df2a98958691bc89452d936cd1f2517936"
+ },
+ "Chhutki/Part2/work/proof/f15.jpg": {
+  "size": 383857,
+  "mtime": 1798050244,
+  "sha256": "3329af639ba366876cb147bc98c6b0099485836aa68a19eebf6fb73393e750ec"
+ },
+ "Chhutki/Part2/work/proof/f2.jpg": {
+  "size": 302188,
+  "mtime": 1798050242,
+  "sha256": "dcb972c0fc1ef2bceba4ae70733224d0874f68e1b6d8b4e47c6b006eec2fcba9"
+ },
+ "Chhutki/Part2/work/proof/f3.jpg": {
+  "size": 281884,
+  "mtime": 1798050242,
+  "sha256": "d5d850766ae641e96514abf32c6948dd50890eae1dfde1e15ee456e0a7000ead"
+ },
+ "Chhutki/Part2/work/proof/f4.jpg": {
+  "size": 345429,
+  "mtime": 1798050242,
+  "sha256": "1772e21348de50fb773ee65c77e339f6edf33fef6ea0d0084522f67d58440390"
+ },
+ "Chhutki/Part2/work/proof/f5.jpg": {
+  "size": 348862,
+  "mtime": 1798050242,
+  "sha256": "eae710afd42c193972b9d20a208c3c5c5237bd57cecf51968ba3e10401a95a41"
+ },
+ "Chhutki/Part2/work/proof/f6.jpg": {
+  "size": 347582,
+  "mtime": 1798050243,
+  "sha256": "25cd29567b0148748b17a09e62d22f87503b764057f08c9c8773d11e6477ba9d"
+ },
+ "Chhutki/Part2/work/proof/f7.jpg": {
+  "size": 373098,
+  "mtime": 1798050243,
+  "sha256": "5f021041cb64b15e831d7c0679d94a52bdd4951479c1946d2d65d6c4e0e54822"
+ },
+ "Chhutki/Part2/work/proof/f8.jpg": {
+  "size": 306136,
+  "mtime": 1798050243,
+  "sha256": "ef4c20ffcb77dbaed42b0552a76f2e6c9968d98cb3067428be5f1f1c3e8dec55"
+ },
+ "Chhutki/Part2/work/proof/f9.jpg": {
+  "size": 309727,
+  "mtime": 1798050243,
+  "sha256": "90a5480fa08267b11f1366d8a197edda371491be32f662e1e1b3a03c27e0f5ce"
+ },
+ "Chhutki/Part2/work/review1.jpg": {
+  "size": 340949,
+  "mtime": 1798049947,
+  "sha256": "f5436cb3453b9dca68735ba257eda4262270de30f258b751d2306725c245e5a2"
+ },
+ "Chhutki/Part2/work/review2.jpg": {
+  "size": 148083,
+  "mtime": 1798049948,
+  "sha256": "8bb6c82d48b40e1c41018b3c77c74e3966950c35f626e16fb7a3c8c3792ff8f5"
+ },
+ "Chhutki/Part2/work/score.wav": {
+  "size": 7476044,
+  "mtime": 1798051141,
+  "sha256": "cb605ae10fc38c370112470a08f3c729a3cd6282ea301abd7821d22a83759be3"
+ },
+ "Chhutki/Part2/work/takes/ammi-1929556684.wav": {
+  "size": 208844,
+  "mtime": 1798049144,
+  "sha256": "7fd0ff71d82d81d0afec27b23149ec3ce552762a64d3257fb892acfd83f4cea7"
+ },
+ "Chhutki/Part2/work/takes/ammi-76806cf95d.wav": {
+  "size": 189644,
+  "mtime": 1798049209,
+  "sha256": "29bb7da24aec7af15b80a9e3ce49d980b6279443632db9d025098f75d200ebaf"
+ },
+ "Chhutki/Part2/work/takes/ammi-8245634e8c.wav": {
+  "size": 162044,
+  "mtime": 1798049291,
+  "sha256": "c8e7e878f618332add6b0bf2f00814cf6256ffbce9bc787b4b4dfd41456fa8f5"
+ },
+ "Chhutki/Part2/work/takes/ammi-a45b3d0bf9.wav": {
+  "size": 165644,
+  "mtime": 1798049130,
+  "sha256": "ca9e3f715d74660dc49449f53e13ea823336323ad374461ebbf1cd6aee3b020e"
+ },
+ "Chhutki/Part2/work/takes/ammi-d4fc43a538.wav": {
+  "size": 133244,
+  "mtime": 1798049330,
+  "sha256": "7ae5595454b66c3e1d1cf7ecb0e87676949a2828ffc99f931615d1760cd27d90"
+ },
+ "Chhutki/Part2/work/takes/ammi-e28140fa1b.wav": {
+  "size": 208844,
+  "mtime": 1798049218,
+  "sha256": "4d5359587bef0feda5fe43d7fd9992d26247ad4dd13fa5b72722701cdf3cab84"
+ },
+ "Chhutki/Part2/work/takes/ammi-ee0a652c7c.wav": {
+  "size": 105644,
+  "mtime": 1798049155,
+  "sha256": "90190d53cfb96283273cb1b302cee7ec61db6918c98149c62f2640c06c73081a"
+ },
+ "Chhutki/Part2/work/takes/dai-6065a2d97f.wav": {
+  "size": 176444,
+  "mtime": 1798049272,
+  "sha256": "c66d38afc08ab7e528d336610ebadb72a8309f867945b35cc38ae60735f43e8f"
+ },
+ "Chhutki/Part2/work/takes/girl-0e683e2404.wav": {
+  "size": 96044,
+  "mtime": 1798049228,
+  "sha256": "3f8286b7c1c6c645e224d79a049644f144087c79b92a2ed6bef1e42a7c34eae1"
+ },
+ "Chhutki/Part2/work/takes/girl-6ae6604e42.wav": {
+  "size": 120044,
+  "mtime": 1798049198,
+  "sha256": "bd6748f5fa31b8be6c52001f7d706a23cc9953452eec1f0a69adbb3905d5b53c"
+ },
+ "Chhutki/Part2/work/takes/girl-b3d04a87c5.wav": {
+  "size": 144044,
+  "mtime": 1798049240,
+  "sha256": "263911424e922402a92a37f794710bcde531fef33039d312522374336cd7bf3b"
+ },
+ "Chhutki/Part2/work/takes/noori-08ee4cad8b.wav": {
+  "size": 73244,
+  "mtime": 1798049231,
+  "sha256": "75282b529d9d6a0cf120d5b241db0afe472c0ff3807554441bf9521c7e457d54"
+ },
+ "Chhutki/Part2/work/takes/noori-094a5a6aa5.wav": {
+  "size": 151244,
+  "mtime": 1798049320,
+  "sha256": "b7585ffb3d6ee5d390825458bd44feab364675fdbe4f30627025d7363f12a4d3"
+ },
+ "Chhutki/Part2/work/takes/noori-1e3ace557d.wav": {
+  "size": 134444,
+  "mtime": 1798049282,
+  "sha256": "d47508ad0111e7d71def8b7f67f3d26639de353cedb38d5aaf5f6bf498cbec4a"
+ },
+ "Chhutki/Part2/work/takes/noori-238d7e6b48.wav": {
+  "size": 166844,
+  "mtime": 1798049302,
+  "sha256": "0b0cb3cf43edb78c016ddd12f3b1c32218697ff50163daefc58d67441a4479f1"
+ },
+ "Chhutki/Part2/work/takes/noori-24d516b011.wav": {
+  "size": 154844,
+  "mtime": 1798049093,
+  "sha256": "b1fdd51d9c807431ae68c61abbd6610a716b9b0b6841584740b28cb0f1015216"
+ },
+ "Chhutki/Part2/work/takes/noori-2ef1ea798d.wav": {
+  "size": 213644,
+  "mtime": 1798049226,
+  "sha256": "b98f7019e2e1f20e62efb3d50db43d9fda52c755211335d524e3a1f77a0feb49"
+ },
+ "Chhutki/Part2/work/takes/noori-313e4293db.wav": {
+  "size": 121244,
+  "mtime": 1798049106,
+  "sha256": "0a53be3b1415414bb2ce5ea574c96306ebf9edb1cb0e921296b3a2d51a1e5e7b"
+ },
+ "Chhutki/Part2/work/takes/noori-38e2d07849.wav": {
+  "size": 159644,
+  "mtime": 1798049172,
+  "sha256": "6aee8c694b49e9630943ecf23ab4436dbef3ede72155d8dfb8ccc1764b158947"
+ },
+ "Chhutki/Part2/work/takes/noori-4b716294cc.wav": {
+  "size": 117644,
+  "mtime": 1798049135,
+  "sha256": "0db84f0f6a38342de140f33d289a5116406fb57094a160ad8157dfc9cf336408"
+ },
+ "Chhutki/Part2/work/takes/noori-5211b3de45.wav": {
+  "size": 158444,
+  "mtime": 1798049254,
+  "sha256": "6dae57302dcbd2a1b56734029d806fb94ce7438f79d3238ed4a722e551e33187"
+ },
+ "Chhutki/Part2/work/takes/noori-56fd3fb72c.wav": {
+  "size": 217244,
+  "mtime": 1798049118,
+  "sha256": "e6ab35b63a3207327e5f050b2f84a451f64e8703529787025fc72d3882bf0b43"
+ },
+ "Chhutki/Part2/work/takes/noori-7612ab4df3.wav": {
+  "size": 138044,
+  "mtime": 1798049100,
+  "sha256": "53bcd9c75dc9101f8f54f3009cbf38391abd664354273707ed29e7b5716fa2f2"
+ },
+ "Chhutki/Part2/work/takes/noori-77d221fa9f.wav": {
+  "size": 147644,
+  "mtime": 1798049151,
+  "sha256": "fe9f7042d7a43b6b99b825ba4bda78a2ea5d10de5152e2c24618e0f0f32da719"
+ },
+ "Chhutki/Part2/work/takes/noori-7d4a9aaaea.wav": {
+  "size": 187244,
+  "mtime": 1798049192,
+  "sha256": "c7a50bb75a3ddb4cdef47da11c5e90fb3e99cb7c84555fb4f0a6ebccc92bb8da"
+ },
+ "Chhutki/Part2/work/takes/noori-850653f824.wav": {
+  "size": 212444,
+  "mtime": 1798049084,
+  "sha256": "268ebd50f1fe872c8cb5c67fbd1611699ad774eea04d02b06ae2f5df81610dd6"
+ },
+ "Chhutki/Part2/work/takes/noori-a480ad55f4.wav": {
+  "size": 110444,
+  "mtime": 1798049344,
+  "sha256": "af763beadfa0dd208b26ba610eb38a591f5edc977ea0667e0855ae20c107a31b"
+ },
+ "Chhutki/Part2/work/takes/noori-ce4ae1517c.wav": {
+  "size": 146444,
+  "mtime": 1798049180,
+  "sha256": "d069c65b5efb806bea1bc59243c93d3cf1b8dd98d358912b4247541a8c25da1b"
+ },
+ "Chhutki/Part3/Chhutki-Part-3-Clean.mp4": {
+  "size": 84129020,
+  "mtime": 1798051624,
+  "sha256": "afa0105c0981232c654b7c43e283791bf388fd1f4df744b5d9012d50909879e3"
+ },
+ "Chhutki/Part3/Chhutki-Part-3.mp4": {
+  "size": 63926827,
+  "mtime": 1798051678,
+  "sha256": "187816e309d11f53c54d64b07f82bb79d7933e993627d334a800fb866e9918be"
+ },
+ "Chhutki/Part3/Cover.jpg": {
+  "size": 185575,
+  "mtime": 1798051684,
+  "sha256": "b931e476949a0d705cbfbf9b66945c89b775f085c82e2288bda3c2ef0c26a182"
+ },
+ "Chhutki/Part3/work/captions.jpg": {
+  "size": 629859,
+  "mtime": 1798051799,
+  "sha256": "19e0dcfe19aa4f610f48a2d47249728c1efec443f778aa272a0ef2c3635104d1"
+ },
+ "Chhutki/Part3/work/effects.wav": {
+  "size": 7004044,
+  "mtime": 1798051138,
+  "sha256": "3dad78ba2645392218ac7f62c9743cfa3a5e4f7f7cfeb9332c67e2fc435cb1b7"
+ },
+ "Chhutki/Part3/work/film0.mp4": {
+  "size": 82317804,
+  "mtime": 1798051582,
+  "sha256": "466ad5f768c8a7cfdf9baa1c45a39e2fdb641ed4d75aed9dfd3db018582f7bee"
+ },
+ "Chhutki/Part3/work/look1.jpg": {
+  "size": 184556,
+  "mtime": 1798050567,
+  "sha256": "8f1a210a2ae2c00fa6a9ee695aa7b8b669d5459f6ff39ddcdb4623ebc6d6b840"
+ },
+ "Chhutki/Part3/work/master.m4a": {
+  "size": 1796626,
+  "mtime": 1798051623,
+  "sha256": "a79d94d1a45636ffde02d5cf0557015feb772d9f59dcdb9ee430f4af3f5b410d"
+ },
+ "Chhutki/Part3/work/mix.wav": {
+  "size": 7004044,
+  "mtime": 1798051142,
+  "sha256": "e2ee09a1d4a7f88e190996834f6c4a95eb9749434e40009925f90ea15b925d15"
+ },
+ "Chhutki/Part3/work/performance.wav": {
+  "size": 3502044,
+  "mtime": 1798051124,
+  "sha256": "5be3ef09e9fa1902dd0d47aa10689b6f56a09a7c3c53eeb381547f32369b93d0"
+ },
+ "Chhutki/Part3/work/proof/f0.jpg": {
+  "size": 309942,
+  "mtime": 1798050565,
+  "sha256": "7ca80cf19125a5d1ebc24f37163142a7d9768ea239dd6fd84bc78c9a8c598367"
+ },
+ "Chhutki/Part3/work/proof/f1.jpg": {
+  "size": 311891,
+  "mtime": 1798050565,
+  "sha256": "d32653c4a99c60b9781d76e257b57d5bc0d3342bb921bf9f5d3c496cd95a2051"
+ },
+ "Chhutki/Part3/work/proof/f10.jpg": {
+  "size": 306147,
+  "mtime": 1798050566,
+  "sha256": "b05af4f680a5d9ddaf8d6fbb6710f775564c625c246f301509477411144cb06b"
+ },
+ "Chhutki/Part3/work/proof/f11.jpg": {
+  "size": 311402,
+  "mtime": 1798050566,
+  "sha256": "67518e8ffc087c795a376935004bd0ce6c7c1bb4befe07eac9165f449f6126cf"
+ },
+ "Chhutki/Part3/work/proof/f12.jpg": {
+  "size": 276240,
+  "mtime": 1798050567,
+  "sha256": "f90689e19d371998efacc5d00984b2e3e13b69209ce3f658e056d1990b50119b"
+ },
+ "Chhutki/Part3/work/proof/f13.jpg": {
+  "size": 280170,
+  "mtime": 1798050567,
+  "sha256": "97f1a3fe7cac6289766e5c1fe2913f8250137a850c102ba901f05e744170969b"
+ },
+ "Chhutki/Part3/work/proof/f14.jpg": {
+  "size": 327866,
+  "mtime": 1798050567,
+  "sha256": "7dc6d214e6383c02714a1da17898593ff64c3e902b224953521b652956f40195"
+ },
+ "Chhutki/Part3/work/proof/f15.jpg": {
+  "size": 339539,
+  "mtime": 1798050567,
+  "sha256": "6c21f7f21c672cc5e95ebb74ae9c15be9e7e83dc4679855dc26e8e90d57e6bda"
+ },
+ "Chhutki/Part3/work/proof/f2.jpg": {
+  "size": 316755,
+  "mtime": 1798050565,
+  "sha256": "aa9f0c7911da971ec6206dc9874eb24f9073f56971646801cfa2bb1160564f2d"
+ },
+ "Chhutki/Part3/work/proof/f3.jpg": {
+  "size": 290424,
+  "mtime": 1798050565,
+  "sha256": "b5aa2b87a18939bbffab5cd973e0581b4f5a260d054410e70845c5b661ce0b85"
+ },
+ "Chhutki/Part3/work/proof/f4.jpg": {
+  "size": 361496,
+  "mtime": 1798050566,
+  "sha256": "98bd0a20d3ba49b751167b1b23c6fa2842f6e30351d899daab9aa8c4f86b84ea"
+ },
+ "Chhutki/Part3/work/proof/f5.jpg": {
+  "size": 365802,
+  "mtime": 1798050566,
+  "sha256": "12212a17723b3894e5329ef47809b481e06ad25bb99815055425c03ba85dd7c2"
+ },
+ "Chhutki/Part3/work/proof/f6.jpg": {
+  "size": 309037,
+  "mtime": 1798050566,
+  "sha256": "fb9ee699ba72e528293f073e5d68aee35118b3e1bc1b5ef9d1185e97a1e5e1fe"
+ },
+ "Chhutki/Part3/work/proof/f7.jpg": {
+  "size": 304358,
+  "mtime": 1798050566,
+  "sha256": "1a5d281494b0cde57988e58d2019234355c2ff2afc911f9538a81317b8d7c047"
+ },
+ "Chhutki/Part3/work/proof/f8.jpg": {
+  "size": 321350,
+  "mtime": 1798050566,
+  "sha256": "aa833a173df414dcd75a5150e2d1eabb57720d5ae1d85abd195e6ab00a60b238"
+ },
+ "Chhutki/Part3/work/proof/f9.jpg": {
+  "size": 327680,
+  "mtime": 1798050566,
+  "sha256": "a1a24bdad1913b4efc6c7a818959973bf8c93e56440ed5ebf500c38bf03913bb"
+ },
+ "Chhutki/Part3/work/review1.jpg": {
+  "size": 359749,
+  "mtime": 1798050415,
+  "sha256": "638848bcde181ca9120e4ff5aeffcbff1dc91b683df5e5d423f59bd1014dfe94"
+ },
+ "Chhutki/Part3/work/review2.jpg": {
+  "size": 56409,
+  "mtime": 1798050417,
+  "sha256": "d38b78ef9283ad3cb81cac787a9291ca29b3d7e028f9d00ab5e723b8baa9a8fc"
+ },
+ "Chhutki/Part3/work/score.wav": {
+  "size": 7004044,
+  "mtime": 1798051138,
+  "sha256": "b6487ad52207cba89f05f35df7e2baba7343cd40d4079249566da1fddbde3430"
+ },
+ "Chhutki/Part3/work/takes/ammi-ab4d8037b6.wav": {
+  "size": 240044,
+  "mtime": 1798049578,
+  "sha256": "9dcc87983322b67cfb8d934043b919cd6fdffa6c5f401cb18992ee2566c1a780"
+ },
+ "Chhutki/Part3/work/takes/bi-666b4d85bf.wav": {
+  "size": 230444,
+  "mtime": 1798049531,
+  "sha256": "0740f7e0cb6f2046577f307963d47af5b39fc4e63884722ad8bf9a0706d29a3d"
+ },
+ "Chhutki/Part3/work/takes/bi-9a28b69612.wav": {
+  "size": 172844,
+  "mtime": 1798049502,
+  "sha256": "7b74ef4fb91ee5ae94a63d0c8e1914d0a13ddb89c400bd117991a128d7f7138d"
+ },
+ "Chhutki/Part3/work/takes/bi-f3b68734a0.wav": {
+  "size": 198044,
+  "mtime": 1798049522,
+  "sha256": "dcac74f1ed9f2cdc4390315fe7405e1e86794d284f5f9330ba4e2eee1eb3ad7e"
+ },
+ "Chhutki/Part3/work/takes/girl-5a57a382d5.wav": {
+  "size": 151244,
+  "mtime": 1798049455,
+  "sha256": "7842d6fb657cd1747e900fa3957fbc99b61804115f729a4b04b75cece008593a"
+ },
+ "Chhutki/Part3/work/takes/girl-6d39ddb8d0.wav": {
+  "size": 158444,
+  "mtime": 1798049479,
+  "sha256": "c727525d9e5b9de3eb83c8d0ca81e4eef31efafda5a3cb6aaed2756d47e213db"
+ },
+ "Chhutki/Part3/work/takes/girl-a149419ffa.wav": {
+  "size": 156044,
+  "mtime": 1798049417,
+  "sha256": "22ab1ed6a665801c717da1bc56b634f0abcde23bf5fc5b961ef9d85d4f1b6ca7"
+ },
+ "Chhutki/Part3/work/takes/noori-16d5a093a4.wav": {
+  "size": 190844,
+  "mtime": 1798049379,
+  "sha256": "59162dd70fac0708417ecd50912493419c1d626c34286014987810f483630263"
+ },
+ "Chhutki/Part3/work/takes/noori-3b58cee576.wav": {
+  "size": 156044,
+  "mtime": 1798050357,
+  "sha256": "b4ae631b7e37f50dbd2d5133cb94b70eb72b876a77917a3b5107f976d0d03448"
+ },
+ "Chhutki/Part3/work/takes/noori-4e7155fc3a.wav": {
+  "size": 140444,
+  "mtime": 1798049467,
+  "sha256": "441093aac21e8d476a5ac51d55f28fe75beb3f06664a235f91d62479ac0fa7da"
+ },
+ "Chhutki/Part3/work/takes/noori-5511b43fd2.wav": {
+  "size": 153644,
+  "mtime": 1798049510,
+  "sha256": "728a298257e500c1017b75211c9a7446f0becc3972929b55b9206de13c726bff"
+ },
+ "Chhutki/Part3/work/takes/noori-67ba0ea2b4.wav": {
+  "size": 118844,
+  "mtime": 1798049396,
+  "sha256": "7be7fd3c4e1a6bbf1ee7479515eea272179d4a13667f517841a62fe6839fea46"
+ },
+ "Chhutki/Part3/work/takes/noori-78c6f72be3.wav": {
+  "size": 214844,
+  "mtime": 1798049488,
+  "sha256": "c3b51ebb57bf04deced8aea79c8351ca17f9e0d112d64263c55b22327e8f8812"
+ },
+ "Chhutki/Part3/work/takes/noori-7c85685633.wav": {
+  "size": 138044,
+  "mtime": 1798049583,
+  "sha256": "391e41289b7de88a4eeb49a94a150143ca14e1d9eed261aef56f837e33f4789b"
+ },
+ "Chhutki/Part3/work/takes/noori-8a6b0b75e1.wav": {
+  "size": 212444,
+  "mtime": 1798049356,
+  "sha256": "930af82f07e01b3b6470417f61efc736fb8ed61d60e3a435e9411a8a60b69d8f"
+ },
+ "Chhutki/Part3/work/takes/noori-8c4d7779d2.wav": {
+  "size": 198044,
+  "mtime": 1798049368,
+  "sha256": "84df6a7446352474b29a4e071058e8a7bd9e674260677b32788a1d46ec8c00c3"
+ },
+ "Chhutki/Part3/work/takes/noori-93114c1320.wav": {
+  "size": 129644,
+  "mtime": 1798049442,
+  "sha256": "7392d76a0982946dc8ef74c7b90fe7c6098aa26d566345e5f8289a5837db9371"
+ },
+ "Chhutki/Part3/work/takes/noori-add926446d.wav": {
+  "size": 206444,
+  "mtime": 1798049433,
+  "sha256": "969f591365fa979f5acf2ef786d04276573a07ca5160fa2f0243115d1ca64a8f"
+ },
+ "Chhutki/Part3/work/takes/noori-aec1928cd7.wav": {
+  "size": 232844,
+  "mtime": 1798049548,
+  "sha256": "fbb8b2992f4e21e26818a2964b7845944452bfae21a4f60d46319ae0d0481a79"
+ },
+ "Chhutki/Part3/work/takes/noori-b16dcb4d1e.wav": {
+  "size": 132044,
+  "mtime": 1798049558,
+  "sha256": "8d6f379a317c15ac304aa13268c4b25d0b43552a907ccb5368e14a917465ad0c"
+ },
+ "Chhutki/Part3/work/takes/noori-b1901084ab.wav": {
+  "size": 178844,
+  "mtime": 1798049569,
+  "sha256": "39358a495db57d51137189bc14bda227930e1340e321d39c39d23f9ba92f272f"
+ },
+ "Chhutki/Part3/work/takes/noori-becb12b607.wav": {
+  "size": 114044,
+  "mtime": 1798049405,
+  "sha256": "4169fe5c8d1c4c102d7daa9a9da4755e18836d8d168b4fbe05110e4fe063b2d5"
+ },
+ "Chhutki/Part3/work/takes/noori-d24f173d78.wav": {
+  "size": 99644,
+  "mtime": 1798049447,
+  "sha256": "86b160d282ee622ab5b4c05826db5b9f79c008b6cf170b2583ab3354832e22a3"
+ },
+ "Chhutki/Part3/work/takes/noori-e478b09362.wav": {
+  "size": 146444,
+  "mtime": 1798049536,
+  "sha256": "8fefeb6f73a8c48dda441201b47a66843f22d88f619807028d338ca1ea9e797c"
+ },
+ "Chhutki/Part4/Chhutki-Part-4-Clean.mp4": {
+  "size": 95077914,
+  "mtime": 1798052189,
+  "sha256": "b1a076ad40f677d01de49d8baf206a1434c34eaa10aac724eb69253f58d5af34"
+ },
+ "Chhutki/Part4/Chhutki-Part-4.mp4": {
+  "size": 71889284,
+  "mtime": 1798052281,
+  "sha256": "04997a852311d9e4b71636aca13ec3ebaa3cbb223f476e71e56daecde71050b6"
+ },
+ "Chhutki/Part4/Cover.jpg": {
+  "size": 215653,
+  "mtime": 1798052283,
+  "sha256": "4c5079c90a202f5c4d191e92056f4e0a33022384e2d09165429d0ff927d9d060"
+ },
+ "Chhutki/Part4/work/captions.jpg": {
+  "size": 703043,
+  "mtime": 1798052370,
+  "sha256": "4a544d5f8e7dbe0d56298e41e1cd08c527a684ed3c180d2a6a7c5c59a3a986f1"
+ },
+ "Chhutki/Part4/work/effects.wav": {
+  "size": 7572044,
+  "mtime": 1798051860,
+  "sha256": "b8ab5beb1cbbabd7bcc3ac7ca06c270fc41961d80c0c9ddaea283d6b28afba13"
+ },
+ "Chhutki/Part4/work/film0.mp4": {
+  "size": 93126171,
+  "mtime": 1798052178,
+  "sha256": "d15858b808722ba26630018118b8e970bd4fac565321372c9af2125c0afe2ca7"
+ },
+ "Chhutki/Part4/work/look1.jpg": {
+  "size": 144125,
+  "mtime": 1798050568,
+  "sha256": "3c00f3dcb8f410824957f8eb751b6e6a0e63157f8c90536851fa18245c1516df"
+ },
+ "Chhutki/Part4/work/master.m4a": {
+  "size": 1935953,
+  "mtime": 1798052189,
+  "sha256": "27e4ac668c0e5b52f14553a54e5c70ec378d94acbe1969f2908daf99e28bedb2"
+ },
+ "Chhutki/Part4/work/mix.wav": {
+  "size": 7572044,
+  "mtime": 1798051886,
+  "sha256": "b3be22d349b8d934ee74462f35cff52bf77dea676f56b6c82e8b4dcb17bbdc75"
+ },
+ "Chhutki/Part4/work/performance.wav": {
+  "size": 3786044,
+  "mtime": 1798051832,
+  "sha256": "21acb34dce45af68b4fbd2a4f873c40330aca2876e02f67aee87f616b3f46c86"
+ },
+ "Chhutki/Part4/work/proof/f0.jpg": {
+  "size": 285097,
+  "mtime": 1798050566,
+  "sha256": "917b66afc265ba426008ade9c350415916379f2125def1b1cbc9af117776cd22"
+ },
+ "Chhutki/Part4/work/proof/f1.jpg": {
+  "size": 287998,
+  "mtime": 1798050566,
+  "sha256": "f94eafba73513e9726533cbe0c260cb8c47e1c82988714cd568f6961b37541af"
+ },
+ "Chhutki/Part4/work/proof/f10.jpg": {
+  "size": 316265,
+  "mtime": 1798050567,
+  "sha256": "47d98e7d2c49bb331ad0840fa3c4c9dc94c421245d370b91987ae55cda1bd4e3"
+ },
+ "Chhutki/Part4/work/proof/f11.jpg": {
+  "size": 317373,
+  "mtime": 1798050568,
+  "sha256": "478503638f6c0ca71d0e026d314cf5f7df358207b9b9fc029fc42b54ebeb67dd"
+ },
+ "Chhutki/Part4/work/proof/f2.jpg": {
+  "size": 387021,
+  "mtime": 1798050567,
+  "sha256": "1881b51ba57028b5cfffc1d4c83e56cf4c74240c60af736327867b8a63fd7732"
+ },
+ "Chhutki/Part4/work/proof/f3.jpg": {
+  "size": 390208,
+  "mtime": 1798050567,
+  "sha256": "f9aac5b5d6ce1af3e6efe3d574bb8b6d1750832260f67176d8b910dd6eb757a5"
+ },
+ "Chhutki/Part4/work/proof/f4.jpg": {
+  "size": 295018,
+  "mtime": 1798050567,
+  "sha256": "442d0b3c49f8939dc42d662780d60a9ca7d0edca0ede73aba50bc207029e66ba"
+ },
+ "Chhutki/Part4/work/proof/f5.jpg": {
+  "size": 294800,
+  "mtime": 1798050567,
+  "sha256": "20ac90ca1076fb5ef765b373bfcd8f4e175fc2115dfbbe8cbf8dd9f1d77d9d0e"
+ },
+ "Chhutki/Part4/work/proof/f6.jpg": {
+  "size": 296412,
+  "mtime": 1798050567,
+  "sha256": "b1c037ea8075866da28910ebb308b6a44b256132be5f2ec923b247926f1a76d1"
+ },
+ "Chhutki/Part4/work/proof/f7.jpg": {
+  "size": 293519,
+  "mtime": 1798050567,
+  "sha256": "bd8e3437382f7cb7492305c1b5855da01efaf1753d805b366158d17a20f21096"
+ },
+ "Chhutki/Part4/work/proof/f8.jpg": {
+  "size": 309314,
+  "mtime": 1798050567,
+  "sha256": "d8d0a0f60e458ab2b58844e6950b3dd3dbc7a1dad5a3a8a01def33db1c07de57"
+ },
+ "Chhutki/Part4/work/proof/f9.jpg": {
+  "size": 311349,
+  "mtime": 1798050567,
+  "sha256": "956f6f5dbb30cd5f31c97f4ff3c0eb0ac91229d2b169f2455cc86bac151e6f87"
+ },
+ "Chhutki/Part4/work/review1.jpg": {
+  "size": 371233,
+  "mtime": 1798050159,
+  "sha256": "99492d06c687c87702672015d1aec30fd13f3f1949ba9be33c0d507edf1e83aa"
+ },
+ "Chhutki/Part4/work/review2.jpg": {
+  "size": 137045,
+  "mtime": 1798050166,
+  "sha256": "0a8af66fb31fdf9fe9ebdcc0083dac20ba5c695b2dad329c5e27e5a9632da0fe"
+ },
+ "Chhutki/Part4/work/score.wav": {
+  "size": 7572044,
+  "mtime": 1798051860,
+  "sha256": "4f769d6af994ba7467d7234d535e8873703ba874fb53a65dcee4285807e91166"
+ },
+ "Chhutki/Part4/work/takes/ammi-bd7d719786.wav": {
+  "size": 199244,
+  "mtime": 1798049589,
+  "sha256": "bf4c30918232520e7fdd514193909cff7c74a7b3fb9e7821042bbfa61a1ae7a1"
+ },
+ "Chhutki/Part4/work/takes/bi-0967ed0bd0.wav": {
+  "size": 231644,
+  "mtime": 1798049609,
+  "sha256": "b8d77d905185ff38d41c16ea6404230d66e3c1c2756a7fc255b7956036349b55"
+ },
+ "Chhutki/Part4/work/takes/bi-714af948da.wav": {
+  "size": 153644,
+  "mtime": 1798049740,
+  "sha256": "193c5e288f84c5b9459474aedb5a4aa166c6841aee34c857b683d7adcfa75efa"
+ },
+ "Chhutki/Part4/work/takes/bi-a1180e2172.wav": {
+  "size": 190844,
+  "mtime": 1798049596,
+  "sha256": "bd3fa8f9acb4aa684a809049021c7517a4e729a469cdd09424ad07f14f669f08"
+ },
+ "Chhutki/Part4/work/takes/bi-ebfd4640b4.wav": {
+  "size": 194444,
+  "mtime": 1798049621,
+  "sha256": "97e3b31c88d6edd63cc868c203510a51da3823af5cf6eaa5ceda2a3b6151d110"
+ },
+ "Chhutki/Part4/work/takes/girl-005e2dd9d7.wav": {
+  "size": 116444,
+  "mtime": 1798049710,
+  "sha256": "3b3364a8a2aa1233f7dfe6a1376e6fd0cb2103848334b1c5b3445a96afd726e7"
+ },
+ "Chhutki/Part4/work/takes/girl-41cedadbcb.wav": {
+  "size": 138044,
+  "mtime": 1798049672,
+  "sha256": "226f482a855f5562fd665faccdc1cc288fefbe4cd48d4538aa2a565ad301f2f4"
+ },
+ "Chhutki/Part4/work/takes/girl-4fd258e0c2.wav": {
+  "size": 75644,
+  "mtime": 1798049659,
+  "sha256": "d3dc4b03d27aa0ed3abd491126a3fbca7b8a0b9245271be405f0b90697092e88"
+ },
+ "Chhutki/Part4/work/takes/girl-b78fee2cca.wav": {
+  "size": 112844,
+  "mtime": 1798049665,
+  "sha256": "32d3b4cc6986d845b0f7714173ff7438dee973b12b4951102251772fe215f1d6"
+ },
+ "Chhutki/Part4/work/takes/noori-0fa764a5ed.wav": {
+  "size": 115244,
+  "mtime": 1798049694,
+  "sha256": "0a598a8d0fe36a1f91d520125f8681b847382602840c64b83180823c638f8c74"
+ },
+ "Chhutki/Part4/work/takes/noori-2212beb919.wav": {
+  "size": 182444,
+  "mtime": 1798049679,
+  "sha256": "535a52406af8fb38763c783fcba15297bfa94e0e7ac33fb431fb8edb825b7c7f"
+ },
+ "Chhutki/Part4/work/takes/noori-2eed5e1859.wav": {
+  "size": 127244,
+  "mtime": 1798049698,
+  "sha256": "605b73d0b3f792e6e5325822572e2995b5719f04e7cd09bb5380af3d4a2f3231"
+ },
+ "Chhutki/Part4/work/takes/noori-383f53c30b.wav": {
+  "size": 193244,
+  "mtime": 1798049655,
+  "sha256": "d0a44ecc2a6e951514671e10c73d8e3efb897ccab40ab1c94673cec7d7cb8436"
+ },
+ "Chhutki/Part4/work/takes/noori-3a275ff94f.wav": {
+  "size": 163244,
+  "mtime": 1798049691,
+  "sha256": "a6688015a9916a7482cb21af05a6acca82cfafcb4a5ab2091d07a6e3a5a83257"
+ },
+ "Chhutki/Part4/work/takes/noori-4132ea12f4.wav": {
+  "size": 111644,
+  "mtime": 1798049701,
+  "sha256": "ab417ffe6455cc7cea461d9451200b1ce2cb3dd80d0f804e5f797f82af0b3cc3"
+ },
+ "Chhutki/Part4/work/takes/noori-644ac9b5c5.wav": {
+  "size": 139244,
+  "mtime": 1798049683,
+  "sha256": "65ec1235b13b9f88773ac3a65089aac8b9c25ff9f7e22db8000a7c966b1b0239"
+ },
+ "Chhutki/Part4/work/takes/noori-725857e7b3.wav": {
+  "size": 120044,
+  "mtime": 1798049641,
+  "sha256": "5ed69fe619ba5a934f7d6bba8c979be48e38bb81cc5018d55844564e58a55b33"
+ },
+ "Chhutki/Part4/work/takes/noori-732495adf5.wav": {
+  "size": 154844,
+  "mtime": 1798049707,
+  "sha256": "fce3ee0080ab937235cf8248b215bf2fb11249f0ddf27669311791dea5c204ab"
+ },
+ "Chhutki/Part4/work/takes/noori-779c4e179f.wav": {
+  "size": 100844,
+  "mtime": 1798049611,
+  "sha256": "e10bbbab3687c658fff4864b2e79560d36c8a503a1c28dc3677f5b63d387db12"
+ },
+ "Chhutki/Part4/work/takes/noori-83cef0014f.wav": {
+  "size": 127244,
+  "mtime": 1798049687,
+  "sha256": "32a3207825157ff9255ce26813d21366ae208b70fd7ef3c2124dfbb5fe051ca5"
+ },
+ "Chhutki/Part4/work/takes/noori-847457d283.wav": {
+  "size": 183644,
+  "mtime": 1798049601,
+  "sha256": "15b953a9db9c9250a1bf1a886b6012b8f729000ad3cf4e03034c4d049c95411b"
+ },
+ "Chhutki/Part4/work/takes/noori-9faf97aa50.wav": {
+  "size": 181244,
+  "mtime": 1798049716,
+  "sha256": "205f2e0f30a558446b35b690cc2424a04a4175211c25a6214a87ef7f10b0a9c4"
+ },
+ "Chhutki/Part4/work/takes/noori-b7d695a695.wav": {
+  "size": 115244,
+  "mtime": 1798049668,
+  "sha256": "8b12256ec6497f288617c7f313ba0277ad8be151f3f13191095e800ad6b545f7"
+ },
+ "Chhutki/Part4/work/takes/noori-c5ea3a2ef5.wav": {
+  "size": 132044,
+  "mtime": 1798049731,
+  "sha256": "1fc1a12711a9f49bcf64d14d22e9527c461e0000197bf7df7172adb0299d8eff"
+ },
+ "Chhutki/Part4/work/takes/noori-c86db52115.wav": {
+  "size": 212444,
+  "mtime": 1798049725,
+  "sha256": "0bf3d4895fb300f55eeffa79e34b15cd22fa4de675260444d2da46e98ffc4be4"
+ },
+ "Chhutki/Part4/work/takes/noori-e24c504195.wav": {
+  "size": 169244,
+  "mtime": 1798049631,
+  "sha256": "2daf50e6cd78ebc9ead747aacbdedddf352c13c8d31ad728a07c97dcca62e941"
+ },
+ "Chhutki/Part4/work/takes/noori-f5c223adc1.wav": {
+  "size": 109244,
+  "mtime": 1798049647,
+  "sha256": "04deb31234db483d6880217bec07a8e973f54032483add387f1d645e125aa3ef"
+ },
+ "Chhutki/Part5/Chhutki-Part-5-Clean.mp4": {
+  "size": 94770995,
+  "mtime": 1798052189,
+  "sha256": "3d7d53d2d1f6693139b135393b895b1d9bf1c56fee04c260e590795babee24eb"
+ },
+ "Chhutki/Part5/Chhutki-Part-5.mp4": {
+  "size": 72440129,
+  "mtime": 1798052281,
+  "sha256": "640ccd5b54a64323fa522dfdfb7aa807c42b1aa5b3c006b04c24a2fe53383842"
+ },
+ "Chhutki/Part5/Cover.jpg": {
+  "size": 217190,
+  "mtime": 1798052283,
+  "sha256": "c652f467f289f5a401a463085518077cb697104adcefb2876562a93431d6e705"
+ },
+ "Chhutki/Part5/work/captions.jpg": {
+  "size": 717421,
+  "mtime": 1798052369,
+  "sha256": "adc7250ee79a5d6b9a0cc6789d1899bfb4bde6362534d55bea71043babc77c1f"
+ },
+ "Chhutki/Part5/work/effects.wav": {
+  "size": 7144044,
+  "mtime": 1798051822,
+  "sha256": "b3ff6c0b508d34c3434ff6f4dcaa4aa1f5b02fc9619e5db0ac6e4c930025d4ea"
+ },
+ "Chhutki/Part5/work/film0.mp4": {
+  "size": 92926464,
+  "mtime": 1798052100,
+  "sha256": "1ee3131c0c3ff98d4c2cdd0faef2330675dcf7732a32b8b72ef786598af01467"
+ },
+ "Chhutki/Part5/work/look1.jpg": {
+  "size": 139380,
+  "mtime": 1798050699,
+  "sha256": "8edea44f54460c5be6fa240c31465ec67adc47344bbdfd561894a0ceb40d4c57"
+ },
+ "Chhutki/Part5/work/master.m4a": {
+  "size": 1829793,
+  "mtime": 1798052188,
+  "sha256": "afc121da2860486071c05a07e5d187feeacb31a1b5d5d5ebff59fea453a607ec"
+ },
+ "Chhutki/Part5/work/mix.wav": {
+  "size": 7144044,
+  "mtime": 1798051826,
+  "sha256": "1548d2833c9c39d0d496c4c71c163e7d3b8b4c1e7601c1b7f80ee9a09afae390"
+ },
+ "Chhutki/Part5/work/performance.wav": {
+  "size": 3572044,
+  "mtime": 1798051812,
+  "sha256": "0d93addc059fc5dbc3430c1c1375a6010566e251c0352386d71376362ccfe9f4"
+ },
+ "Chhutki/Part5/work/proof/f0.jpg": {
+  "size": 326740,
+  "mtime": 1798050697,
+  "sha256": "3ef18af61d02bb873e4adebd6332fbe66741b6e33138d22ae6bad9d3b4c09a3c"
+ },
+ "Chhutki/Part5/work/proof/f1.jpg": {
+  "size": 332035,
+  "mtime": 1798050697,
+  "sha256": "7db4dbbb6724c0635d1329c444d3c56908a2d13aeededa0784d802d2fe9821b0"
+ },
+ "Chhutki/Part5/work/proof/f10.jpg": {
+  "size": 373544,
+  "mtime": 1798050698,
+  "sha256": "3da6e3695eb61b1a42ce3e33366f03d15234dee0bed39aa0e274f224d4b40771"
+ },
+ "Chhutki/Part5/work/proof/f11.jpg": {
+  "size": 373456,
+  "mtime": 1798050699,
+  "sha256": "921f6e1798cfc799fc26ed8301fe1dc3fcd8d5dc510d31674e4bb772b160b8b7"
+ },
+ "Chhutki/Part5/work/proof/f2.jpg": {
+  "size": 332973,
+  "mtime": 1798050697,
+  "sha256": "0652eb7dfc3568f36bdeca3017bbd69d90e83c6aafaadabae07bcd0c75da2305"
+ },
+ "Chhutki/Part5/work/proof/f3.jpg": {
+  "size": 330205,
+  "mtime": 1798050697,
+  "sha256": "25aa406b331b210f4ce9c3a8e593f9afc63b0190043b31e6ee59ac99265b29f7"
+ },
+ "Chhutki/Part5/work/proof/f4.jpg": {
+  "size": 278545,
+  "mtime": 1798050697,
+  "sha256": "03457a1c8154e00c8b133ed02e07e79490be6a26899f656b8e484dab17ee5c55"
+ },
+ "Chhutki/Part5/work/proof/f5.jpg": {
+  "size": 268647,
+  "mtime": 1798050697,
+  "sha256": "ac0fc72847a95220f98a43d786256e25840dd6ef3db49088c35375cf35aa80ea"
+ },
+ "Chhutki/Part5/work/proof/f6.jpg": {
+  "size": 250381,
+  "mtime": 1798050697,
+  "sha256": "dea69a144cf29c3857ea6f8b0c193bf2f5a1089900cad55434b080d603a55adb"
+ },
+ "Chhutki/Part5/work/proof/f7.jpg": {
+  "size": 197354,
+  "mtime": 1798050697,
+  "sha256": "40c5d756be8b5876cbb4b0078bc2a2bee539608467124bf7380fb8bbbc26ceaf"
+ },
+ "Chhutki/Part5/work/proof/f8.jpg": {
+  "size": 372009,
+  "mtime": 1798050698,
+  "sha256": "100ebb3efda61b72f76491ba9b727780ab816eeda9e8da0c494a5341946c49eb"
+ },
+ "Chhutki/Part5/work/proof/f9.jpg": {
+  "size": 373150,
+  "mtime": 1798050698,
+  "sha256": "385f9e55201b173bda532e4b74bbfd118757ee94be941a022e06f77a2f90799c"
+ },
+ "Chhutki/Part5/work/review1.jpg": {
+  "size": 356747,
+  "mtime": 1798050556,
+  "sha256": "bffaf9da49e46ba823ba2e081e85518b862701c27f28b19a06143c6b858f65df"
+ },
+ "Chhutki/Part5/work/review2.jpg": {
+  "size": 156797,
+  "mtime": 1798050556,
+  "sha256": "e4c8dafa2a6107fb4d1683811df79143b58863a8bda2eb80780d9df60e38a9af"
+ },
+ "Chhutki/Part5/work/score.wav": {
+  "size": 7144044,
+  "mtime": 1798051822,
+  "sha256": "3885d3dd6ee1fca49f31ffb1a712795c5d700d5072c938e4999e0832684a9ed8"
+ },
+ "Chhutki/Part5/work/takes/aapa-65dbee60b8.wav": {
+  "size": 134444,
+  "mtime": 1798049925,
+  "sha256": "b1b827fa8708cdccaab2e32414608e112b92c1b724e4a8daa8028b5462f7ab1f"
+ },
+ "Chhutki/Part5/work/takes/bi-0d891c88dc.wav": {
+  "size": 170444,
+  "mtime": 1798049759,
+  "sha256": "3ff330c7982891b1e76eb640800301ff99e136e5942b871bcc664feaaa765c60"
+ },
+ "Chhutki/Part5/work/takes/bi-3733bf6ea3.wav": {
+  "size": 140444,
+  "mtime": 1798049877,
+  "sha256": "3d5def9844d310383090cc9b5de25148511dec15ecd5c4dbbd45efe39d2f3fea"
+ },
+ "Chhutki/Part5/work/takes/bi-3b554480ed.wav": {
+  "size": 166844,
+  "mtime": 1798049818,
+  "sha256": "e169cb8194b3a90c6c009413412fd402b163f108da4611a3a0eab94ec08faa70"
+ },
+ "Chhutki/Part5/work/takes/bi-803a440458.wav": {
+  "size": 178844,
+  "mtime": 1798049827,
+  "sha256": "08e0607a1b40b4a61cd3eb746fafe2fdc1307a70113e7a9eff4b71c2eca1bef6"
+ },
+ "Chhutki/Part5/work/takes/bi-9481a87d32.wav": {
+  "size": 181244,
+  "mtime": 1798049839,
+  "sha256": "500467e338b65d07e15e6eabcc694a71d5872e863510413f16edd866bbc10a77"
+ },
+ "Chhutki/Part5/work/takes/bi-b22b229795.wav": {
+  "size": 222044,
+  "mtime": 1798049804,
+  "sha256": "8c5123e0a7bc95897fc6005d3a9b6783f76a7aeefcfc0d12e3b9ac8fac9c1d9f"
+ },
+ "Chhutki/Part5/work/takes/bi-b79cff9510.wav": {
+  "size": 84044,
+  "mtime": 1798049870,
+  "sha256": "6833ba41a62ae27c9f37f3a13621a2553c2d700266944a6baf362f1fb2c6fdcd"
+ },
+ "Chhutki/Part5/work/takes/bi-c453364a9d.wav": {
+  "size": 85244,
+  "mtime": 1798049930,
+  "sha256": "8b43f4b0379f41797ab3028c1164396a565d4a36994783f0631331f6dcc05160"
+ },
+ "Chhutki/Part5/work/takes/bi-f7284f0e04.wav": {
+  "size": 172844,
+  "mtime": 1798049749,
+  "sha256": "7132a43223534e7e5bc2f7f08c721d38b47adc3aaaa72b812a4a07ef0ef72dba"
+ },
+ "Chhutki/Part5/work/takes/girl-bb0bdd15ec.wav": {
+  "size": 132044,
+  "mtime": 1798049810,
+  "sha256": "9e1598c127d8f44c0a9c126621674d54a4ca0a4bd10829fb2658d74ac26e16c3"
+ },
+ "Chhutki/Part5/work/takes/noori-160f4820db.wav": {
+  "size": 208844,
+  "mtime": 1798049850,
+  "sha256": "85859e4021e3e319d531ac190d3166fca4129eb070d22dcf1493a682406baec7"
+ },
+ "Chhutki/Part5/work/takes/noori-32701910b5.wav": {
+  "size": 166844,
+  "mtime": 1798049958,
+  "sha256": "b9f0942ae3c1ff34db0aa6225db98698b55d0ac27973cc8961cc6657b8596ce9"
+ },
+ "Chhutki/Part5/work/takes/noori-32b5a59a83.wav": {
+  "size": 196844,
+  "mtime": 1798049862,
+  "sha256": "fca1748935f19aee376bfdbe379454ce01afd0376ca8fe3db4d76a2d9d30d45e"
+ },
+ "Chhutki/Part5/work/takes/noori-44b4bf5693.wav": {
+  "size": 64844,
+  "mtime": 1798049967,
+  "sha256": "c71a37f00846aea8df7152fb06dd9d445aeb3cfe095076d6709a93d8577f6a00"
+ },
+ "Chhutki/Part5/work/takes/noori-5819b12426.wav": {
+  "size": 166844,
+  "mtime": 1798049949,
+  "sha256": "e03d6010fdbaa32072e044aa074f7ec0fd0ec8133f3e1f5acd8fe867065d8b6c"
+ },
+ "Chhutki/Part5/work/takes/noori-6d8e835f8e.wav": {
+  "size": 136844,
+  "mtime": 1798049884,
+  "sha256": "c5ef4e4729a20fe77c3e4183ea7d61a333224bee133ffcea5f386ee004d67ee6"
+ },
+ "Chhutki/Part5/work/takes/noori-76101912d4.wav": {
+  "size": 76844,
+  "mtime": 1798049830,
+  "sha256": "2bd605a4c45c8f0b41f3324badb5e9b18a304f2940cfe5003eccd73b6b82b03e"
+ },
+ "Chhutki/Part5/work/takes/noori-85755a1249.wav": {
+  "size": 230444,
+  "mtime": 1798049769,
+  "sha256": "0e15403848a3f95e4772a07b0a486b6b75b0ec67c3799a7fa059ae324dde8a00"
+ },
+ "Chhutki/Part5/work/takes/noori-8e95faed22.wav": {
+  "size": 168044,
+  "mtime": 1798049776,
+  "sha256": "7b02338a86c4a8db5d1c9156e6006755bed92acbde541d4566a8e79eeb03056f"
+ },
+ "Chhutki/Part5/work/takes/noori-9970262568.wav": {
+  "size": 186044,
+  "mtime": 1798050371,
+  "sha256": "29424a23473bcd995bd195a821f255787b2691f538cc33e50e05b1c1287402cb"
+ },
+ "Chhutki/Part5/work/takes/noori-b0d6bda2fd.wav": {
+  "size": 199244,
+  "mtime": 1798049907,
+  "sha256": "13707892d330983d6ad156c13c0433ce09186ec71516aab54c283d6027d3a6d4"
+ },
+ "Chhutki/Part5/work/takes/noori-bf8d6b8814.wav": {
+  "size": 62444,
+  "mtime": 1798049961,
+  "sha256": "0107b286a008bcca46ab6d6b6ca9b9a6a6604dc46845866a9093c30ecdadc618"
+ },
+ "Chhutki/Part5/work/takes/noori-ca94d7775f.wav": {
+  "size": 94844,
+  "mtime": 1798049866,
+  "sha256": "19a8b67fe5abf2f2f218508be8c9b1b4f78b56e69819176ed9817c0fa9bb0892"
+ },
+ "Chhutki/Part5/work/takes/noori-cecb9c414c.wav": {
+  "size": 142844,
+  "mtime": 1798049785,
+  "sha256": "6cae65e6c6820553d2ae6015daa351d5e76400e1e40e3f7c6c9e67a04882c63d"
+ },
+ "Chhutki/Part5/work/takes/noori-dbaa231a3d.wav": {
+  "size": 117644,
+  "mtime": 1798049754,
+  "sha256": "a0374e87bad7054458df8aa173ae4541b40849e1490f9b202dcbc55fa738ccf8"
+ },
+ "Chhutki/Part5/work/takes/noori-f110887339.wav": {
+  "size": 68444,
+  "mtime": 1798049972,
+  "sha256": "b20ccde3a59581aec7691fdee9261a8a68c58ba209b3a01241d08e87eeec37b5"
+ },
+ "Chhutki/Part5/work/takes/noori-feb2430498.wav": {
+  "size": 146444,
+  "mtime": 1798049792,
+  "sha256": "e4cd8dd0026aba8b1358f11f1f5e94a44cc9dad852c4be4219305e77f1d1023d"
+ },
+ "Chhutki/Part6/Chhutki-Part-6-Clean.mp4": {
+  "size": 82639137,
+  "mtime": 1798086153,
+  "sha256": "de095ad4a7f58bce302405fed99c4909ce15096b3a3e8634653f83b7947cfa0c"
+ },
+ "Chhutki/Part6/Chhutki-Part-6.mp4": {
+  "size": 63408622,
+  "mtime": 1798086247,
+  "sha256": "f437424d240344286ad2d7950a1a2486d6412374efc37ba6d17e2144cd3f93ba"
+ },
+ "Chhutki/Part6/Cover.jpg": {
+  "size": 217605,
+  "mtime": 1798086266,
+  "sha256": "49cd2e523b20fd1f82b6db0a06af395c65f57221d3bd410124665dffac51ab59"
+ },
+ "Chhutki/Part6/work/captions.jpg": {
+  "size": 633944,
+  "mtime": 1798086389,
+  "sha256": "0ce03bf347a306fb094fa0e57da2880fc83f5ab9026158afacae0eceeefbe98d"
+ },
+ "Chhutki/Part6/work/effects.wav": {
+  "size": 6296044,
+  "mtime": 1798052391,
+  "sha256": "64d2104430eaf8b371b38c4b26c649eb450cabc46c06d0945df6d29c6e910a0f"
+ },
+ "Chhutki/Part6/work/film0.mp4": {
+  "size": 81008209,
+  "mtime": 1798052677,
+  "sha256": "13d24191304af6e10cb8b2b60a32292636ec4da9e7d7bb7c79a5c527f6946b5a"
+ },
+ "Chhutki/Part6/work/look1.jpg": {
+  "size": 134227,
+  "mtime": 1798051089,
+  "sha256": "09313365107c1bc6d4e0293021c219596c792cb210ed0e0086d38a9e913f03fe"
+ },
+ "Chhutki/Part6/work/master.m4a": {
+  "size": 1617898,
+  "mtime": 1798086138,
+  "sha256": "6b1bd6f33dab51534bf8c29b17ccede2a4c1b784cd9d976a095022c69a80d925"
+ },
+ "Chhutki/Part6/work/mix.wav": {
+  "size": 6296044,
+  "mtime": 1798052396,
+  "sha256": "c8007442f762a313549d85e17ba15040bea01d58d4038a3c2efe02855d2118c0"
+ },
+ "Chhutki/Part6/work/performance.wav": {
+  "size": 3148044,
+  "mtime": 1798052379,
+  "sha256": "d6283fe47fee461f184945ee8016a455b7fd4edc18b5b6ecc565fcca2a8421fb"
+ },
+ "Chhutki/Part6/work/proof/f0.jpg": {
+  "size": 301148,
+  "mtime": 1798051084,
+  "sha256": "cffaf9a546b26b31e390199edd9c9fa102d4b82a05afaf78073ef04d5fab8ad5"
+ },
+ "Chhutki/Part6/work/proof/f1.jpg": {
+  "size": 304994,
+  "mtime": 1798051084,
+  "sha256": "1df0ffce6a5b9a3093d17d63998407be3745d17fba351a69c20bb332b08f09af"
+ },
+ "Chhutki/Part6/work/proof/f10.jpg": {
+  "size": 284320,
+  "mtime": 1798051086,
+  "sha256": "a3c4052fac44be68ffe323f5df337aa8b4f3efed89004582b4f207a61c77e860"
+ },
+ "Chhutki/Part6/work/proof/f11.jpg": {
+  "size": 281821,
+  "mtime": 1798051086,
+  "sha256": "f3dc34bc351f49e4cc74d41300be4c707d6751a6cd4daa8d2885165ab3a09ec7"
+ },
+ "Chhutki/Part6/work/proof/f2.jpg": {
+  "size": 305837,
+  "mtime": 1798051085,
+  "sha256": "3885dd3defcccc2182df1cc09e3ec7a9a99668e9614f1038bdf0f5db06e40b6e"
+ },
+ "Chhutki/Part6/work/proof/f3.jpg": {
+  "size": 300059,
+  "mtime": 1798051085,
+  "sha256": "136d5c8d34bfc4cda0c7d87723a61ead8f536ad84e309d8f0ce031f764d94530"
+ },
+ "Chhutki/Part6/work/proof/f4.jpg": {
+  "size": 292606,
+  "mtime": 1798051085,
+  "sha256": "b80e0361bfed8e64b03e6fed56c2badc4ea8681e15384548a0986c1e2771589b"
+ },
+ "Chhutki/Part6/work/proof/f5.jpg": {
+  "size": 287598,
+  "mtime": 1798051085,
+  "sha256": "c14ad1269d4da656e2421c78e81553f5d3a6220a3a302b61a328411e012264e8"
+ },
+ "Chhutki/Part6/work/proof/f6.jpg": {
+  "size": 284499,
+  "mtime": 1798051085,
+  "sha256": "967b13f58f4f2d869512507127a195c06a134fce9af1f42234c78d3ab720c43c"
+ },
+ "Chhutki/Part6/work/proof/f7.jpg": {
+  "size": 281792,
+  "mtime": 1798051085,
+  "sha256": "568b06491f519b87a74215b2cfa169766f595ba85da39e88239be5d57bbcfa55"
+ },
+ "Chhutki/Part6/work/proof/f8.jpg": {
+  "size": 375444,
+  "mtime": 1798051086,
+  "sha256": "601f7384f6d8b18fd085e88635259ce5e382485439770995f3c5ecca3786e274"
+ },
+ "Chhutki/Part6/work/proof/f9.jpg": {
+  "size": 385152,
+  "mtime": 1798051086,
+  "sha256": "c0adf2930ffda9351c66a82a80dbd877822a8b646b2fe4b72e514627a1634d54"
+ },
+ "Chhutki/Part6/work/review1.jpg": {
+  "size": 332463,
+  "mtime": 1798050673,
+  "sha256": "bdd513f12bb810873c8ed20037fcbf07a566f33b2e7758e8460ac68e4784429f"
+ },
+ "Chhutki/Part6/work/review2.jpg": {
+  "size": 62771,
+  "mtime": 1798050673,
+  "sha256": "a93b32f3dff50057d52205e5e07863485a572f09e1f21d660f6e292de4014de7"
+ },
+ "Chhutki/Part6/work/score.wav": {
+  "size": 6296044,
+  "mtime": 1798052391,
+  "sha256": "446eb89306c28f4e786600d42cab7b201b75f46fcf1a1e518e459fc824c071a8"
+ },
+ "Chhutki/Part6/work/takes/aapa-ea86f57f62.wav": {
+  "size": 141644,
+  "mtime": 1798050173,
+  "sha256": "7a8e26acbcd4e850c7cf55f4ba5b0f834f88e9ee68cadca591a2eedccd9cc3eb"
+ },
+ "Chhutki/Part6/work/takes/ammi-c3e5284376.wav": {
+  "size": 187244,
+  "mtime": 1798050089,
+  "sha256": "9061e6941d2c30ecbb66bf20b1f276afc52355586b49cbb6d03e73cccaf65857"
+ },
+ "Chhutki/Part6/work/takes/bi-e1b9fcefc1.wav": {
+  "size": 141644,
+  "mtime": 1798050194,
+  "sha256": "45927bfcebb7cc181ae1f239d32d5dffb0da4ebbcaa0366fd861b5e427477394"
+ },
+ "Chhutki/Part6/work/takes/bi-ea1827ef67.wav": {
+  "size": 151244,
+  "mtime": 1798050107,
+  "sha256": "5dd7c37e62221a23c049f97fe083378a64defe96d6124d227013db3a7546d48f"
+ },
+ "Chhutki/Part6/work/takes/bi-ef32a0a00c.wav": {
+  "size": 171644,
+  "mtime": 1798050057,
+  "sha256": "15b4bde5bb2ac7787f97fd10bc59e162e9b8dfaf47810c935cebcff1a833ade4"
+ },
+ "Chhutki/Part6/work/takes/girl-0395300a2a.wav": {
+  "size": 133244,
+  "mtime": 1798050030,
+  "sha256": "018b63a4554e54d2218bbc7c363b20aeac8c6620c38cfc1f6c2124c68a8ec579"
+ },
+ "Chhutki/Part6/work/takes/girl-78cbf6c9e6.wav": {
+  "size": 206444,
+  "mtime": 1798050269,
+  "sha256": "c5ccf70732d19104a5e8f4697190da18fa5481acb6402d28ed320ab11e8af3c1"
+ },
+ "Chhutki/Part6/work/takes/noori-0794933195.wav": {
+  "size": 103244,
+  "mtime": 1798050037,
+  "sha256": "07c7443b44f51c62d0b5c7b4178cf7cb925d4e237ea2296a620b2cee18a744dd"
+ },
+ "Chhutki/Part6/work/takes/noori-112a15cc98.wav": {
+  "size": 144044,
+  "mtime": 1798050147,
+  "sha256": "583b65993c11005f614cd471481b5f3a3c64a96657dbce5c102735209d377467"
+ },
+ "Chhutki/Part6/work/takes/noori-14158da452.wav": {
+  "size": 127244,
+  "mtime": 1798050314,
+  "sha256": "543575b742c5bf7d4d429c2be171a0382d7d7213c35c0458bbf515201afa653a"
+ },
+ "Chhutki/Part6/work/takes/noori-31be955c22.wav": {
+  "size": 163244,
+  "mtime": 1798050306,
+  "sha256": "4a8624d9ba67e6c5214537a1015fb305381411b17be78fa72a3b60d15244f3a3"
+ },
+ "Chhutki/Part6/work/takes/noori-4f0acb8049.wav": {
+  "size": 138044,
+  "mtime": 1798050126,
+  "sha256": "1f43ad8e59978716a95e3112bb68f9f13dc8712ace12425eaa830885196098dc"
+ },
+ "Chhutki/Part6/work/takes/noori-50cee63a42.wav": {
+  "size": 205244,
+  "mtime": 1798049989,
+  "sha256": "2fd3fcd356ff6212103463234b8a80b2972ff159f6f8a2f702841792f765e82f"
+ },
+ "Chhutki/Part6/work/takes/noori-59efa93c01.wav": {
+  "size": 194444,
+  "mtime": 1798050228,
+  "sha256": "9830d2f962be5d34c8ddd4bf5b7645e41615d249ae2a0868b9a1271f6f3d2877"
+ },
+ "Chhutki/Part6/work/takes/noori-5b5054f434.wav": {
+  "size": 151244,
+  "mtime": 1798050077,
+  "sha256": "72655dfe2f7562b25b93424b5af2ea12d603e6ab98b634079989b9ba8a85963f"
+ },
+ "Chhutki/Part6/work/takes/noori-5ffb455d0b.wav": {
+  "size": 172844,
+  "mtime": 1798050004,
+  "sha256": "b10d303c0283a977cb641748aee68ced941d70ee0fa89c0b3be93acaa85e6688"
+ },
+ "Chhutki/Part6/work/takes/noori-8ad70d0a50.wav": {
+  "size": 142844,
+  "mtime": 1798050021,
+  "sha256": "b3cdace6f6535e79f6a3cad8651e1a6b2193b67a794b0156cec0bc804c224d25"
+ },
+ "Chhutki/Part6/work/takes/noori-9bc44bea37.wav": {
+  "size": 112844,
+  "mtime": 1798050329,
+  "sha256": "9d0c8109fbbc469f272add131a1976c06bce9434862f692afede335000e5a654"
+ },
+ "Chhutki/Part6/work/takes/noori-aca2f6f9c7.wav": {
+  "size": 100844,
+  "mtime": 1798049994,
+  "sha256": "218ab6c45d27086ef0f0f1f901df908b36a4fe7c2769a37e4154ee0ddf3fc1f2"
+ },
+ "Chhutki/Part6/work/takes/noori-c1c614852a.wav": {
+  "size": 206444,
+  "mtime": 1798050286,
+  "sha256": "b8adaa850210f57be02832b5695623125225c95731bfc70d3fa0ceef79698812"
+ },
+ "Chhutki/Part6/work/takes/noori-d917d25abc.wav": {
+  "size": 116444,
+  "mtime": 1798050067,
+  "sha256": "4808d1d5093b28f857c300950d6cfb37a65e07a033da98f3648b4ec17d9a091e"
+ },
+ "Chhutki/Part6/work/takes/noori-e8b7f27cdd.wav": {
+  "size": 140444,
+  "mtime": 1798050096,
+  "sha256": "f8a1a6df68b66554f59f96e0a8a19d7e14cd536396c11f7ee7ba06f469c62895"
+ },
+ "Chhutki/Part6/work/takes/noori-fabb6c90ee.wav": {
+  "size": 152444,
+  "mtime": 1798050117,
+  "sha256": "8cc1b31dddb3b6ff5ae508c8ad9858483ece2915b9a08d70142455818836c363"
+ },
+ "Chhutki/Part7/Chhutki-Part-7-Clean.mp4": {
+  "size": 128598883,
+  "mtime": 1798086699,
+  "sha256": "58ee49b67eb3f2e691bf723ead574c1676965782e04232d7548676ee4fe4431a"
+ },
+ "Chhutki/Part7/Chhutki-Part-7.mp4": {
+  "size": 98127816,
+  "mtime": 1798086763,
+  "sha256": "6c33b4b51dd7590665f48e109bf2a0b008f8c94e6ca247e0e752919c87ded5c0"
+ },
+ "Chhutki/Part7/Cover.jpg": {
+  "size": 213189,
+  "mtime": 1798086766,
+  "sha256": "9d61237f450d5bf1837224e3449ab387f9c077d9d6b959bd5a1c37cca909d458"
+ },
+ "Chhutki/Part7/work/captions.jpg": {
+  "size": 953515,
+  "mtime": 1798086866,
+  "sha256": "c6a2cb8378c8620fb4121d1dbde87a2e884604f8ef4501d322604dee4846e2c1"
+ },
+ "Chhutki/Part7/work/effects.wav": {
+  "size": 10276044,
+  "mtime": 1798052405,
+  "sha256": "f3f780c2b5fea2387af33cf1ce3d49bc476fac72bab7ec9eade7586426a625fe"
+ },
+ "Chhutki/Part7/work/film0.mp4": {
+  "size": 125942242,
+  "mtime": 1798086677,
+  "sha256": "bcd7b7a03d5d5c89c1c0dea4e924800b0d8e8c684f845e3e75689c986dd94348"
+ },
+ "Chhutki/Part7/work/look1.jpg": {
+  "size": 215662,
+  "mtime": 1798086544,
+  "sha256": "1d6f174cf5a477badcdc936d362c91e137abbf0715838a3b483f735df7d5edbd"
+ },
+ "Chhutki/Part7/work/master.m4a": {
+  "size": 2635207,
+  "mtime": 1798086698,
+  "sha256": "d0ed3e75c7ddb69f77dd9f47ab366955f7b42431ebda00baa4404867fc4a64ee"
+ },
+ "Chhutki/Part7/work/mix.wav": {
+  "size": 10276044,
+  "mtime": 1798052409,
+  "sha256": "948de53f6734e658d1b946466d09c5a43a5aad492632b3edfe195e2105dc53d4"
+ },
+ "Chhutki/Part7/work/performance.wav": {
+  "size": 5138044,
+  "mtime": 1798052381,
+  "sha256": "0dc8812402fd5e082b9b99a323c3089632e0d7296a8ea887088c5c3892620050"
+ },
+ "Chhutki/Part7/work/proof/f0.jpg": {
+  "size": 364369,
+  "mtime": 1798086543,
+  "sha256": "57f9067444b1b812a13b9c9f7d1597bf437532da3bf4ff4f65723d8f37b417fd"
+ },
+ "Chhutki/Part7/work/proof/f1.jpg": {
+  "size": 369262,
+  "mtime": 1798086543,
+  "sha256": "5d6c3f9529d13b97f01a87cc0f1567a5f2c59f02c64ba60b8b47be83c17b2c12"
+ },
+ "Chhutki/Part7/work/proof/f10.jpg": {
+  "size": 344420,
+  "mtime": 1798086544,
+  "sha256": "658394045dc0fad2fcf46b1ec02b8c6f89a81c1a7325d1e0abef1a3461413001"
+ },
+ "Chhutki/Part7/work/proof/f11.jpg": {
+  "size": 361414,
+  "mtime": 1798086544,
+  "sha256": "76e31c21e5514ad43b877df7e546aa30d817c4444624f802bad8f96f397695bf"
+ },
+ "Chhutki/Part7/work/proof/f12.jpg": {
+  "size": 308848,
+  "mtime": 1798086544,
+  "sha256": "1ccfb61e1b0dd9b699c42a6b2af458dc735962cde9e8d757c1dfda0ba501148d"
+ },
+ "Chhutki/Part7/work/proof/f13.jpg": {
+  "size": 366354,
+  "mtime": 1798086544,
+  "sha256": "4bc8ef83f4f55d3135ca54c9fec7e0e1be65c75948801ef3138ca5c0cff026bf"
+ },
+ "Chhutki/Part7/work/proof/f2.jpg": {
+  "size": 342120,
+  "mtime": 1798086543,
+  "sha256": "b923a55c925b39dd213fa740f40a77e13bef25499ae4e0de0013df801c365c27"
+ },
+ "Chhutki/Part7/work/proof/f3.jpg": {
+  "size": 340721,
+  "mtime": 1798086543,
+  "sha256": "42c0bedfc95f1d43b911129c4160fe33500a79dc49799f6a8423468a0baa5aa1"
+ },
+ "Chhutki/Part7/work/proof/f4.jpg": {
+  "size": 365562,
+  "mtime": 1798086543,
+  "sha256": "38a4e9142c61e23ad012b7e29833359f2ce68dbef3feba8877a7414b5a7637d7"
+ },
+ "Chhutki/Part7/work/proof/f5.jpg": {
+  "size": 395557,
+  "mtime": 1798086543,
+  "sha256": "45b83d05f6f942500f1137d4a7d27a4530c691b0454247edf90056d79eb21cb6"
+ },
+ "Chhutki/Part7/work/proof/f6.jpg": {
+  "size": 331955,
+  "mtime": 1798086543,
+  "sha256": "2947156b651166188caf7f0bee6f9e961ffc4f24387a7143a64b21498c8c6535"
+ },
+ "Chhutki/Part7/work/proof/f7.jpg": {
+  "size": 348872,
+  "mtime": 1798086544,
+  "sha256": "0a7c8a5e0be6774d80787438fecd51ef1150d6fd0291dd4c701dc239a05303b3"
+ },
+ "Chhutki/Part7/work/proof/f8.jpg": {
+  "size": 345486,
+  "mtime": 1798086544,
+  "sha256": "60895cbaf68d577576222da3088ecf793220867d4a384111ec8242dd62e8b1e1"
+ },
+ "Chhutki/Part7/work/proof/f9.jpg": {
+  "size": 359720,
+  "mtime": 1798086544,
+  "sha256": "511f55f6cea39c5754f6f0b73ce551f28e9eb14456591f40cae1af917e9bb143"
+ },
+ "Chhutki/Part7/work/review1.jpg": {
+  "size": 329668,
+  "mtime": 1798050687,
+  "sha256": "df4c03de8f748cc0448243a76f201c72785f93d75f571b8d35ef5e20b4fff4b0"
+ },
+ "Chhutki/Part7/work/review2.jpg": {
+  "size": 290005,
+  "mtime": 1798050688,
+  "sha256": "381cc8ccd330f486d05ac2ae9b95330ce094e5f5be017b1c29a8cfac63afae2f"
+ },
+ "Chhutki/Part7/work/score.wav": {
+  "size": 10276044,
+  "mtime": 1798052405,
+  "sha256": "f936eb042228b37d2eac4496fbc969a941537554bc48a9b7156f9cd597cd91b5"
+ },
+ "Chhutki/Part7/work/takes/aapa-08f22bf12b.wav": {
+  "size": 138044,
+  "mtime": 1798049985,
+  "sha256": "89d3d58e74a90d1dc2c3f40b9ad0864c08c0373f3061f244d66547ddcc7a95ea"
+ },
+ "Chhutki/Part7/work/takes/ammi-661ead2dae.wav": {
+  "size": 229244,
+  "mtime": 1798050130,
+  "sha256": "38565716421a58d8d209ae8eb8f51ff7c3ee4f58f532514be7dfca0a569aff43"
+ },
+ "Chhutki/Part7/work/takes/bi-19d559f76d.wav": {
+  "size": 206444,
+  "mtime": 1798049890,
+  "sha256": "893b0891818815f417e40e00f73d5f18e64d3d8c77ed9dbc4693139a530380c5"
+ },
+ "Chhutki/Part7/work/takes/bi-6396bbaaea.wav": {
+  "size": 169244,
+  "mtime": 1798049996,
+  "sha256": "422b8aa5e240610a17bac756503a1989721b938ef2434b2be034eaaa095f428a"
+ },
+ "Chhutki/Part7/work/takes/bi-8f7f1dc8ba.wav": {
+  "size": 84044,
+  "mtime": 1798049863,
+  "sha256": "b5974b769bdd2b2346938f9efb77e2a7fc0ac9d952d8753c9bd54b3438506188"
+ },
+ "Chhutki/Part7/work/takes/dai-f06eec676f.wav": {
+  "size": 127244,
+  "mtime": 1798050030,
+  "sha256": "120e0daf5cc8d4ef20c0d5bca4983b5e7ea40bd94b1b113c58e08cece38f67b1"
+ },
+ "Chhutki/Part7/work/takes/girl-7bb2a2a807.wav": {
+  "size": 97244,
+  "mtime": 1798050069,
+  "sha256": "75363a760843da23629838f02980a6e3cdb478f31995c65b38c68b3e54cb876a"
+ },
+ "Chhutki/Part7/work/takes/noori-04da58ea5c.wav": {
+  "size": 219644,
+  "mtime": 1798050063,
+  "sha256": "d814b02b2b769f55c36432ff609572d9e8c28605189aa230eddd2ab40d811a09"
+ },
+ "Chhutki/Part7/work/takes/noori-15a1842a75.wav": {
+  "size": 177644,
+  "mtime": 1798049917,
+  "sha256": "8facd14ccbf20574c72711b7a83c0f96ed8a24a9cc08c7a11c4b23390dbcd070"
+ },
+ "Chhutki/Part7/work/takes/noori-2279f20e8d.wav": {
+  "size": 141644,
+  "mtime": 1798049869,
+  "sha256": "565b013126fd8c9f4c040573b2cca085d5c5c06c6dabad9bb92398b567ba0c27"
+ },
+ "Chhutki/Part7/work/takes/noori-26ea90a843.wav": {
+  "size": 153644,
+  "mtime": 1798049832,
+  "sha256": "8f0830decf0f8a492cbf0e9b413fd426b26333e25f9f2af32bdd8ecf7863f884"
+ },
+ "Chhutki/Part7/work/takes/noori-3468feb85a.wav": {
+  "size": 153644,
+  "mtime": 1798050207,
+  "sha256": "1f91980fcbe6ff64588f98a54467953ad8a846280877e55dfa22999f2e1c2849"
+ },
+ "Chhutki/Part7/work/takes/noori-3649b6ae96.wav": {
+  "size": 207644,
+  "mtime": 1798050084,
+  "sha256": "2bc1cdd872733fdb946186af400596b33c3583e63395a5f448e24b341ddad2d2"
+ },
+ "Chhutki/Part7/work/takes/noori-38d09ef1bf.wav": {
+  "size": 180044,
+  "mtime": 1798049878,
+  "sha256": "3f1c642cd0b55f55df54efe4a33a4b512041d38c29d0e3f9f54da69f93983513"
+ },
+ "Chhutki/Part7/work/takes/noori-3f14890db0.wav": {
+  "size": 124844,
+  "mtime": 1798050038,
+  "sha256": "4876ba7ea6829386b85cbbcb47d9a7986f47ee8c126e334af1b8199809aabc52"
+ },
+ "Chhutki/Part7/work/takes/noori-662fa59011.wav": {
+  "size": 205244,
+  "mtime": 1798049817,
+  "sha256": "8b7485fb469ef33fa2796dbb13b03cf02080ef88179061d20a4ae1f969a2c704"
+ },
+ "Chhutki/Part7/work/takes/noori-70db220f44.wav": {
+  "size": 201644,
+  "mtime": 1798049858,
+  "sha256": "8696cf8c9d8d1ea1e659d8ca0365fc9eb8277b3cf2b78a1d170df30c81ba6dac"
+ },
+ "Chhutki/Part7/work/takes/noori-7c79907dca.wav": {
+  "size": 99644,
+  "mtime": 1798049927,
+  "sha256": "15dd4eaf90f37208084d5e442135fac6704da76336f17e55e2533968c0e2d96b"
+ },
+ "Chhutki/Part7/work/takes/noori-876c51df19.wav": {
+  "size": 140444,
+  "mtime": 1798049807,
+  "sha256": "3325d6e7c992d8e028a4a0040e15895894593743d867eeabb3b472c6ea346928"
+ },
+ "Chhutki/Part7/work/takes/noori-8f043f2811.wav": {
+  "size": 180044,
+  "mtime": 1798050251,
+  "sha256": "7227bc3e5df871b7951cf73df6387e1a92908978fc8871bec6f9a2234b0cff17"
+ },
+ "Chhutki/Part7/work/takes/noori-9da85b6da5.wav": {
+  "size": 74444,
+  "mtime": 1798049835,
+  "sha256": "e06493ae0f4c7a563d94c3b5482075d34030111fa8d68dfbd0b9ea7b95a0b020"
+ },
+ "Chhutki/Part7/work/takes/noori-9e4aa8901e.wav": {
+  "size": 99644,
+  "mtime": 1798050020,
+  "sha256": "6bc71692841d79809a57c5095c4b851bd8db58a40207d63cd96502f5b7361e77"
+ },
+ "Chhutki/Part7/work/takes/noori-a3943c9155.wav": {
+  "size": 168044,
+  "mtime": 1798050093,
+  "sha256": "2f517e280e7f2d45f70b5277d60335ee12c937a956e37e73974d84652813be68"
+ },
+ "Chhutki/Part7/work/takes/noori-a7653bba41.wav": {
+  "size": 159644,
+  "mtime": 1798050190,
+  "sha256": "2c0549d05c8a3a6e69a6828d0a96f1007a2800cae40bec3eac5842c433d3194a"
+ },
+ "Chhutki/Part7/work/takes/noori-b15dbe6274.wav": {
+  "size": 187244,
+  "mtime": 1798049800,
+  "sha256": "ba6832fbd5a47fe18968c84db9a0fc9faceabc9487acc0cd056956f4bb2fd0d3"
+ },
+ "Chhutki/Part7/work/takes/noori-b1c3551152.wav": {
+  "size": 74444,
+  "mtime": 1798049932,
+  "sha256": "a5147c41701f3e25dfaba696a5a6ea05134e38477e70b6f90baf5f11c4dffab9"
+ },
+ "Chhutki/Part7/work/takes/noori-b65fd25ce4.wav": {
+  "size": 174044,
+  "mtime": 1798050158,
+  "sha256": "4a6c5e69481816a16dec94f8e0a50a13ba439a383efba7d9c372e4ec3fd336e7"
+ },
+ "Chhutki/Part7/work/takes/noori-d698e7981c.wav": {
+  "size": 206444,
+  "mtime": 1798049962,
+  "sha256": "c147a6048a24b50e57ba60f9e19194715fd13f139f9ed8f170223c09cf05ae03"
+ },
+ "Chhutki/Part7/work/takes/noori-dcac1bfb91.wav": {
+  "size": 136844,
+  "mtime": 1798049790,
+  "sha256": "a706204fcd21598d9e4d2f8fd139703b41c26ffef635881b4d183541e7933994"
+ },
+ "Chhutki/Part7/work/takes/noori-dfafa17081.wav": {
+  "size": 182444,
+  "mtime": 1798050113,
+  "sha256": "cf0c6daa54a0ab88567afdcbc9bc0fa668aeeab936dfb72d9ea399ceb1c1b373"
+ },
+ "Chhutki/Part7/work/takes/noori-e925f5b2ba.wav": {
+  "size": 211244,
+  "mtime": 1798049847,
+  "sha256": "61aacae287950118a64739248939a9b1a7846034630c6a5add3a4239731fd661"
+ },
+ "Chhutki/Part7/work/takes/noori-ef89b39b03.wav": {
+  "size": 171644,
+  "mtime": 1798049825,
+  "sha256": "0174318db65054290031411ce56968ef0b69bcf1aedd168acb42f7111847ce0f"
+ },
+ "Chhutki/Part7/work/takes/noori-f18599e286.wav": {
+  "size": 156044,
+  "mtime": 1798049974,
+  "sha256": "ae1d6790f35dccf39659745439afeac092fe6d57f82da1ffe17f9486b41aa545"
+ },
+ "Chhutki/Part7/work/takes/noori-f354551782.wav": {
+  "size": 170444,
+  "mtime": 1798049951,
+  "sha256": "127b2180df6a9c3bc9f76c73a5d6629ec26895e43e06d2c9a3a9e6dff46c97a9"
+ },
+ "Chhutki/Part7/work/takes/noori-f6dc6c1324.wav": {
+  "size": 129644,
+  "mtime": 1798050101,
+  "sha256": "449d5b1f300523c54f863133526612bddd4e9ab61e630f8e03f7fa8b30dc4183"
+ },
+ "Chhutki/Part7/work/takes/noori-fa23b43b75.wav": {
+  "size": 175244,
+  "mtime": 1798050006,
+  "sha256": "5f11e87fbe21a646ccd7d090fe4d46dafd8805bc621c0f64a59dae5be9bed23e"
+ },
  "Chhutki/work/Cast-Hindi.mp4.jpg": {
   "size": 90952,
   "mtime": 1798047817,
@@ -9154,6 +10789,16 @@
   "mtime": 1798017634,
   "sha256": "ddab5bb2b4e841d3bb003917e1dd2fa95892ca2fc70cd533cc8a9662fcd8130e"
  },
+ "Pishach/Part3/Director/Pishachon-Ka-Gaon-Part-3-Director-ElevenLabs-Clean.mp4": {
+  "size": 189541997,
+  "mtime": 1798087493,
+  "sha256": "6781569a27b07b98f0eea4b310de318c96a0af61de0e71b7705cd4f114bbf1dd"
+ },
+ "Pishach/Part3/Director/Pishachon-Ka-Gaon-Part-3-Director-ElevenLabs.mp4": {
+  "size": 123400319,
+  "mtime": 1798087492,
+  "sha256": "7cc504fd4cf685d41fe36a3816fcfb8f045f66cccdc6a54f3d58904b34686853"
+ },
  "Pishach/Part3/Director/Pishachon-Ka-Gaon-Part-3-Director-Series-Cast-Clean.mp4": {
   "size": 188689141,
   "mtime": 1798035828,
@@ -9168,6 +10813,126 @@
   "size": 122594447,
   "mtime": 1798017634,
   "sha256": "18df9fc9a063517f130e473cbf2483dad7fa3ad4771a51b7f008caebf39b9c60"
+ },
+ "Pishach/Part3/Director/work/ElevenLabs/Effects.wav": {
+  "size": 20712044,
+  "mtime": 1798087206,
+  "sha256": "6f2b258e17f3b3ff9db431165634dacb2abe2ea1d51f6c19501983a537db16ed"
+ },
+ "Pishach/Part3/Director/work/ElevenLabs/Hindi-Dialogue.wav": {
+  "size": 10356044,
+  "mtime": 1798087118,
+  "sha256": "f84bda4dfda89275be949152ab4786b32e5a51a1721676ec8be9458078105069"
+ },
+ "Pishach/Part3/Director/work/ElevenLabs/Hindi.m4a": {
+  "size": 3549947,
+  "mtime": 1798087489,
+  "sha256": "7e46ad546409fc0b0481b968bb300237e16f2fd23c0f29311e1835973c2ed258"
+ },
+ "Pishach/Part3/Director/work/ElevenLabs/Music.wav": {
+  "size": 20712044,
+  "mtime": 1798087206,
+  "sha256": "a01058e7776e87f5ae010ea129c9c40785bf92c420078af4847b8cf85e1b9ae4"
+ },
+ "Pishach/Part3/Director/work/ElevenLabs/Soundtrack.wav": {
+  "size": 20712044,
+  "mtime": 1798087207,
+  "sha256": "937f8a1bc26e208dc45f53834b840ccea4891862e4e343ea50ba81378944d2e1"
+ },
+ "Pishach/Part3/Director/work/ElevenLabs/effects/bell.mp3": {
+  "size": 114135,
+  "mtime": 1798086552,
+  "sha256": "b3bd734ba77a2c14e66aa8542b3d43a3465c300743888b973c3e3a21c76b355e"
+ },
+ "Pishach/Part3/Director/work/ElevenLabs/effects/crack.mp3": {
+  "size": 41828,
+  "mtime": 1798086552,
+  "sha256": "58cfcac88a5f2f4fcf2e13f52edb7d5955f06dae492680769cd7f134dee55ba6"
+ },
+ "Pishach/Part3/Director/work/ElevenLabs/effects/growl.mp3": {
+  "size": 82370,
+  "mtime": 1798086552,
+  "sha256": "b038906219890d55cd2fc567a9d691a40bc27dc52bb1bd8266827636c0ce5246"
+ },
+ "Pishach/Part3/Director/work/ElevenLabs/effects/heartbeat.mp3": {
+  "size": 82370,
+  "mtime": 1798086552,
+  "sha256": "dbfb56f384428463b3aeea20b67ba5049e3d0499c84a9f8b204b9ea000ab6b4e"
+ },
+ "Pishach/Part3/Director/work/ElevenLabs/effects/rope.mp3": {
+  "size": 66070,
+  "mtime": 1798086552,
+  "sha256": "aa46e567f6ec3bed3a0baa3b6bc8dd4c8f4c77a1c3659ed995c269b6b075c2e6"
+ },
+ "Pishach/Part3/Director/work/ElevenLabs/effects/sting.mp3": {
+  "size": 66070,
+  "mtime": 1798086552,
+  "sha256": "2e131601f5da417e348cd9220acbf2018b7070ebba74326cb6a9f393680be03d"
+ },
+ "Pishach/Part3/Director/work/ElevenLabs/music/chase.mp3": {
+  "size": 498706,
+  "mtime": 1798086552,
+  "sha256": "ea16dbdb458db579476d1848fee17dc71a9e2b74ca7e9e8c92bbd52675c14529"
+ },
+ "Pishach/Part3/Director/work/ElevenLabs/music/dread.mp3": {
+  "size": 978514,
+  "mtime": 1798086552,
+  "sha256": "b37c9be1fd9d3cb544fe319f543c7860879ca6035a6329afe5d6cd7fb68fbc0d"
+ },
+ "Pishach/Part3/Director/work/ElevenLabs/music/lullaby.mp3": {
+  "size": 978514,
+  "mtime": 1798086552,
+  "sha256": "ed716a1cb3f61f312b38d3de7f89fc4214c7b10ceb8891d747333ff381757dbf"
+ },
+ "Pishach/Part3/Director/work/ElevenLabs/music/tension.mp3": {
+  "size": 738322,
+  "mtime": 1798086552,
+  "sha256": "a68a544af6baab0345a7752d2148d4ffded9dff8f51e4f93c732eb34de787aa4"
+ },
+ "Pishach/Part3/Director/work/ElevenLabs/takes/amma.mp3": {
+  "size": 175575,
+  "mtime": 1798086888,
+  "sha256": "bb935f9e2e08e48cb70a103f52afd8c83912e9011a3ccbddac35be1fe770f7eb"
+ },
+ "Pishach/Part3/Director/work/ElevenLabs/takes/boy1.mp3": {
+  "size": 237015,
+  "mtime": 1798086847,
+  "sha256": "04461b227fd9942779359630684d8ddfe36264dd730117127d62786c101773aa"
+ },
+ "Pishach/Part3/Director/work/ElevenLabs/takes/boy2.mp3": {
+  "size": 232000,
+  "mtime": 1798086846,
+  "sha256": "490fce8b4f7a92fb7aaac8cc27be4f37107dcf197906a43dc84afaf5e70cd4b4"
+ },
+ "Pishach/Part3/Director/work/ElevenLabs/takes/boy3.mp3": {
+  "size": 261257,
+  "mtime": 1798086872,
+  "sha256": "3feea7043045a4ef8385f803a6a25401718ce8d34209e16f51ccf3772e98affe"
+ },
+ "Pishach/Part3/Director/work/ElevenLabs/takes/boy4.mp3": {
+  "size": 307650,
+  "mtime": 1798086913,
+  "sha256": "353944939da4a29a2f49efa5ab1bae81218b9a43472c35c6c9cfe3613bc288bd"
+ },
+ "Pishach/Part3/Director/work/ElevenLabs/takes/boy5.mp3": {
+  "size": 293440,
+  "mtime": 1798086913,
+  "sha256": "fb5a07c26a333fc9174f94414d1e8edde74d7606f31458f5b5c0dcfe8432b47a"
+ },
+ "Pishach/Part3/Director/work/ElevenLabs/takes/boy6.mp3": {
+  "size": 395840,
+  "mtime": 1798086946,
+  "sha256": "0703fe0adc026ac02d9129def7eac5c17b72f9c53333e9f5ab41ec4b6897729b"
+ },
+ "Pishach/Part3/Director/work/ElevenLabs/takes/chief.mp3": {
+  "size": 163036,
+  "mtime": 1798086872,
+  "sha256": "d45aec5dfb317a0777c15d6bbf494fe8a7de321250d4761d04c74d5335544fcd"
+ },
+ "Pishach/Part3/Director/work/ElevenLabs/takes/nana.mp3": {
+  "size": 116643,
+  "mtime": 1798086888,
+  "sha256": "a53cac8731cf641e980bab6c24a28018f15c99e6698ddd0e57907d6d09245c6a"
  },
  "Pishach/Part3/Director/work/Hindi.mp4": {
   "size": 119828663,

@@ -10,7 +10,7 @@ def meter(p):
 def sound():
  own=PART/'sound'/'final.wav';mix=own if own.exists() else W/'mix.wav' # A finished mix replaces everything.
  gain=-16-meter(mix)[0]
- ff('-i',mix,'-af',f'aresample=48000,volume={gain:.2f}dB,alimiter=limit=0.81:attack=5:release=75:level=false:latency=true,apad','-t',clock()['total'],'-c:a','aac','-b:a','192k',W/'master.m4a')
+ ff('-i',mix,'-af',f'aresample=48000,volume={gain:.2f}dB,alimiter=limit=0.81:attack=5:release=75:level=false:latency=true,apad','-t',clock()['total'],'-ac','2','-c:a','aac','-b:a','192k',W/'master.m4a')
 def film(target,captions):
  v=['-vf','ass=work/Hindi.ass:shaping=complex','-c:v','libx264','-preset','veryfast','-crf','16','-pix_fmt','yuv420p'] if captions else ['-c:v','copy']
  ff('-i',W/'film0.mp4','-i',W/'master.m4a','-map','0:v','-map','1:a',*v,'-c:a','copy','-metadata:s:a:0','language=hin','-metadata',f'title=छुटकी के दो दाँत • भाग {"०१२३४५६७"[NUMBER]}','-t',clock()['total'],'-movflags','+faststart',target)

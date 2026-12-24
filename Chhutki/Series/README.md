@@ -38,5 +38,6 @@ Two things in the story depend on the sound. The thief must repeat a borrowed li
 | `titles.py` | Captions, subtitles and cover lettering |
 | `sets.js`, `stage.js`, `direct.js` | Places and props, acting helpers, cameras |
 | `part2.js` to `part7.js` | The shots of each part, one entry per line |
-| `render.mjs` | Frames through Chrome: `node Chhutki/Series/render.mjs 5 cues 7 19` draws a proof sheet |
+| `render.mjs` | Frames through Chrome: `node Chhutki/Series/render.mjs 5 cues 7 19` draws a proof sheet, `7 full second` redraws only the second half |
+| `listen.py` | Transcribes the voices with the local recogniser |
 | `finish.py`, `verify.py` | Masters, then checks on the finished files |

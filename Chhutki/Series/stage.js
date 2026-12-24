@@ -108,9 +108,11 @@ export function reset(t){
 }
 const MOODS={room:[0xffc09a,2.2,2.32,[-.67,-.47,1.4],0x6a303a,.133,NIGHT,1.22],night:[0x9ec4ff,1.2,.45,[-.67,-.47,1.4],0x243664,.133,NIGHT,1.22],
  well:[0xffb98c,1.75,2.6,[.1,-.95,.55],0x2c1d3f,.09,0x0d0b1f,1.05],deep:[0x8fb6ff,1.15,.7,[0,-.6,.6],0x120f2a,.2,0x070614,.95],water:[0x9fe0ff,1.7,.3,[0,-.8,2],0x0f4866,.085,0x0c3550,1.7],dawn:[0xffd9a6,2.7,1.3,[-1.2,-1,1.8],0xf0a27a,.075,0xf4b184,1.75]}
+/** First light: violet overhead, so the handle stays readable, down to peach at the rooftops. */
+const morningSky=(()=>{const c=document.createElement('canvas');c.width=4;c.height=512;const x=c.getContext('2d'),g=x.createLinearGradient(0,0,0,512);for(const [at,color] of [[0,'#4a3f78'],[.16,'#6d4f86'],[.34,'#c4748a'],[.52,'#f4b184'],[1,'#f4b184']])g.addColorStop(at,color);x.fillStyle=g;x.fillRect(0,0,4,512);const t=new T.CanvasTexture(c);t.colorSpace=T.SRGBColorSpace;return t})()
 export function mood(name,flare=1){
  const [k,i,f,p,fog,dens,bg,amb]=MOODS[name];key.color.set(k);key.intensity=i;fire.intensity=(f+.12*sin(time*26))*flare;fire.position.set(...p)
- scene.fog.color.set(fog);scene.fog.density=dens;scene.background=new T.Color(bg);sky.intensity=amb
+ scene.fog.color.set(fog);scene.fog.density=dens;scene.background=name==='dawn'?morningSky:new T.Color(bg);sky.intensity=amb
 }
 /** Put someone on stage. arm picks a pose; turn rotates the whole body; lean tips it. */
 export function act(id,p={},x=0,y=0,{arm:kind,turn=0,lean=0,size=SIZE[id]??1,z=0,flip=0}={}){

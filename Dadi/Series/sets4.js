@@ -1,0 +1,56 @@
+// Part 4: the vigil on the roof, whoever stands on the stairs, and what Dadi remembers.
+import * as T from 'three'
+import {G,M,O,L,S,F,V,PI,cos,sin,grid,halo,set,box,flames,now} from './stage.js'
+import {heavens,lantern,charpai} from './sets.js'
+import {COLORS,ring,sleeper} from './cast.js'
+import {kesarBride,youngDadi} from './cast3.js'
+const rnd=i=>{const v=sin(i*91.7+2.3)*43758.5453;return v-Math.floor(v)},list=(n,f)=>Array.from({length:n},(_,i)=>f(i/(n-1),i))
+// --- The night before the new moon: a thin crescent in place of the full moon ---
+heavens.children.filter(m=>m.position.y>9.7&&Math.hypot(m.position.x-1.35,m.position.z-4.35)<.45).forEach(m=>heavens.remove(m))
+{L(heavens,list(25,u=>{const a=(u-.5)*PI*1.12-.35;return [1.12+.33*cos(a),9.9,4.3+.33*sin(a)]}),.068,'fffede',[.03,.6,.95,1,.95,.6,.03]);halo(heavens,[1.35,9.95,4.3],0x9fc0ff,1.7)}
+// --- The lantern on a stool by his pillow ---
+export const stool=set('stool');for(const [x,y] of [[-.13,-.11],[.13,-.11],[-.13,.11],[.13,.11]])L(stool,[[x*1.1,y*1.1,0],[x,y,.5]],.016,'5a3220');box(stool,0,0,.51,.34,.3,.03,'7d4a2c');const before=flames.length;lantern(stool,[0,0,.525],1.15);export const flame=flames[before]
+// --- Someone on the stairs. A woman's outline in the dark, with her feet the wrong way round ---
+export const caller=set('caller');{const c='111b46',e='3f5cae';F(caller,[[.05,.27,.2],[.12,.265,.195],[.5,.225,.165],[.85,.165,.125],[1.0,.15,.11],[1.2,.18,.12],[1.3,.13,.09],[1.4,.06,.06]],c,.03);F(caller,[[.045,.275,.205],[.075,.273,.203]],e)
+ for(const d of [-1,1]){L(caller,[[d*.17,0,1.24],[d*.24,.01,1.0],[d*.22,-.05,.78],[d*.2,-.07,.68]],.036,c,[1.2,1,.8,.6]);for(let i=0;i<5;i++)O(caller,[d*(.045+.018*i),.16+.004*i,.03],[.011,.05,.014],e);O(caller,[d*.08,-.1,.03],[.034,.06,.03],e);for(let k=0;k<3;k++)O(caller,[d*(.215-.004*k),-.055-.004*k,.74+.022*k],[.04,.04,.007],'8a7436');for(const q of [.05,.12,.18])S(caller,[[d*q*1.25,-.19+.35*q,.12],[d*q*1.1,-.165+.3*q,.5],[d*q*.7,-.13+.2*q,.9]],.0035,e)}
+ grid(caller,22,48,(i,j)=>{const v=i/22,a=PI*2*j/48,k=Math.min(1,v*2.3);return [sin(a)*(.01+.15*Math.sin(k*PI/2)+.09*v),.02-cos(a)*(.01+.15*Math.sin(k*PI/2)+.05*v),1.715-.24*k*k-.55*Math.max(0,v-.4)]},c)
+ L(caller,list(30,u=>{const a=(u-.5)*2.4;return [sin(a)*.19,.02-cos(a)*.165,1.44-.03*cos(a*2)]}),.004,e)}
+// --- Dadi's hand over his mouth. The mouth is at the origin ---
+export const quiet=set('her hand');{const {skin,trim}=COLORS.dadi;L(quiet,[[.62,-.12,-.42],[.4,-.12,-.24],[.2,-.075,-.07],[.1,-.04,-.012]],.042,skin,[1.2,1.05,.85,.8]);O(quiet,[.075,-.034,.0],[.054,.03,.05],skin)
+ for(let i=0;i<4;i++){const z=.036-.0235*i;L(quiet,[[.06,-.045,z],[.005,-.054,z+.004],[-.05+.008*Math.abs(i-1.4),-.036,z+.006]],.0138,skin,[1.1,1,.85]);S(quiet,[[.004,-.069,z+.012],[.004,-.0695,z+.004],[.004,-.069,z-.004]],.0011,'8b4a3a')}
+ L(quiet,[[.105,-.04,.03],[.108,-.05,.06],[.1,-.045,.085]],.0145,skin,[1.1,1,.8]);for(let j=0;j<3;j++){const r=ring(quiet,[.24+.022*j,-.086-.006*j,-.104-.017*j],.048,.0058,j===1?trim:'f4ead6');r.quaternion.setFromUnitVectors(V(0,0,1),V(.75,-.15,-.6).normalize())}}
+// --- The village forty years ago ---
+export const old=set('old village');box(old,0,5,-.05,16,14,.1,'c99c68');const MUD=['c08c5c','b57f52','c99a68']
+for(const [i,[x,y,q]] of [[-1.35,3.1,1],[1.45,3.5,1.1],[.2,5.6,1.2],[-2.9,5.2,1.1],[3.0,5.8,1.2]].entries()){F(old,[[0,.78*q,.7*q,y,x],[.5*q,.76*q,.68*q,y,x],[1.0*q,.72*q,.64*q,y,x]],MUD[i%3]);F(old,[[.86*q,1.02*q,.92*q,y,x],[.94*q,1.0*q,.9*q,y,x],[1.35*q,.5*q,.45*q,y,x],[1.72*q,.05,.05,y,x]],'9a7440',.03);F(old,[[.86*q,1.025*q,.925*q,y,x],[.9*q,1.022*q,.922*q,y,x]],'7a5a30',.03)
+ const f=y-.7*q;box(old,x,f+.01,.36*q,.34*q,.06,.72*q,'4a2f22');for(const d of [-1,1])for(let k=0;k<4;k++)O(old,[x+d*(.27+.07*k)*q,f+.03+.03*k*k*.35,.5*q+.1*(k%2)],[.022,.012,.022],'f6ead2')}
+L(old,[[-2.35,4.2,0],[-2.3,4.2,.9],[-2.2,4.2,1.7]],.13,'6b4a30',[1.3,1,.8]);for(const [x,z,q] of [[-2.3,2.2,.7],[-1.75,2.0,.45],[-2.8,1.95,.5],[-2.1,2.75,.5]])O(old,[x,4.3,z],[q,.4,q*.7],'7c8a48')
+export const garland=set('garland');for(let k=0;k<3;k++)L(garland,list(16,u=>[-1.2+.8*(k+u),.5,2.02-.15*sin(PI*u)]),.007,'7a8a3c');for(let i=0;i<48;i++){const u=(i%16+.5)/16,k=Math.floor(i/16);O(garland,[-1.2+.8*(k+u),.49,2.02-.15*sin(PI*u)],[.034,.028,.032],i%3?'f0932b':'f6c33c')}for(let k=0;k<4;k++)for(let i=0;i<4;i++)O(garland,[-1.2+.8*k,.49,1.97-.06*i],[.034,.028,.032],i%2?'f6c33c':'e8762b')
+/** Kesar while she lived, and Dadi as a young woman. */
+export const alive=kesarBride(set('Kesar alive')),witness=youngDadi(set('young Dadi')),then=[alive.g.parent,witness.g.parent];alive.show(true)
+// --- The well-used water ---
+const pot=(g,x,y,z,q,c)=>{F(g,[[z,.05*q,.05*q,y,x],[z+.05*q,.13*q,.13*q,y,x],[z+.14*q,.175*q,.175*q,y,x],[z+.23*q,.14*q,.14*q,y,x],[z+.28*q,.075*q,.075*q,y,x],[z+.32*q,.085*q,.085*q,y,x],[z+.335*q,.1*q,.1*q,y,x]],c)}
+const SICK='6f8a3c',SICKLIGHT='93a94c'
+export const ghat=set('water place');box(ghat,0,1.9,-.09,8,2.6,.14,'b08a5e');box(ghat,0,.46,-.08,8,.34,.2,'9a7750');for(let i=0;i<9;i++)box(ghat,-3.6+.9*i,.46,.021,.012,.34,.004,'7a5a3c');box(ghat,0,-2.2,-.2,8,5,.04,'5a7340')
+for(let i=0;i<26;i++)O(ghat,[-1.5+3*rnd(i),-1.6+1.75*rnd(i+30),-.175],[.05+.09*rnd(i+7),.03+.05*rnd(i+5),.004],i%3?SICK:SICKLIGHT);for(let i=0;i<5;i++)L(ghat,[[-1.2+.6*i,.22,-.17],[-1.18+.6*i,.21,.1],[-1.12+.6*i,.2,.3+.1*(i%2)]],.012,'6a7a3a',[1,1,.2])
+pot(ghat,.52,.5,.02,1.1,'b4532f');pot(ghat,-.62,.56,.02,.95,'a5482a')
+export const dipper=G(ghat,'pot in the water');pot(dipper,0,0,-.1,1.15,'c0603a');for(let i=0;i<9;i++){const a=(i-4)*.33;O(dipper,[.202*sin(a),-.202*cos(a),.065],[.012,.006,.012],'f6ead2')}O(dipper,[0,0,.278],[.1,.1,.004],SICK)
+// --- Children on mats, each with a cup of that water ---
+export const ward=set('sick children');box(ward,0,.6,-.05,6,6,.1,'a87f54');for(const [i,[y,c]] of [[-.05,'d9b45a'],[.56,'c77a5e'],[1.17,'6f9a8c']].entries()){box(ward,.18,y,.012,1.35,.46,.02,i%2?'b9955a':'c9a467');for(let k=0;k<9;k++)box(ward,-.42+.15*k,y,.024,.02,.46,.004,'8d6a3a');const s=sleeper(ward,c,{seed:1+i*2,skin:'c99068',hair:'241a2b',long:.86,feet:false});s.position.set(-.34,y,.02);s.scale.setScalar(.92);box(s,.005,0,.187,.075,.13,.014,'f1e7d3');F(ward,[[.02,.035,.035,y-.02,-.62],[.05,.05,.05,y-.02,-.62],[.09,.036,.036,y-.02,-.62],[.115,.05,.05,y-.02,-.62]],'d99a3c');O(ward,[-.62,y-.02,.114],[.044,.044,.004],SICKLIGHT)}
+// --- The men with torches. Nobody has a face ---
+export const mob=set('torches');box(mob,0,4,-.05,14,12,.1,'2a141c')
+const torch=(x,y,z)=>{const g=G(mob,'torch',[x,y,z]);L(g,[[0,0,-.42],[0,0,0]],.019,'3a2018');O(g,[0,0,.02],[.036,.036,.045],'5a2a1a');const f=G(g,'flame',[0,0,.05]);flames.push(f);F(f,[[0,.03,.03],[.06,.052,.052],[.15,.03,.03],[.27,.001,.001]],'ff9a3c');F(f,[[.0,.02,.05,-.03],[.05,.03,.03,-.035],[.15,.001,.001,-.03]],'fff0a0');halo(f,[0,-.12,.1],0xff7a2f,1.5)}
+const man=(x,y,h,c,t,up)=>{F(mob,[[0,.2*h,.15*h,y,x],[.5*h,.21*h,.15*h,y,x],[1.0*h,.2*h,.13*h,y,x],[1.28*h,.21*h,.12*h,y,x],[1.38*h,.09*h,.08*h,y,x],[1.44*h,.055*h,.055*h,y,x]],c);O(mob,[x,y,1.55*h],[.092*h,.09*h,.115*h],'1c0c14');for(let k=0;k<4;k++)L(mob,list(9,u=>[x+.105*h*cos(PI*u),y-.09*h*sin(PI*u)-.01,(1.61+.028*k)*h+.02*h*sin(PI*u+k)]),.021*h,t);O(mob,[x,y+.01,1.69*h],[.095*h,.09*h,.05*h],t)
+ for(const d of [-1,1])if(d===up){L(mob,[[x+d*.19*h,y,1.25*h],[x+d*.31*h,y-.06,1.3*h],[x+d*.3*h,y-.1,1.56*h]],.043*h,c,[1.2,1,.75]);O(mob,[x+d*.3*h,y-.11,1.58*h],[.04*h,.04*h,.045*h],'1c0c14');torch(x+d*.3*h,y-.13,1.58*h+.3)}else L(mob,[[x+d*.19*h,y,1.25*h],[x+d*.26*h,y,1.0*h],[x+d*.22*h,y-.06,.8*h]],.043*h,c,[1.2,1,.75])}
+for(const [x,y,h,c,t,up] of [[-.92,1.5,.98,'2c1520','46202a',-1],[.9,1.45,1.02,'2c1520','3e1c28',1],[-.5,2.1,1.04,'241019','381a24',-1],[.52,2.2,1,'241019','42202a',1],[1.5,2.7,1,'1e0d16','30151f',1],[-1.55,2.6,1.02,'1e0d16','30151f',-1]])man(x,y,h,c,t,up)
+// Grandfather, in front: a white shawl, a pale turban, a moustache and a stick.
+man(0,.75,1.08,'3a1c26','c9b08a',0);{const y=.75;grid(mob,18,20,(i,j)=>{const a=-1.5+3*j/20,u=i/18;return [.255*sin(a)*(1-.1*u),y-.175*cos(a)-.012*sin(j*1.7),1.47-.62*u-.07*Math.abs(sin(a))]},'b89f7c');const sk='9a6246',grey='c9bdb0';O(mob,[0,y-.012,1.662],[.1,.1,.125],sk);for(const d of [-1,1]){O(mob,[d*.1,y+.01,1.66],[.016,.02,.03],sk);L(mob,[[d*.018,y-.108,1.69],[d*.045,y-.11,1.7],[d*.076,y-.085,1.684]],.0085,grey,[.8,1,.3]);O(mob,[d*.042,y-.101,1.671],[.019,.009,.0085],'3a1f1c');L(mob,[[d*.02,y-.112,1.676],[d*.042,y-.115,1.68],[d*.064,y-.103,1.672]],.0042,'6d3f30')}L(mob,[[0,y-.112,1.685],[0,y-.13,1.655],[0,y-.127,1.64]],.011,'8a5440',[.6,1,1.2]);for(let i=0;i<13;i++){const a=(i-6)*.23;L(mob,[[.092*sin(a),y-.012-.098*cos(a),1.625-.012*cos(a*2)],[.09*sin(a),y-.02-.108*cos(a),1.57],[.05*sin(a),y-.03-.085*cos(a),1.5-.05*cos(a)]],.017,i%3?grey:'e6dccf',[.7,1,.15])}for(const d of [-1,1])L(mob,[[0,y-.126,1.632],[d*.035,y-.124,1.627],[d*.07,y-.1,1.605]],.012,'e6dccf',[1,1,.2]);L(mob,[[.3,y-.22,0],[.29,y-.22,.6],[.28,y-.22,1.12]],.016,'5a3220');O(mob,[.28,y-.22,1.14],[.03,.03,.03],'7d4a2c');L(mob,[[.205,y,1.33],[.32,y-.06,1.15],[.285,y-.2,1.09]],.045,'3a1c26',[1.2,1,.8]);O(mob,[.283,y-.215,1.09],[.045,.045,.04],'2a141c')}
+// --- The edge of the pond, a rope and her veil ---
+export const edge=set('edge');box(edge,0,1.35,-.06,8,2.1,.12,'4a2a34');box(edge,0,.24,-.12,8,.22,.12,'3a1f2a');for(let i=0;i<9;i++)box(edge,-2+.5*i,1.35,.002,.01,2.1,.004,'321a24')
+export const line=G(edge,'rope');const twist=(pts,g=line)=>{L(g,pts,.02,'c9a467');const c=new T.CatmullRomCurve3(pts.map(p=>V(...p)));for(let i=0;i<46;i++){const p=c.getPointAt((i+.5)/46);O(g,[p.x,p.y-.006,p.z+.008],[.011,.008,.017],'9a7440')}}
+twist([[-.02,-1.1,-.2],[-.02,-.3,-.17],[0,.08,-.1],[.02,.16,.02],[.05,.5,.024],[.14,.9,.024],[.05,1.3,.024],[-.2,1.8,.024],[-.1,2.6,.024],[.1,3.6,.024]])
+export const slipped=G(edge,'veil on the stone');grid(slipped,24,34,(i,j)=>{const x=(j/34-.5)*.62,y=.62*(i/24)-.02;return [x+.05*sin(y*9),y,.02+.022*Math.abs(sin(x*15+y*8))+.012*sin(y*30)]},'b0203a');for(const k of [0,1])L(slipped,list(26,u=>{const y=.62*u-.02,x=(k-.5)*.62;return [x+.05*sin(y*9),y,.024+.022*Math.abs(sin(x*15+y*8))+.012*sin(y*30)]}),.009,'f6b746')
+export const adrift=set('veil on the water');grid(adrift,34,44,(i,j)=>{const u=i/34-.5,v=j/44-.5,w=1+.16*sin(v*9+1);return [v*1.05*w,u*.62*(1+.2*sin(v*7)),.006+.012*sin(v*16+u*8)+.009*sin(u*21)]},'b0203a');for(const k of [-.5,.5])L(adrift,list(34,q=>{const v=q-.5,w=1+.16*sin(v*9+1);return [v*1.05*w,k*.62*(1+.2*sin(v*7)),.012+.012*sin(v*16+k*8)]}),.01,'f6b746');for(let i=0;i<24;i++){const v=rnd(i)-.5,u=rnd(i+50)-.5;O(adrift,[v*1.0,u*.52,.022+.012*sin(v*16+u*8)],[.011,.011,.004],'ffd98a')}
+// --- The same water in a brass bowl ---
+export const bowl=set('bowl');box(bowl,0,.5,-.02,5,5,.04,'8d6a45');F(bowl,[[0,.09,.09],[.03,.16,.16],[.1,.21,.21],[.15,.2,.2],[.165,.215,.215]],'d99a3c');O(bowl,[0,0,.15],[.196,.196,.004],SICK);for(let i=0;i<16;i++){const a=i*2.4,r=.16*Math.sqrt(rnd(i+3));O(bowl,[r*cos(a),r*sin(a),.156],[.009+.012*rnd(i),.007+.007*rnd(i+8),.002],i%3?SICKLIGHT:'4d6128')}
+const bowlRings=[0,1,2].map(()=>{const m=M(bowl,new T.TorusGeometry(1,.022,6,50),'c4d48a',[.02,-.01,.158]);m.userData.moves=true;return m})
+export function swirl(){bowlRings.forEach((m,i)=>{const u=(now()*.8+i/3)%1;m.scale.set(.02+.15*u,.02+.15*u,.1);m.visible=u<.95})}

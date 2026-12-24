@@ -1,0 +1,19 @@
+﻿[Script Info]
+ScriptType: v4.00+
+PlayResX: 720
+PlayResY: 1280
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Story,Nirmala UI,65,&H00E4F3FF,&H00FFFFFF,&H000D0616,&H52000000,-1,0,0,0,100,100,0,0,1,5,1,2,20,20,200,1
+Style: Mark,Arial,32,&H3BFFFFFF,&H00FFFFFF,&H50150C12,&H8C000000,-1,0,0,0,100,100,0,0,1,1.6,1,8,0,0,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.13,0:00:02.92,Story,,0,0,0,,{\an5\pos(360,150)\fs46\1c&HF3F8FF&\bord4\fad(200,150)}अब तक की कहानी
+Dialogue: 0,0:01:01.79,0:01:06.83,Story,,0,0,0,,{\an5\pos(360,1010)\fs74\1c&H30CEFF&\bord5\fad(80,0)}भाग ४ के लिए
+Dialogue: 0,0:01:03.30,0:01:06.83,Story,,0,0,0,,{\an5\pos(178,1130)\p1\1c&H30CEFF&\3c&HF3F8FF&\bord5\shad0\fad(60,0)\fscx40\fscy40\t(0,130,\fscx108\fscy108)\t(130,230,\fscx100\fscy100)\t(1500,1590,\fscx90\fscy90)\t(1590,1740,\fscx100\fscy100)}m 52 0 l 218 0 b 247 0 270 29 270 52 b 270 75 247 104 218 104 l 52 104 b 23 104 0 75 0 52 b 0 29 23 0 52 0
+Dialogue: 0,0:01:03.30,0:01:06.83,Story,,0,0,0,,{\an5\pos(178,1130)\fs54\1c&H160D0D&\bord0\shad0\fad(60,0)\fscx40\fscy40\t(0,130,\fscx108\fscy108)\t(130,230,\fscx100\fscy100)\t(1500,1590,\fscx90\fscy90)\t(1590,1740,\fscx100\fscy100)}फ़ॉलो करें
+Dialogue: 0,0:01:03.80,0:01:06.83,Story,,0,0,0,,{\an5\pos(508,1130)\p1\1c&H2A22D8&\3c&HF3F8FF&\bord5\shad0\fad(60,0)\fscx40\fscy40\t(0,130,\fscx108\fscy108)\t(130,230,\fscx100\fscy100)\t(1450,1540,\fscx90\fscy90)\t(1540,1690,\fscx100\fscy100)}m 52 0 l 288 0 b 317 0 340 29 340 52 b 340 75 317 104 288 104 l 52 104 b 23 104 0 75 0 52 b 0 29 23 0 52 0
+Dialogue: 0,0:01:03.80,0:01:06.83,Story,,0,0,0,,{\an5\pos(508,1130)\fs50\1c&HFFFFFF&\bord0\shad0\fad(60,0)\fscx40\fscy40\t(0,130,\fscx108\fscy108)\t(130,230,\fscx100\fscy100)\t(1450,1540,\fscx90\fscy90)\t(1540,1690,\fscx100\fscy100)}सब्सक्राइब करें

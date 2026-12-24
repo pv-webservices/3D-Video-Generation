@@ -1,0 +1,37 @@
+# आज मुझे मत रोकना	Do not stop me tonight
+@ 52 sad
+recap	केसर को गाँव ने / तालाब में खोया था।	The village lost Kesar / to the pond.	0.35	0.25	drip@.4 drip@1.3
+recap	और दादी चुप रही थीं।	And Grandma had kept silent.	0.1	0.5	heart@.6
+@ 52 sad
+dadi	आज रात / मुझे मत रोकना।	Tonight, / do not stop me.	0.35	0.25	gust@.1*.4 bells@.3*.4
+dadi	चाहे कुछ भी हो।	Whatever happens.	0.1	0.6	heart@e.2
+@ 46 still
+narr	आधी रात को / गाँव की लालटेनें	At midnight / the village lanterns	0.35	0.05	gust@.2*.6 hush@1
+narr	एक एक करके / बुझ गईं।	went out / one by one.	0.05	0.4	gust@.1*.5 gust@.9*.6 gust@e.05*.7
+narr	आख़िरी हमारी थी।	Ours was the last.	0.2	0.8	heart@.5 gust@e.1*1.1 hush@e.35
+@ 46 dread
+kesar	छोटू...	Chhotu...	0.6	0.9	drip@.2 drip@e.15 heart@e.4
+@ 52 sad
+narr	दादी ने आख़िरी बार / मेरी चप्पल सिरहाने रखी।	For the last time, Grandma / put my slippers by my pillow.	0.2	0.35	cloth@.6 thud@e-.2*.3
+narr	फिर अपनी उतार दी।	Then she took off her own.	0.1	0.5	cloth@.4 thud@e-.1*.35
+dadi	गुनाह मेरा था, / केसर।	The guilt was mine, / Kesar.	0.25	0.35	drip@.6
+dadi	चुप मैं रही थी। / बच्चे को छोड़ दे।	I kept silent. / Let the child go.	0.1	0.6	sob@e.05*.4
+@ 49 tense
+narr	और दादी ने अपना पैर / नीचे लटका दिया।	And Grandma let her foot / hang down.	0.25	0.7	creak@.3*.7 cloth@1 heart@e.1
+narr	मैं उन्हें / रोकना चाहता था।	I wanted / to stop her.	0.15	0.3	heart@.3 heart@1.2
+narr	पर आज का नियम / यही था।	But that was / tonight’s rule.	0.1	0.5	heart@.6
+@ 52 sad
+narr	फिर किसी ने दादी को / चप्पल पहनाई।	Then someone slipped / a sandal on her foot.	0.3	0.25	drip@.3 bells@.8*.5
+narr	धीरे से। / प्यार से।	Slowly. / With love.	0.1	0.6	bells@.3*.4 thud@e.05*.25
+dulhan	अब चुप मत रहना, / दीदी।	Do not stay silent now, / sister.	0.45	0.8	splash@.1*.3 bells@.2*.4
+dadi	पैर नीचे मत करना, / बेटा।	Keep your feet up, / child.	0.3	3.0	sob@e.2*.3 bells@e.95*.5 bells@e1.7*.4 bells@e2.4*.3
+@ 55 sad
+narr	सुबह तालाब का पानी / साफ़ था।	By morning / the pond was clear.	0.5	0.4	birds@.2 birds@1.4*.7
+narr	केसर फिर कभी / नहीं आई।	Kesar never / came again.	0.15	0.4	splash@.4*.25
+narr	और दादी भी नहीं।	And neither did Grandma.	0.2	1.0	gust@.3*.4
+narr	आज मेरी बेटी / इसी छत पर सोती है।	Now my daughter sleeps / on this same roof.	0.45	0.35	cloth@.3*.6 bells@.6*.3
+narr	चप्पल मैं सिरहाने / रखना भूल जाता हूँ।	I forget to put her slippers / by her pillow.	0.15	0.35
+narr	फिर भी हर सुबह / चप्पल सीधी रखी होती है।	Yet every morning / they are set straight.	0.15	3.4	birds@.4*.6 drip@e.3*.8 cloth@e1.3 gust@e1.5*.5 cloth@e2.1
+narr	आपकी दादी की / कौन सी बात आपको / आज भी याद है?	What did your grandma / say to you / that you still remember?	0.3	0.35	birds@.8*.6
+narr	कमेंट में बताइए।	Tell us in the comments.	0.1	0.25
+outro	ऐसी और कहानियों के लिए / फ़ॉलो और सब्सक्राइब ज़रूर करें।	For more stories like this, / follow and subscribe.	0.1	1.6	birds@.3*.5 bells@e.6*.4

@@ -1,0 +1,36 @@
+# मुर्गा बोलने तक	Until the rooster crows
+@ 52 sad
+recap	पिछली रात किसी ने मुझे / उल्टी चप्पल पहना दी थी।	Last night, someone put / a slipper on me back to front.	0.35	0.3	drip@.4 heart@1.2 drip@e0
+@ 55 dread
+dadi	मुर्गा बोलने तक / आँख मत खोलना।	Until the rooster crows, / do not open your eyes.	0.35	0.3	bells@.1*.6
+dadi	चाहे कुछ भी सुनाई दे।	No matter what you hear.	0.1	0.55	cloth@.3 bells@.5*.6 heart@e.2
+narr	मैंने आँखें मींच लीं।	I squeezed my eyes shut.	0.15	0.2	heart@.2 breath@.6
+narr	अब मेरे पास / सिर्फ़ कान थे।	Now all I had / were my ears.	0.1	0.6	heart@.3 heart@1.6 hush@e0
+@ 49 tense
+narr	पहले दादी की खाट चरमराई।	First, Grandma’s cot creaked.	0.9	0.3	creak@.05*1.8 foot@e0*.8
+narr	वो उठ गई थीं।	She had got up.	0.1	0.5	bells@.1*1.2 foot@.5 foot@1.1
+narr	फिर किसी ने मेरे पैर से / वो चप्पल उतारी।	Then someone took / that slipper off my foot.	0.25	0.3	drip@.2 drip@1.4 cloth@1.9
+narr	उतने ही धीरे से।	Just as gently.	0.1	0.6	drip@.4 breath@.7*1.6
+narr	फिर दो जोड़ी क़दम / सीढ़ियाँ उतरे।	Then two pairs of feet / went down the stairs.	0.3	0.35	foot@.2 foot@.75 foot@1.3 foot@1.85 bells@.75*.7 drip@1.05 drip@2.1
+narr	तालाब की तरफ़।	Towards the pond.	0.15	1.0	gust@.1 splash@e.2*.7
+@ 52 still
+narr	मैंने सोचा, / अब सब चला गया।	I thought / it was all gone now.	0.3	0.8	gust@.3*.5
+narr	तभी मेरे गाल पर / एक बूँद गिरी।	Just then, on my cheek, / a drop fell.	0.2	0.7	hush@.1 drip@1.75*2.2 heart@e.15 heart@e.6
+@ 46 dread
+kesar	बेटा…	Child…	0.45	0.35	breath@.05*2
+kesar	मैं हूँ।	It’s me.	0.1	0.3	moan@.1*.6
+kesar	आँख खोल।	Open your eyes.	0.15	0.7	heart@e.1*1.3
+narr	आवाज़ दादी की थी।	It was Grandma’s voice.	0.15	0.3	heart@.4
+narr	पर दादी तो / तालाब की तरफ़ गई थीं।	But Grandma / had gone to the pond.	0.1	0.5	drip@.6 sting@e.02*.6
+kesar	चप्पल ठीक से आई ना?	The slipper fit well, didn’t it?	0.4	0.8	breath@.05*2 drip@.7 laugh@e.1*.7
+narr	मैंने आँख नहीं खोली।	I did not open my eyes.	0.2	0.7	heart@.2*1.4 heart@1.1*1.5 heart@2*1.6 rise@e.65
+@ 55 release
+narr	सुबह मेरी चप्पल / सीधी रखी थी।	In the morning, my slippers / were set out straight.	2.3	0.35	crow@.1 birds@1.9 birds@e0
+narr	और दादी अपनी खाट पर / सो रही थीं।	And Grandma was on her cot, / asleep.	0.15	0.45	birds@.8
+@ 49 dread
+narr	बस उनके पैर…	Only, her feet…	0.2	0.45	cloth@.3 hush@.2
+narr	तालाब की गीली मिट्टी से / सने थे।	were caked / in wet mud from the pond.	0.1	0.9	sting@.15*.8 drip@1.4 drip@e.3
+@ 52 tense
+narr	आपको क्या लगता है, / दादी तालाब पर / किससे मिलने गई थीं?	What do you think? / Who did Grandma go / to the pond to meet?	0.3	0.35	drip@.4
+narr	कमेंट में बताइए।	Tell us in the comments.	0.1	0.25
+outro	और भाग तीन के लिए / फ़ॉलो और सब्सक्राइब ज़रूर करें।	And for Part 3, / follow and subscribe.	0.1	1.6	gust@.1*.6

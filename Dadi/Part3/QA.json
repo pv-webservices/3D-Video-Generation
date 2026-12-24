@@ -1,0 +1,36 @@
+{
+  "captions": {
+    "count": 41,
+    "minimumMargin": 96
+  },
+  "addedSpeech": {
+    "lines": 24,
+    "quietest": -20.6
+  },
+  "Dadi-Part-3.mp4": {
+    "seconds": 66.833,
+    "frames": 1604,
+    "lufs": -16.0,
+    "truePeak": -1.8,
+    "minimumMarkContrast": 38.0,
+    "brightness": [
+      29.0,
+      146.6
+    ],
+    "darkestRunFrames": 0,
+    "longestStillFrames": 7
+  },
+  "Dadi-Part-3-Clean.mp4": {
+    "seconds": 66.833,
+    "frames": 1604,
+    "lufs": -16.0,
+    "truePeak": -1.8,
+    "minimumMarkContrast": 38.1,
+    "brightness": [
+      27.6,
+      146.7
+    ],
+    "darkestRunFrames": 0,
+    "longestStillFrames": 8
+  }
+}

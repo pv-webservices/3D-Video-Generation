@@ -1,0 +1,52 @@
+﻿[Script Info]
+ScriptType: v4.00+
+PlayResX: 720
+PlayResY: 1280
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Story,Nirmala UI,65,&H00E4F3FF,&H00FFFFFF,&H000D0616,&H52000000,-1,0,0,0,100,100,0,0,1,5,1,2,20,20,200,1
+Style: Mark,Arial,32,&H3BFFFFFF,&H00FFFFFF,&H50150C12,&H8C000000,-1,0,0,0,100,100,0,0,1,1.6,1,8,0,0,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.23,0:00:01.57,Story,,0,0,0,,{\an2\pos(360,1080)\fs61\1c&H30CEFF&\bord4\fad(37,38)}पिछली रात किसी ने मुझे
+Dialogue: 0,0:00:01.57,0:00:04.00,Story,,0,0,0,,{\an2\pos(360,1080)\fs61\1c&H30CEFF&\bord4\fad(37,38)}उल्टी चप्पल पहना दी थी।
+Dialogue: 0,0:00:04.23,0:00:05.63,Story,,0,0,0,,{\an2\pos(360,1080)\fs70\1c&H30CEFF&\bord4\fad(37,38)}मुर्गा बोलने तक
+Dialogue: 0,0:00:05.63,0:00:07.12,Story,,0,0,0,,{\an2\pos(360,1080)\fs70\1c&H30CEFF&\bord4\fad(37,38)}आँख मत खोलना।
+Dialogue: 0,0:00:07.12,0:00:09.54,Story,,0,0,0,,{\an2\pos(360,1080)\fs61\1c&H30CEFF&\bord4\fad(37,38)}चाहे कुछ भी सुनाई दे।
+Dialogue: 0,0:00:09.57,0:00:11.12,Story,,0,0,0,,{\an2\pos(360,1080)\fs61\1c&H30CEFF&\bord4\fad(37,38)}मैंने आँखें मींच लीं।
+Dialogue: 0,0:00:11.12,0:00:12.03,Story,,0,0,0,,{\an2\pos(360,1080)\fs70\1c&H30CEFF&\bord4\fad(37,38)}अब मेरे पास
+Dialogue: 0,0:00:12.03,0:00:13.21,Story,,0,0,0,,{\an2\pos(360,1080)\fs70\1c&H30CEFF&\bord4\fad(37,38)}सिर्फ़ कान थे।
+Dialogue: 0,0:00:13.99,0:00:16.29,Story,,0,0,0,,{\an2\pos(360,1080)\fs52\1c&H30CEFF&\bord4\fad(37,38)}पहले दादी की खाट चरमराई।
+Dialogue: 0,0:00:16.29,0:00:17.79,Story,,0,0,0,,{\an2\pos(360,1080)\fs70\1c&H30CEFF&\bord4\fad(37,38)}वो उठ गई थीं।
+Dialogue: 0,0:00:17.92,0:00:19.56,Story,,0,0,0,,{\an2\pos(360,1080)\fs61\1c&H30CEFF&\bord4\fad(37,38)}फिर किसी ने मेरे पैर से
+Dialogue: 0,0:00:19.56,0:00:20.67,Story,,0,0,0,,{\an2\pos(360,1080)\fs70\1c&H30CEFF&\bord4\fad(37,38)}वो चप्पल उतारी।
+Dialogue: 0,0:00:20.67,0:00:22.54,Story,,0,0,0,,{\an2\pos(360,1080)\fs70\1c&H30CEFF&\bord4\fad(37,38)}उतने ही धीरे से।
+Dialogue: 0,0:00:22.72,0:00:23.72,Story,,0,0,0,,{\an2\pos(360,1080)\fs70\1c&H30CEFF&\bord4\fad(37,38)}फिर दो जोड़ी क़दम
+Dialogue: 0,0:00:23.72,0:00:25.17,Story,,0,0,0,,{\an2\pos(360,1080)\fs70\1c&H30CEFF&\bord4\fad(37,38)}सीढ़ियाँ उतरे।
+Dialogue: 0,0:00:25.20,0:00:26.87,Story,,0,0,0,,{\an2\pos(360,1080)\fs70\1c&H30CEFF&\bord4\fad(37,38)}तालाब की तरफ़।
+Dialogue: 0,0:00:27.35,0:00:28.47,Story,,0,0,0,,{\an2\pos(360,1080)\fs70\1c&H30CEFF&\bord4\fad(37,38)}मैंने सोचा,
+Dialogue: 0,0:00:28.47,0:00:30.13,Story,,0,0,0,,{\an2\pos(360,1080)\fs70\1c&H30CEFF&\bord4\fad(37,38)}अब सब चला गया।
+Dialogue: 0,0:00:30.29,0:00:31.30,Story,,0,0,0,,{\an2\pos(360,1080)\fs70\1c&H30CEFF&\bord4\fad(37,38)}तभी मेरे गाल पर
+Dialogue: 0,0:00:31.30,0:00:32.95,Story,,0,0,0,,{\an2\pos(360,1080)\fs70\1c&H30CEFF&\bord4\fad(37,38)}एक बूँद गिरी।
+Dialogue: 0,0:00:33.29,0:00:34.75,Story,,0,0,0,,{\an2\pos(360,1080)\fs70\1c&H30CEFF&\bord4\fad(37,38)}बेटा…
+Dialogue: 0,0:00:34.75,0:00:36.12,Story,,0,0,0,,{\an2\pos(360,1080)\fs70\1c&H30CEFF&\bord4\fad(37,38)}मैं हूँ।
+Dialogue: 0,0:00:36.16,0:00:38.25,Story,,0,0,0,,{\an2\pos(360,1080)\fs70\1c&H30CEFF&\bord4\fad(37,38)}आँख खोल।
+Dialogue: 0,0:00:38.28,0:00:39.92,Story,,0,0,0,,{\an2\pos(360,1080)\fs70\1c&H30CEFF&\bord4\fad(37,38)}आवाज़ दादी की थी।
+Dialogue: 0,0:00:39.92,0:00:40.64,Story,,0,0,0,,{\an2\pos(360,1080)\fs70\1c&H30CEFF&\bord4\fad(37,38)}पर दादी तो
+Dialogue: 0,0:00:40.64,0:00:42.38,Story,,0,0,0,,{\an2\pos(360,1080)\fs61\1c&H30CEFF&\bord4\fad(37,38)}तालाब की तरफ़ गई थीं।
+Dialogue: 0,0:00:42.66,0:00:45.58,Story,,0,0,0,,{\an2\pos(360,1080)\fs61\1c&H30CEFF&\bord4\fad(37,38)}चप्पल ठीक से आई ना?
+Dialogue: 0,0:00:45.75,0:00:48.19,Story,,0,0,0,,{\an2\pos(360,1080)\fs61\1c&H30CEFF&\bord4\fad(37,38)}मैंने आँख नहीं खोली।
+Dialogue: 0,0:00:50.39,0:00:51.34,Story,,0,0,0,,{\an2\pos(360,1080)\fs70\1c&H30CEFF&\bord4\fad(37,38)}सुबह मेरी चप्पल
+Dialogue: 0,0:00:51.34,0:00:52.75,Story,,0,0,0,,{\an2\pos(360,1080)\fs70\1c&H30CEFF&\bord4\fad(37,38)}सीधी रखी थी।
+Dialogue: 0,0:00:52.78,0:00:54.15,Story,,0,0,0,,{\an2\pos(360,1080)\fs61\1c&H30CEFF&\bord4\fad(37,38)}और दादी अपनी खाट पर
+Dialogue: 0,0:00:54.15,0:00:55.42,Story,,0,0,0,,{\an2\pos(360,1080)\fs70\1c&H30CEFF&\bord4\fad(37,38)}सो रही थीं।
+Dialogue: 0,0:00:55.50,0:00:57.04,Story,,0,0,0,,{\an2\pos(360,1080)\fs70\1c&H30CEFF&\bord4\fad(37,38)}बस उनके पैर…
+Dialogue: 0,0:00:57.04,0:00:58.28,Story,,0,0,0,,{\an2\pos(360,1080)\fs61\1c&H30CEFF&\bord4\fad(37,38)}तालाब की गीली मिट्टी से
+Dialogue: 0,0:00:58.28,0:00:59.81,Story,,0,0,0,,{\an2\pos(360,1080)\fs70\1c&H30CEFF&\bord4\fad(37,38)}सने थे।
+Dialogue: 0,0:01:00.18,0:01:01.63,Story,,0,0,0,,{\an2\pos(360,1080)\fs61\1c&H30CEFF&\bord4\fad(37,38)}आपको क्या लगता है,
+Dialogue: 0,0:01:01.63,0:01:02.57,Story,,0,0,0,,{\an2\pos(360,1080)\fs70\1c&H30CEFF&\bord4\fad(37,38)}दादी तालाब पर
+Dialogue: 0,0:01:02.57,0:01:04.54,Story,,0,0,0,,{\an2\pos(360,1080)\fs61\1c&H30CEFF&\bord4\fad(37,38)}किससे मिलने गई थीं?
+Dialogue: 0,0:01:04.54,0:01:06.04,Story,,0,0,0,,{\an2\pos(360,1080)\fs70\1c&H30CEFF&\bord4\fad(37,38)}कमेंट में बताइए।

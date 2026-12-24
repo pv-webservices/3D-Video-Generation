@@ -1,0 +1,34 @@
+# संदूक में केसर	Kesar in the trunk
+@ 52 sad
+recap	पिछली रात दादी नींद में / तालाब तक गई थीं।	Last night, in her sleep, / Grandma went to the pond.	0.35	0.3	drip@.5 splash@1.6*.5
+@ 52 sad
+narr	उस दिन दादी ने मुझसे / एक बात नहीं की।	That day Grandma / did not say one word to me.	0.3	0.25	birds@.3 gust@1*.4
+narr	बस तालाब को देखती रहीं।	She only kept watching the pond.	0.1	0.5	birds@.9 gust@.4*.5
+@ 49 dread
+dadi	मेरे संदूक की तरफ़ / मत देखना।	Do not look / towards my trunk.	0.4	0.7	creak@.05*.8 bells@.3*.5 heart@e.2
+@ 46 still
+narr	रात को दादी / गहरी नींद में थीं।	That night, Grandma / was fast asleep.	0.4	0.4	cloth@.4
+narr	और संदूक खटखटा रहा था।	And the trunk was knocking.	0.9	1.0	knock@.12 knock@.42 knock@.72 knock@1.35*.5 knock@1.65*.5 knock@1.95*.5 knock@e.18*1.2 knock@e.44*1.2 knock@e.7*1.3
+@ 49 tense
+narr	मैं पास गया, / तो दस्तक रुक गई।	I went closer, / and the knocking stopped.	0.3	0.55	foot@.2*.7 foot@.75*.7 knock@.95*.9 hush@e0
+narr	और ताला खुला हुआ था।	And the lock was open.	0.15	0.9	chain@.1*.6 creak@e.15*1.6
+@ 46 dread
+narr	अंदर एक लाल चुनरी थी।	Inside lay a red bridal veil.	0.3	0.3	gust@.05*.7 cloth@.8
+narr	बरसों पुरानी, / और अब तक गीली।	Years old, / and still wet.	0.1	0.5	drip@.6 drip@1.3*1.4 drip@e.1
+narr	उसके नीचे एक फोटो थी।	Under it was a photograph.	0.15	0.25	cloth@.2
+narr	जवान दादी, / और उनके साथ एक दुल्हन।	Grandma, young, / and beside her, a bride.	0.1	0.4
+narr	मैंने नीचे देखा। / दुल्हन के पैर उल्टे थे।	I looked down. / The bride’s feet were back to front.	0.15	0.6	sting@e-.55*.7 heart@e.3
+narr	मैंने दोबारा / चेहरा देखा।	I looked / at her face again.	0.15	0.35	hush@.1 heart@.5 heart@1.3
+narr	इस बार वो मेरी तरफ़ / देख रही थी।	This time, she was / looking at me.	0.1	1.0	rise@e-.1 sting@e.02*1.1 drip@e.6
+@ 52 tense
+dadi	तूने केसर को / देख लिया?	You have seen / Kesar?	0.45	0.6	thud@.02 bells@.3*.6 heart@e.2
+narr	दादी ने पहली बार / उसका नाम लिया था।	It was the first time / Grandma had said her name.	0.1	0.35	cloth@.2*.8 thud@.75*.35
+narr	और बाहर / तालाब हिलने लगा।	And outside, / the pond began to stir.	0.2	0.9	moan@.4*1.2 splash@.9*1.2 splash@e.2*1.3
+dadi	अब वो भी तेरा नाम / जान गई है।	Now she knows / your name too.	0.2	0.8	heart@.5 heart@1.5 heart@e.2*1.3
+@ 46 dread
+narr	मैंने फ़र्श पर पड़ी / फोटो देखी।	I looked at the photo / lying on the floor.	0.2	0.3	drip@.5 drip@1.3
+narr	उसमें अब / सिर्फ़ दादी थीं।	Now only Grandma / was in it.	0.15	0.9	sting@e-.35*.8 drip@e.4*1.5
+@ 52 tense
+narr	आपको क्या लगता है, / फोटो से निकलकर / केसर कहाँ गई होगी?	What do you think? / Now she has left the photo, / where has Kesar gone?	0.3	0.35	drip@.6 breath@2
+narr	कमेंट में बताइए।	Tell us in the comments.	0.1	0.25	knock@.5*.5
+outro	और भाग चार के लिए / फ़ॉलो और सब्सक्राइब ज़रूर करें।	And for Part 4, / follow and subscribe.	0.1	1.6	gust@.1*.6 knock@e.5 knock@e.8

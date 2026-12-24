@@ -1,0 +1,96 @@
+﻿kind,start,end,who / gain,text
+music,0.0,,52.0,sad
+voice,0.35,3.709,recap,पिछली रात किसी ने मुझे उल्टी चप्पल पहना दी थी।
+sound,0.4,,1.0,drip
+sound,1.2,,1.0,heart
+sound,3.709,,1.0,drip
+music,4.0,,55.0,dread
+sound,4.1,,0.6,bells
+voice,4.35,6.825,dadi,मुर्गा बोलने तक आँख मत खोलना।
+voice,7.225,9.0,dadi,चाहे कुछ भी सुनाई दे।
+sound,7.425,,1.0,cloth
+sound,7.625,,0.6,bells
+sound,9.2,,1.0,heart
+voice,9.692,10.943,narr,मैंने आँखें मींच लीं।
+sound,9.742,,1.0,heart
+sound,10.142,,1.0,breath
+voice,11.225,12.592,narr,अब मेरे पास सिर्फ़ कान थे।
+sound,11.425,,1.0,heart
+sound,12.592,,1.0,hush
+sound,12.725,,1.0,heart
+music,13.208,,49.0,tense
+sound,13.258,,1.8,creak
+voice,14.108,15.994,narr,पहले दादी की खाट चरमराई।
+sound,15.994,,0.8,foot
+voice,16.392,17.271,narr,वो उठ गई थीं।
+sound,16.392,,1.2,bells
+sound,16.792,,1.0,foot
+sound,17.392,,1.0,foot
+sound,17.992,,1.0,drip
+voice,18.042,20.351,narr,फिर किसी ने मेरे पैर से वो चप्पल उतारी।
+sound,19.192,,1.0,drip
+sound,19.692,,1.0,cloth
+voice,20.767,21.922,narr,उतने ही धीरे से।
+sound,21.067,,1.0,drip
+sound,21.367,,1.6,breath
+sound,22.742,,1.0,foot
+voice,22.842,24.821,narr,फिर दो जोड़ी क़दम सीढ़ियाँ उतरे।
+sound,23.292,,1.0,foot
+sound,23.292,,0.7,bells
+sound,23.592,,1.0,drip
+sound,23.842,,1.0,foot
+sound,24.392,,1.0,foot
+sound,24.642,,1.0,drip
+sound,25.267,,1.0,gust
+voice,25.317,26.169,narr,तालाब की तरफ़।
+sound,26.369,,0.7,splash
+music,27.167,,52.0,still
+voice,27.467,29.428,narr,"मैंने सोचा, अब सब चला गया।"
+sound,27.467,,0.5,gust
+sound,30.308,,1.0,hush
+voice,30.408,32.249,narr,तभी मेरे गाल पर एक बूँद गिरी।
+sound,31.958,,2.2,drip
+sound,32.399,,1.0,heart
+sound,32.849,,1.0,heart
+music,32.958,,46.0,dread
+sound,33.008,,2.0,breath
+voice,33.408,34.398,kesar,बेटा…
+voice,34.85,35.805,kesar,मैं हूँ।
+sound,34.85,,0.6,moan
+voice,36.275,37.55,kesar,आँख खोल।
+sound,37.65,,1.3,heart
+voice,38.4,39.611,narr,आवाज़ दादी की थी।
+sound,38.65,,1.0,heart
+voice,40.017,41.873,narr,पर दादी तो तालाब की तरफ़ गई थीं।
+sound,40.517,,1.0,drip
+sound,41.894,,0.6,sting
+sound,42.425,,2.0,breath
+voice,42.775,44.883,kesar,चप्पल ठीक से आई ना?
+sound,43.075,,1.0,drip
+sound,44.983,,0.7,laugh
+voice,45.867,47.492,narr,मैंने आँख नहीं खोली।
+sound,45.867,,1.4,heart
+sound,46.767,,1.5,heart
+sound,47.667,,1.6,heart
+sound,48.142,,1.0,rise
+music,48.208,,55.0,release
+sound,48.308,,1.0,crow
+sound,50.108,,1.0,birds
+voice,50.508,52.384,narr,सुबह मेरी चप्पल सीधी रखी थी।
+sound,52.384,,1.0,birds
+voice,52.9,54.949,narr,और दादी अपनी खाट पर सो रही थीं।
+sound,53.55,,1.0,birds
+music,55.417,,49.0,dread
+voice,55.617,56.591,narr,बस उनके पैर…
+sound,55.617,,1.0,hush
+sound,55.717,,1.0,cloth
+voice,57.142,59.109,narr,तालाब की गीली मिट्टी से सने थे।
+sound,57.192,,0.8,sting
+sound,58.442,,1.0,drip
+sound,59.409,,1.0,drip
+music,60.0,,52.0,tense
+voice,60.3,64.176,narr,"आपको क्या लगता है, दादी तालाब पर किससे मिलने गई थीं?"
+sound,60.4,,1.0,drip
+voice,64.642,65.798,narr,कमेंट में बताइए।
+voice,66.142,69.286,outro,और भाग तीन के लिए फ़ॉलो और सब्सक्राइब ज़रूर करें।
+sound,66.142,,0.6,gust

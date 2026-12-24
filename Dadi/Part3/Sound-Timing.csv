@@ -1,0 +1,94 @@
+﻿kind,start,end,who / gain,text
+music,0.0,,52.0,sad
+voice,0.35,2.629,recap,पिछली रात दादी नींद में तालाब तक गई थीं।
+sound,0.5,,1.0,drip
+sound,1.6,,0.5,splash
+music,2.917,,52.0,sad
+voice,3.217,5.296,narr,उस दिन दादी ने मुझसे एक बात नहीं की।
+sound,3.217,,1.0,birds
+sound,3.917,,0.4,gust
+voice,5.642,7.18,narr,बस तालाब को देखती रहीं।
+sound,5.942,,0.5,gust
+sound,6.442,,1.0,birds
+music,7.667,,49.0,dread
+sound,7.717,,0.8,creak
+sound,7.967,,0.5,bells
+voice,8.067,10.417,dadi,मेरे संदूक की तरफ़ मत देखना।
+sound,10.617,,1.0,heart
+music,11.125,,46.0,still
+voice,11.525,13.406,narr,रात को दादी गहरी नींद में थीं।
+sound,11.525,,1.0,cloth
+sound,13.912,,1.0,knock
+sound,14.212,,1.0,knock
+sound,14.512,,1.0,knock
+voice,14.692,16.291,narr,और संदूक खटखटा रहा था।
+sound,15.142,,0.5,knock
+sound,15.442,,0.5,knock
+sound,15.742,,0.5,knock
+sound,16.471,,1.2,knock
+sound,16.731,,1.2,knock
+sound,16.991,,1.3,knock
+music,17.292,,49.0,tense
+sound,17.492,,0.7,foot
+voice,17.592,19.512,narr,"मैं पास गया, तो दस्तक रुक गई।"
+sound,18.042,,0.7,foot
+sound,18.242,,0.9,knock
+sound,19.512,,1.0,hush
+sound,20.142,,0.6,chain
+voice,20.192,21.617,narr,और ताला खुला हुआ था।
+sound,21.767,,1.6,creak
+music,22.5,,46.0,dread
+sound,22.55,,0.7,gust
+voice,22.8,24.45,narr,अंदर एक लाल चुनरी थी।
+sound,23.3,,1.0,cloth
+voice,24.85,27.154,narr,"बरसों पुरानी, और अब तक गीली।"
+sound,25.35,,1.0,drip
+sound,26.05,,1.4,drip
+sound,27.254,,1.0,drip
+voice,27.817,29.045,narr,उसके नीचे एक फोटो थी।
+sound,27.867,,1.0,cloth
+voice,29.392,31.523,narr,"जवान दादी, और उनके साथ एक दुल्हन।"
+voice,32.067,34.723,narr,मैंने नीचे देखा। दुल्हन के पैर उल्टे थे।
+sound,34.173,,0.7,sting
+sound,35.023,,1.0,heart
+sound,35.433,,1.0,hush
+voice,35.483,36.837,narr,मैंने दोबारा चेहरा देखा।
+sound,35.833,,1.0,heart
+sound,36.633,,1.0,heart
+voice,37.267,39.262,narr,इस बार वो मेरी तरफ़ देख रही थी।
+sound,39.162,,1.0,rise
+sound,39.282,,1.1,sting
+sound,39.862,,1.0,drip
+music,40.25,,52.0,tense
+sound,40.27,,1.0,thud
+sound,40.55,,0.6,bells
+voice,40.7,42.566,dadi,तूने केसर को देख लिया?
+sound,42.767,,1.0,heart
+voice,43.267,45.165,narr,दादी ने पहली बार उसका नाम लिया था।
+sound,43.367,,0.8,cloth
+sound,43.917,,0.35,thud
+voice,45.7,47.583,narr,और बाहर तालाब हिलने लगा।
+sound,45.9,,1.2,moan
+sound,46.4,,1.2,splash
+sound,47.783,,1.3,splash
+voice,48.7,50.885,dadi,अब वो भी तेरा नाम जान गई है।
+sound,49.0,,1.0,heart
+sound,50.0,,1.0,heart
+sound,51.085,,1.3,heart
+music,51.667,,46.0,dread
+voice,51.867,53.542,narr,मैंने फ़र्श पर पड़ी फोटो देखी।
+sound,52.167,,1.0,drip
+sound,52.967,,1.0,drip
+voice,53.983,55.486,narr,उसमें अब सिर्फ़ दादी थीं।
+sound,55.136,,0.8,sting
+sound,55.886,,1.5,drip
+music,56.375,,52.0,tense
+voice,56.675,59.941,narr,"आपको क्या लगता है, फोटो से निकलकर केसर कहाँ गई होगी?"
+sound,56.975,,1.0,drip
+sound,58.375,,1.0,breath
+voice,60.392,61.548,narr,कमेंट में बताइए।
+sound,60.792,,0.5,knock
+voice,61.892,65.243,outro,और भाग चार के लिए फ़ॉलो और सब्सक्राइब ज़रूर करें।
+sound,61.892,,0.6,gust
+sound,65.743,,1.0,knock
+sound,66.043,,1.0,knock

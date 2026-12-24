@@ -1,0 +1,90 @@
+﻿kind,start,end,who / gain,text
+music,0.0,,52.0,sad
+voice,0.35,2.162,recap,केसर को गाँव ने तालाब में खोया था।
+sound,0.4,,1.0,drip
+sound,1.3,,1.0,drip
+voice,2.517,3.893,recap,और दादी चुप रही थीं।
+sound,3.017,,1.0,heart
+music,4.375,,52.0,sad
+sound,4.475,,0.4,gust
+sound,4.675,,0.4,bells
+voice,4.725,6.666,dadi,आज रात मुझे मत रोकना।
+voice,7.017,8.475,dadi,चाहे कुछ भी हो।
+sound,8.675,,1.0,heart
+music,9.083,,46.0,still
+sound,9.283,,0.6,gust
+voice,9.433,11.283,narr,आधी रात को गाँव की लालटेनें
+sound,10.083,,1.0,hush
+voice,11.383,12.909,narr,एक एक करके बुझ गईं।
+sound,11.433,,0.5,gust
+sound,12.233,,0.6,gust
+sound,12.959,,0.7,gust
+voice,13.492,14.573,narr,आख़िरी हमारी थी।
+sound,13.792,,1.0,heart
+sound,14.673,,1.1,gust
+sound,14.923,,1.0,hush
+music,15.375,,46.0,dread
+sound,15.575,,1.0,drip
+voice,15.975,16.839,kesar,छोटू...
+sound,16.989,,1.0,drip
+sound,17.239,,1.0,heart
+music,17.75,,52.0,sad
+voice,17.95,20.597,narr,दादी ने आख़िरी बार मेरी चप्पल सिरहाने रखी।
+sound,18.35,,1.0,cloth
+sound,20.397,,0.3,thud
+voice,21.058,22.052,narr,फिर अपनी उतार दी।
+sound,21.358,,1.0,cloth
+sound,21.952,,0.35,thud
+voice,22.792,24.475,dadi,"गुनाह मेरा था, केसर।"
+sound,23.142,,1.0,drip
+voice,24.933,27.323,dadi,चुप मैं रही थी। बच्चे को छोड़ दे।
+sound,27.373,,0.4,sob
+music,27.917,,49.0,tense
+voice,28.167,30.458,narr,और दादी ने अपना पैर नीचे लटका दिया।
+sound,28.217,,0.7,creak
+sound,28.917,,1.0,cloth
+sound,30.558,,1.0,heart
+voice,31.317,32.674,narr,मैं उन्हें रोकना चाहता था।
+sound,31.467,,1.0,heart
+sound,32.367,,1.0,heart
+voice,33.058,34.463,narr,पर आज का नियम यही था।
+sound,33.558,,1.0,heart
+music,34.958,,52.0,sad
+sound,35.258,,1.0,drip
+voice,35.258,37.928,narr,फिर किसी ने दादी को चप्पल पहनाई।
+sound,35.758,,0.5,bells
+voice,38.267,39.493,narr,धीरे से। प्यार से।
+sound,38.467,,0.4,bells
+sound,39.543,,0.25,thud
+sound,40.183,,0.3,splash
+sound,40.283,,0.4,bells
+voice,40.533,43.015,dulhan,"अब चुप मत रहना, दीदी।"
+voice,44.133,46.055,dadi,"पैर नीचे मत करना, बेटा।"
+sound,46.255,,0.3,sob
+sound,47.005,,0.5,bells
+sound,47.755,,0.4,bells
+sound,48.455,,0.3,bells
+music,49.042,,55.0,sad
+sound,49.242,,1.0,birds
+voice,49.542,51.333,narr,सुबह तालाब का पानी साफ़ था।
+sound,50.442,,0.7,birds
+voice,51.9,53.556,narr,केसर फिर कभी नहीं आई।
+sound,52.15,,0.25,splash
+voice,54.158,55.325,narr,और दादी भी नहीं।
+sound,54.258,,0.4,gust
+sound,56.633,,0.6,cloth
+voice,56.783,58.917,narr,आज मेरी बेटी इसी छत पर सोती है।
+sound,56.933,,0.3,bells
+voice,59.4,61.274,narr,चप्पल मैं सिरहाने रखना भूल जाता हूँ।
+voice,61.775,64.563,narr,फिर भी हर सुबह चप्पल सीधी रखी होती है।
+sound,62.025,,0.6,birds
+sound,64.863,,0.8,drip
+sound,65.863,,1.0,cloth
+sound,66.063,,0.5,gust
+sound,66.663,,1.0,cloth
+voice,68.258,70.821,narr,आपकी दादी की कौन सी बात आपको आज भी याद है?
+sound,68.758,,0.6,birds
+voice,71.267,72.423,narr,कमेंट में बताइए।
+voice,72.767,76.424,outro,ऐसी और कहानियों के लिए फ़ॉलो और सब्सक्राइब ज़रूर करें।
+sound,72.967,,0.5,birds
+sound,77.024,,0.4,bells

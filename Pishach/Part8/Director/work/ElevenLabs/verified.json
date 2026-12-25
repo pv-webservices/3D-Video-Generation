@@ -1,0 +1,58 @@
+{
+ "Pishachon-Ka-Gaon-Part-8-Director-ElevenLabs.mp4": {
+  "streams": [
+   {
+    "codec_name": "h264",
+    "codec_type": "video",
+    "width": 720,
+    "height": 1280,
+    "duration": "155.041667",
+    "nb_frames": "3721",
+    "side_data_list": [
+     {}
+    ]
+   },
+   {
+    "codec_name": "aac",
+    "codec_type": "audio",
+    "sample_rate": "48000",
+    "channels": 2,
+    "duration": "155.041000",
+    "nb_frames": "7269"
+   }
+  ],
+  "levels": {
+   "LUFS": -16.3,
+   "dBTP": -3.2
+  },
+  "picture_unchanged": true
+ },
+ "Pishachon-Ka-Gaon-Part-8-Director-ElevenLabs-Clean.mp4": {
+  "streams": [
+   {
+    "codec_name": "h264",
+    "codec_type": "video",
+    "width": 720,
+    "height": 1280,
+    "duration": "155.041667",
+    "nb_frames": "3721",
+    "side_data_list": [
+     {}
+    ]
+   },
+   {
+    "codec_name": "aac",
+    "codec_type": "audio",
+    "sample_rate": "48000",
+    "channels": 2,
+    "duration": "155.041000",
+    "nb_frames": "7269"
+   }
+  ],
+  "levels": {
+   "LUFS": -16.3,
+   "dBTP": -3.2
+  },
+  "picture_unchanged": true
+ }
+}

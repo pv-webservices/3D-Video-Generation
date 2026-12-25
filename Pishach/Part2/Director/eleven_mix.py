@@ -43,6 +43,7 @@ SWELLS = [(27.96, 1.1, -17), (39.32, 1.0, -14), (72.80, 0.9, -17), (EYES, 1.3, -
 EXTRA = [('crack', 0.42, 0.9, SNAP, -1), ('low-bell', 0.0, 1.6, SNAP, -8), ('sting', 0.0, 3.0, 0.05, -10), ('low-bell', 0.0, 1.4, 106.74, -9), ('low-growl', 0.1, 2.6, 104.5, -13)]
 DEPTH = {'nana': 0.8, 'amma': 1.0, 'boy': 0.25}
 FAR = {22, 32}  # Cues shouted across the temple.
+DOUBLED = {'amma'}  # Voices with a low double under them.
 ECHOES = [(23, .09), (41, .065), (67, .05), (97, .035), (143, .024), (211, .013), (303, .006)]
 
 
@@ -86,7 +87,7 @@ def put(bus, x, seconds):
 
 
 def music_bus():
-    pieces = {name: load(OUT / f'music/{name}.mp3') for name in ('dread', 'tension', 'lullaby')}
+    pieces = {name: load(OUT / f'music/{name}.mp3') for name in {row[2] for row in SCORE} - {'chase'}}
     pieces['chase'] = load(OUT / 'music/chase.mp3', *lower(2 ** (-1 / 12)))
     bus = np.zeros((N, 2), 'f4')
     for start, end, name, offset, target in SCORE:
@@ -147,7 +148,7 @@ def effects_bus():
 
 
 def shadow(x):
-    """A low double of Amma's voice, the same length, for the pishachini under the mother."""
+    """A low double of a voice, the same length, such as the pishachini under the mother."""
     raw = sp.check_output(['ffmpeg', '-v', 'error', '-f', 'f32le', '-ar', str(RATE), '-ac', '1', '-i', '-', '-af',
                            f'asetrate={round(RATE * .76)},aresample={RATE},atempo={1 / .76:.5f}', '-f', 'f32le', '-'],
                           input=x.astype('f4').tobytes())
@@ -164,7 +165,7 @@ def voice_bus():
         a, b = at(r['start']), at(r['end'])
         line = x[a:b]
         depth = 1.1 if r['n'] in FAR else DEPTH[r['role']]
-        if r['role'] == 'amma':
+        if r['role'] in DOUBLED:
             put(bus, np.repeat(shadow(line)[:, None], 2, axis=1) * 0.16, r['start'])
         for i, (ms, g) in enumerate(ECHOES):
             sos = signal.butter(2, 4600 / (1 + .25 * i), fs=RATE, output='sos')

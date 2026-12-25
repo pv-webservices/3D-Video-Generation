@@ -6455,39 +6455,144 @@
   "sha256": "e181e02a528d618a6b962d2915d9fcba9712c7dd51a06961fa9a44068b044504"
  },
  "Chhutki/Chhutki-Part-1-Clean.mp4": {
-  "size": 91916937,
-  "mtime": 1798047683,
-  "sha256": "e60bf8523e8370d35990bbf4eea5f007c4781631eb0377c080eee342b87f2f89"
+  "size": 109554675,
+  "mtime": 1798088822,
+  "sha256": "5e5c3a339d6085f2b8bf6bd831f6c876585b557f0f61ff3f3536b9d7b1ff6cc1"
  },
  "Chhutki/Chhutki-Part-1.mp4": {
-  "size": 70942700,
-  "mtime": 1798047736,
-  "sha256": "f43682bc841c8f2591d8095ea95ae940b81d1bbf681fa3624144b82911358577"
+  "size": 84469752,
+  "mtime": 1798088871,
+  "sha256": "116c4f645689bf34b2856b9d7d379f83d83f33a31ccf50611fd9d6af1a2e2db3"
  },
  "Chhutki/Cover.jpg": {
   "size": 194953,
   "mtime": 1798047812,
   "sha256": "baf69c1f64c63b56f1ce831721b6697a02680631349fbda4739aa52a8c64b764"
  },
+ "Chhutki/Part1/work/a.wav": {
+  "size": 28032092,
+  "mtime": 1798088798,
+  "sha256": "5945490dbbbb68c965351334f6255b039d7e1952648a22c6aa6f88d55992cf9d"
+ },
+ "Chhutki/Part1/work/b.wav": {
+  "size": 6640092,
+  "mtime": 1798088800,
+  "sha256": "b2f88779bc29874b1e0123c86c73e218e9075274a18b917d1b6bf718cd1e34e3"
+ },
+ "Chhutki/Part1/work/captions.jpg": {
+  "size": 886331,
+  "mtime": 1798089098,
+  "sha256": "a46e78aa115e95bcfe88b45cc194ea86e100d2508b42d4d3523bd89824748fce"
+ },
+ "Chhutki/Part1/work/effects.wav": {
+  "size": 1660044,
+  "mtime": 1798088599,
+  "sha256": "8b2830b839f8db80b047c0ecdcce3d66efaf944808edd05253d47b73f6d08f98"
+ },
+ "Chhutki/Part1/work/film0.mp4": {
+  "size": 17204877,
+  "mtime": 1798088667,
+  "sha256": "0278b4bbd59916d0e11a1f67177658f7cf2d9d0c1f795ba5dbd7d7bf105a80d9"
+ },
+ "Chhutki/Part1/work/look1.jpg": {
+  "size": 31681,
+  "mtime": 1798088587,
+  "sha256": "8c14065be32ecf5a95550fe6014ac94def10dcb875c62b913ca45f5e6643627f"
+ },
+ "Chhutki/Part1/work/master.m4a": {
+  "size": 2207439,
+  "mtime": 1798088820,
+  "sha256": "e55b1b94499ff848e641c920a5efa89e761e4d3e13fdc4e248d45b10947d9512"
+ },
+ "Chhutki/Part1/work/mix.wav": {
+  "size": 1660044,
+  "mtime": 1798088601,
+  "sha256": "713ab5f994432a0d8be75a4d2b2804b667b7f4749748888325f08d9cee96e5df"
+ },
+ "Chhutki/Part1/work/performance.wav": {
+  "size": 830044,
+  "mtime": 1798088597,
+  "sha256": "d41b00071b7a4f169f9bbbe19de0f52600ce4905c47ed65cf87f2c2d467fd8fd"
+ },
+ "Chhutki/Part1/work/proof/f0.jpg": {
+  "size": 300111,
+  "mtime": 1798088587,
+  "sha256": "0b7f7103c2a59560b5708be384863b9554ad42c9fdec51e92b0439174429127f"
+ },
+ "Chhutki/Part1/work/proof/f1.jpg": {
+  "size": 308176,
+  "mtime": 1798088587,
+  "sha256": "fefe8b327d7ea2a87089219edcd290c70f621801e50b6c458f4d09c0891a16a5"
+ },
+ "Chhutki/Part1/work/proof/f2.jpg": {
+  "size": 284982,
+  "mtime": 1798088587,
+  "sha256": "608bdbedc4d5c98cc86785b4563f8fc583a038a9b6414019bab7fe92878b3999"
+ },
+ "Chhutki/Part1/work/proof/f3.jpg": {
+  "size": 260056,
+  "mtime": 1798088587,
+  "sha256": "cc18bb68914eed468a6dfb5c6c108243905cce6317769b67026326147370a9b4"
+ },
+ "Chhutki/Part1/work/score.wav": {
+  "size": 1660044,
+  "mtime": 1798088599,
+  "sha256": "a3bd41f738dee4f906f5270f70ed78fe742547947806e8c6226a50d0ad8060d1"
+ },
+ "Chhutki/Part1/work/takes/noori-2c50d61d64.wav": {
+  "size": 158444,
+  "mtime": 1798088390,
+  "sha256": "4a80c6a4e2a031cd01db68cdbf73f1201a358be0cc5906dd5c0c1e9f77b068e7"
+ },
+ "Chhutki/Part1/work/takes/noori-7611e5538b.wav": {
+  "size": 216044,
+  "mtime": 1798088404,
+  "sha256": "d5728020710a5a8852bbd9de6a959429a301ee6db2cedfe2e95cdabdfde029c7"
+ },
+ "Chhutki/Part1/work/takes/noori-8a460268d9.wav": {
+  "size": 219644,
+  "mtime": 1798088387,
+  "sha256": "091cb3c4fb970d98bbfdea79f62e776c6b6656111ecd7a901bf37e4507053152"
+ },
+ "Chhutki/Part1/work/takes/noori-af2a34a033.wav": {
+  "size": 171644,
+  "mtime": 1798088395,
+  "sha256": "a877e696ac92c2659f3673a20c789de7c07cd962b8f9096ae7f723ac5fec9df0"
+ },
+ "Chhutki/Part1/work/takes/noori-ef4b946716.wav": {
+  "size": 103244,
+  "mtime": 1798088398,
+  "sha256": "abd659ac6b9ced121adfbadcc2784f9089ef8f6045a3d2d60d2bf4fc18e77b4d"
+ },
+ "Chhutki/Part1/work/whole.mp4": {
+  "size": 107329174,
+  "mtime": 1798088821,
+  "sha256": "ce1e2a03e8363ae10398990da27af8fd85784f296caf00cb71ab1550da5a6672"
+ },
+ "Chhutki/Part1/work/whole.wav": {
+  "size": 34672092,
+  "mtime": 1798088800,
+  "sha256": "7e06ff3a64ef4630a46bdc48c33573e8fdde4ca79a2ade3a49f61ac575c0bf0d"
+ },
  "Chhutki/Part2/Chhutki-Part-2-Clean.mp4": {
-  "size": 96927214,
-  "mtime": 1798051663,
-  "sha256": "8374ef52e5402a282bfa973d712a6d8fbae9e89a7ef14042f0c31dcd463c37da"
+  "size": 136545108,
+  "mtime": 1798088889,
+  "sha256": "8ba2c4b883765ba6f28bb85c53fc56ef35029ed2097027749d924de6ab581944"
  },
  "Chhutki/Part2/Chhutki-Part-2.mp4": {
-  "size": 73390574,
-  "mtime": 1798051735,
-  "sha256": "a2dbfae63ca2890e2fde103e38be5be4a942e890f9e67c73b9801fdcebc6a43e"
+  "size": 104190841,
+  "mtime": 1798088979,
+  "sha256": "87f8bd4242aea64fceee88a889ba92a685355970dce1729be7ddd53d8b8810d9"
  },
  "Chhutki/Part2/Cover.jpg": {
-  "size": 227612,
-  "mtime": 1798051739,
-  "sha256": "d04bd01165f5a0bc11a8f0cee44399370de2eb5c2a3d6c1494bc3a3bd7f0386d"
+  "size": 227416,
+  "mtime": 1798088982,
+  "sha256": "36d6617e92f529ae6dc15ac774ab7affd99ec2ddec32d0fb40468fdc3acb31d0"
  },
  "Chhutki/Part2/work/captions.jpg": {
-  "size": 722813,
-  "mtime": 1798051820,
-  "sha256": "8d55d7a2a5044f13ecdee0c32ce175d625776aa32e3d867e394958795ec937ce"
+  "size": 1022922,
+  "mtime": 1798089102,
+  "sha256": "42ce033d55500733bf13c9ee0253642735ef8d0fa9918845eff88a3ca8726460"
  },
  "Chhutki/Part2/work/covers.jpg": {
   "size": 94270,
@@ -6495,114 +6600,154 @@
   "sha256": "6bc34e576f3d068b82b1920130d5ca6d49b6330e7db631da281d09a8be9be37c"
  },
  "Chhutki/Part2/work/effects.wav": {
-  "size": 7476044,
-  "mtime": 1798051140,
-  "sha256": "7951e74492f29da7e79c9ba3a454c1331e204c079d572182a6d3e52b84d619dd"
+  "size": 10900044,
+  "mtime": 1798088614,
+  "sha256": "03a08d1df62a092b914ff0e767bd004c1edaf69e63623b87979a5f85717828a6"
  },
  "Chhutki/Part2/work/film0.mp4": {
-  "size": 94989015,
-  "mtime": 1798051582,
-  "sha256": "34385f20a4f0fdcdc7bb7f6cc1741fb13606a5a5735d483481041dcd12823340"
+  "size": 133728470,
+  "mtime": 1798088853,
+  "sha256": "8b95982ff652960b2edaf6362aea91e105f86fef756f3eb581bf7af456f1a823"
  },
  "Chhutki/Part2/work/look1.jpg": {
-  "size": 215558,
-  "mtime": 1798050247,
-  "sha256": "c4f709d18a80729279627dd2ea50348c3b429657f0b389733fd3b18cf1f6fe6f"
+  "size": 374997,
+  "mtime": 1798088524,
+  "sha256": "b42f11a5c5665e1eda078add561f4bac1dd1fb8508d8225c53cb111ae909122c"
  },
  "Chhutki/Part2/work/master.m4a": {
-  "size": 1922641,
-  "mtime": 1798086900,
-  "sha256": "a2dd4dcc2a632cb2f04c4ea4c594e39763ae414fade64240aa4bbd93480f0788"
+  "size": 2793792,
+  "mtime": 1798088888,
+  "sha256": "e8bd8696d5ec58c392435819b7e828b36bcaf5e18d8abe46f1931b61e66c7873"
  },
  "Chhutki/Part2/work/mix.wav": {
-  "size": 7476044,
-  "mtime": 1798086900,
-  "sha256": "cc9da133b31d3b7d9daa36a5796700927a08f07f15a4c4ba455078d6f471627c"
+  "size": 10900044,
+  "mtime": 1798088618,
+  "sha256": "2b60423f8d59f5f1dc3425f01a98e31183ba398467a70b951627e7bc2bc21774"
  },
  "Chhutki/Part2/work/performance.wav": {
-  "size": 3738044,
-  "mtime": 1798051125,
-  "sha256": "9dc647e5b207ccef5b3ffc5f2043e5c42b57bad40ad86a45f70488a5b3259ff5"
+  "size": 5450044,
+  "mtime": 1798088600,
+  "sha256": "4b76b4adf84b3dfe2c097c5d3fe44a51c46f7f3313bd772809d588fda53c6527"
  },
  "Chhutki/Part2/work/proof/f0.jpg": {
-  "size": 301018,
-  "mtime": 1798050242,
-  "sha256": "3365b10dfbb6433a4ccb9aa706c8f737de1984059a8b5f3ea28b8d4a5b1ccef9"
+  "size": 344909,
+  "mtime": 1798088519,
+  "sha256": "1a3c78183b3175883c6f0586772e2a0f855d1d8997111ab6651296b8afb868cc"
  },
  "Chhutki/Part2/work/proof/f1.jpg": {
-  "size": 316786,
-  "mtime": 1798050242,
-  "sha256": "320cb4629c63f125d4a826e3e8972710ad7bc04fa33dd93b95ff9fdb48a478b3"
+  "size": 351806,
+  "mtime": 1798088519,
+  "sha256": "1e844b0e9946b7b185f54f1f54f5d169d2728ae8750c4591e4a93ad37040499b"
  },
  "Chhutki/Part2/work/proof/f10.jpg": {
-  "size": 350362,
-  "mtime": 1798050243,
-  "sha256": "21db0480a5ddac374b55b2532144032a1017839de49e2f447657f665b901a793"
+  "size": 309984,
+  "mtime": 1798088520,
+  "sha256": "1412d4d20f00acd9c9686ea9c363cb4ac546ba2010258b7a26ae7c2842bf6357"
  },
  "Chhutki/Part2/work/proof/f11.jpg": {
-  "size": 364556,
-  "mtime": 1798050243,
-  "sha256": "780b38371a3d15ca3f19cffc2214240b0ab573a5308ee8b6e7b0ce9af958d6ab"
+  "size": 308245,
+  "mtime": 1798088520,
+  "sha256": "ced1957b20d81576001f62c8e5fd312f5d32c9f365027f7e409813d463192ed8"
  },
  "Chhutki/Part2/work/proof/f12.jpg": {
-  "size": 348153,
-  "mtime": 1798050243,
-  "sha256": "17538309d3bf41f08af26837c4154a28e55c91507c92370228e7ab5af9ad9e2e"
+  "size": 356166,
+  "mtime": 1798088520,
+  "sha256": "35113e6c772937a1c109cb3566b8bf6258c1ea608c74c0485ae9352c317f8eed"
  },
  "Chhutki/Part2/work/proof/f13.jpg": {
-  "size": 380450,
-  "mtime": 1798050244,
-  "sha256": "b30a1b931858683c55c50ae8686d986af8d7ef18fc33f4d97fe7c2d1fedc226c"
+  "size": 360032,
+  "mtime": 1798088521,
+  "sha256": "6cf6418294236b97f38bdaba6c15d2a527cf3433d26a7a0d73c15a502cc7bb86"
  },
  "Chhutki/Part2/work/proof/f14.jpg": {
-  "size": 393321,
-  "mtime": 1798050244,
-  "sha256": "18bc2a54c2c6762738206c9bbfe140df2a98958691bc89452d936cd1f2517936"
+  "size": 364976,
+  "mtime": 1798088521,
+  "sha256": "26cbd56de7b2f3c3669b8147b8bc535100bbb5d2f21932a9a86bee0fdd560c2f"
  },
  "Chhutki/Part2/work/proof/f15.jpg": {
-  "size": 383857,
-  "mtime": 1798050244,
-  "sha256": "3329af639ba366876cb147bc98c6b0099485836aa68a19eebf6fb73393e750ec"
+  "size": 370105,
+  "mtime": 1798088521,
+  "sha256": "53ff27e0b4a6c83fd5690873c91812efc25031bcc05db89fe52d7d00e9f88211"
+ },
+ "Chhutki/Part2/work/proof/f16.jpg": {
+  "size": 366516,
+  "mtime": 1798088521,
+  "sha256": "1ede1f4de16232db4893b4e6b49fd1dfaef1ff2fea1a602bd64dc7aa78d99a51"
+ },
+ "Chhutki/Part2/work/proof/f17.jpg": {
+  "size": 370643,
+  "mtime": 1798088521,
+  "sha256": "b60bd670045105905eb88694d075db82f1f28965a93b04fbc9a3a1a56a41aea9"
+ },
+ "Chhutki/Part2/work/proof/f18.jpg": {
+  "size": 373198,
+  "mtime": 1798088521,
+  "sha256": "2327d8182b7f079e463f34bf4616981a7f1244822266673cc4339420744157ce"
+ },
+ "Chhutki/Part2/work/proof/f19.jpg": {
+  "size": 376322,
+  "mtime": 1798088521,
+  "sha256": "a6f0590593d6b481f8db6f2b8cc1e846fbf586e89a8a4d2441731b65826fb615"
  },
  "Chhutki/Part2/work/proof/f2.jpg": {
-  "size": 302188,
-  "mtime": 1798050242,
-  "sha256": "dcb972c0fc1ef2bceba4ae70733224d0874f68e1b6d8b4e47c6b006eec2fcba9"
+  "size": 358685,
+  "mtime": 1798088519,
+  "sha256": "a25776ced89c6f46468c5158295f78786eef0d0997399a6a885c66caec061be2"
+ },
+ "Chhutki/Part2/work/proof/f20.jpg": {
+  "size": 365078,
+  "mtime": 1798088521,
+  "sha256": "f23a24df5e7a94e9aae70c0a306611534948eb4fc22298bf25f1ee77733f2d30"
+ },
+ "Chhutki/Part2/work/proof/f21.jpg": {
+  "size": 365634,
+  "mtime": 1798088521,
+  "sha256": "d41de82f75a69caece1383067eb0a8ee445994116931f673ee6ca3aa3c799918"
+ },
+ "Chhutki/Part2/work/proof/f22.jpg": {
+  "size": 367680,
+  "mtime": 1798088522,
+  "sha256": "63ad8c1b426f2959e7f7de8a30abdc4bb292662d73f7e96a3a88feafcb1292ed"
+ },
+ "Chhutki/Part2/work/proof/f23.jpg": {
+  "size": 366715,
+  "mtime": 1798088522,
+  "sha256": "80956a1a4390d9227dd43be3dc126a34e6c4e8a3388d6f280b7a2cec0508bf7d"
  },
  "Chhutki/Part2/work/proof/f3.jpg": {
-  "size": 281884,
-  "mtime": 1798050242,
-  "sha256": "d5d850766ae641e96514abf32c6948dd50890eae1dfde1e15ee456e0a7000ead"
+  "size": 380899,
+  "mtime": 1798088520,
+  "sha256": "09b28132150d025ee99d49908067f8264ea651bd1a744106ded59d93b7877253"
  },
  "Chhutki/Part2/work/proof/f4.jpg": {
-  "size": 345429,
-  "mtime": 1798050242,
-  "sha256": "1772e21348de50fb773ee65c77e339f6edf33fef6ea0d0084522f67d58440390"
+  "size": 387039,
+  "mtime": 1798088520,
+  "sha256": "be436e5ebda45cb4d444ac36a7fa67a6b4b50187f11541ab7728d51beab7e535"
  },
  "Chhutki/Part2/work/proof/f5.jpg": {
-  "size": 348862,
-  "mtime": 1798050242,
-  "sha256": "eae710afd42c193972b9d20a208c3c5c5237bd57cecf51968ba3e10401a95a41"
+  "size": 388213,
+  "mtime": 1798088520,
+  "sha256": "630c9f7900fdb357545cc9e3ce428edc2b807ba96a66916aaf9f6c5b58e5a803"
  },
  "Chhutki/Part2/work/proof/f6.jpg": {
-  "size": 347582,
-  "mtime": 1798050243,
-  "sha256": "25cd29567b0148748b17a09e62d22f87503b764057f08c9c8773d11e6477ba9d"
+  "size": 314207,
+  "mtime": 1798088520,
+  "sha256": "39e0dd83270f9a7c3dedf7e09180e31bbbf49272b9447ac24bd07f81d608ec5b"
  },
  "Chhutki/Part2/work/proof/f7.jpg": {
-  "size": 373098,
-  "mtime": 1798050243,
-  "sha256": "5f021041cb64b15e831d7c0679d94a52bdd4951479c1946d2d65d6c4e0e54822"
+  "size": 312781,
+  "mtime": 1798088520,
+  "sha256": "e0fb590966cf9df73a1d5a18adea054d335389abd67aaf1089f401ac8f65d336"
  },
  "Chhutki/Part2/work/proof/f8.jpg": {
-  "size": 306136,
-  "mtime": 1798050243,
-  "sha256": "ef4c20ffcb77dbaed42b0552a76f2e6c9968d98cb3067428be5f1f1c3e8dec55"
+  "size": 314863,
+  "mtime": 1798088520,
+  "sha256": "8e1b26f3cde98e7089801d0e09eb35b76f629e0fcf75f929016cdcba4295d906"
  },
  "Chhutki/Part2/work/proof/f9.jpg": {
-  "size": 309727,
-  "mtime": 1798050243,
-  "sha256": "90a5480fa08267b11f1366d8a197edda371491be32f662e1e1b3a03c27e0f5ce"
+  "size": 318418,
+  "mtime": 1798088520,
+  "sha256": "062d76ca94a09b479c8ee00b4f0bc0b70b26ceb91cfa5064066e1eb8afb3f478"
  },
  "Chhutki/Part2/work/review1.jpg": {
   "size": 340949,
@@ -6615,9 +6760,9 @@
   "sha256": "8bb6c82d48b40e1c41018b3c77c74e3966950c35f626e16fb7a3c8c3792ff8f5"
  },
  "Chhutki/Part2/work/score.wav": {
-  "size": 7476044,
-  "mtime": 1798051141,
-  "sha256": "cb605ae10fc38c370112470a08f3c729a3cd6282ea301abd7821d22a83759be3"
+  "size": 10900044,
+  "mtime": 1798088614,
+  "sha256": "5467c3d06a44fe2c46a155495a018d5274c8af1c917183d719d44bd0ed197f0c"
  },
  "Chhutki/Part2/work/takes/ammi-1929556684.wav": {
   "size": 208844,
@@ -6714,6 +6859,11 @@
   "mtime": 1798049172,
   "sha256": "6aee8c694b49e9630943ecf23ab4436dbef3ede72155d8dfb8ccc1764b158947"
  },
+ "Chhutki/Part2/work/takes/noori-44a79a6d35.wav": {
+  "size": 178844,
+  "mtime": 1798088425,
+  "sha256": "bfdfd650ad7b65494facef7dab852e8676580c612477aa3d0e6f34ed6824ec11"
+ },
  "Chhutki/Part2/work/takes/noori-4b716294cc.wav": {
   "size": 117644,
   "mtime": 1798049135,
@@ -6728,6 +6878,16 @@
   "size": 217244,
   "mtime": 1798049118,
   "sha256": "e6ab35b63a3207327e5f050b2f84a451f64e8703529787025fc72d3882bf0b43"
+ },
+ "Chhutki/Part2/work/takes/noori-5a4f27affd.wav": {
+  "size": 222044,
+  "mtime": 1798088459,
+  "sha256": "e5ab5da73fec73da59e8604a4408ee87c2cbe6aaa396571782010690ce2f70d8"
+ },
+ "Chhutki/Part2/work/takes/noori-6edfe27746.wav": {
+  "size": 189644,
+  "mtime": 1798088409,
+  "sha256": "da123b05576e02022adfd337ec1a41b33baa5c55595020636a8031de3ffc6388"
  },
  "Chhutki/Part2/work/takes/noori-7612ab4df3.wav": {
   "size": 138044,
@@ -6749,15 +6909,55 @@
   "mtime": 1798049084,
   "sha256": "268ebd50f1fe872c8cb5c67fbd1611699ad774eea04d02b06ae2f5df81610dd6"
  },
+ "Chhutki/Part2/work/takes/noori-8ab2497cd5.wav": {
+  "size": 208844,
+  "mtime": 1798088420,
+  "sha256": "e59efb0d7ed6f364db4b8c47e5cfbe3909fca8be8ab967d617d5e0a714ba21be"
+ },
  "Chhutki/Part2/work/takes/noori-a480ad55f4.wav": {
   "size": 110444,
   "mtime": 1798049344,
   "sha256": "af763beadfa0dd208b26ba610eb38a591f5edc977ea0667e0855ae20c107a31b"
  },
+ "Chhutki/Part2/work/takes/noori-af2a34a033.wav": {
+  "size": 171644,
+  "mtime": 1798088450,
+  "sha256": "a877e696ac92c2659f3673a20c789de7c07cd962b8f9096ae7f723ac5fec9df0"
+ },
+ "Chhutki/Part2/work/takes/noori-b0d9dcc042.wav": {
+  "size": 160844,
+  "mtime": 1798088446,
+  "sha256": "651a80187e25e9fb53352f11ceacc21fd665db1f074c750ea56e3319fe65280a"
+ },
+ "Chhutki/Part2/work/takes/noori-cbd59e46f4.wav": {
+  "size": 196844,
+  "mtime": 1798088430,
+  "sha256": "81f54ecf15ea961f2078a3325a949400e62f0a41eb5d3e10092bf12f62fed763"
+ },
  "Chhutki/Part2/work/takes/noori-ce4ae1517c.wav": {
   "size": 146444,
   "mtime": 1798049180,
   "sha256": "d069c65b5efb806bea1bc59243c93d3cf1b8dd98d358912b4247541a8c25da1b"
+ },
+ "Chhutki/Part2/work/takes/noori-d5695348bb.wav": {
+  "size": 168044,
+  "mtime": 1798088437,
+  "sha256": "b96677930975a621503639b9a13b51a0c4d1fa3d4f855ec5971444a0fa555bf9"
+ },
+ "Chhutki/Part2/work/takes/noori-e6f0016ce2.wav": {
+  "size": 118844,
+  "mtime": 1798088441,
+  "sha256": "c46e6909162219492ea2c0ded3355ae39ac4c6680282bbe31f0e8e79771c861f"
+ },
+ "Chhutki/Part2/work/takes/noori-ef4b946716.wav": {
+  "size": 103244,
+  "mtime": 1798088453,
+  "sha256": "abd659ac6b9ced121adfbadcc2784f9089ef8f6045a3d2d60d2bf4fc18e77b4d"
+ },
+ "Chhutki/Part2/work/takes/noori-ffd3e435bf.wav": {
+  "size": 214844,
+  "mtime": 1798088415,
+  "sha256": "bec457ea37788c49d8a1e7bd3aea6e35dd9f64ccd977acf0fa77127d43f93a6e"
  },
  "Chhutki/Part3/Chhutki-Part-3-Clean.mp4": {
   "size": 84129020,
@@ -8104,6 +8304,26 @@
   "mtime": 1798050006,
   "sha256": "5f11e87fbe21a646ccd7d090fe4d46dafd8805bc621c0f64a59dae5be9bed23e"
  },
+ "Chhutki/original/Chhutki-Part-1-Clean.mp4": {
+  "size": 91916937,
+  "mtime": 1798047683,
+  "sha256": "e60bf8523e8370d35990bbf4eea5f007c4781631eb0377c080eee342b87f2f89"
+ },
+ "Chhutki/original/Chhutki-Part-1.mp4": {
+  "size": 70942700,
+  "mtime": 1798047736,
+  "sha256": "f43682bc841c8f2591d8095ea95ae940b81d1bbf681fa3624144b82911358577"
+ },
+ "Chhutki/original/Chhutki-Part-2-Clean.mp4": {
+  "size": 96927214,
+  "mtime": 1798051663,
+  "sha256": "8374ef52e5402a282bfa973d712a6d8fbae9e89a7ef14042f0c31dcd463c37da"
+ },
+ "Chhutki/original/Chhutki-Part-2.mp4": {
+  "size": 73390574,
+  "mtime": 1798051735,
+  "sha256": "a2dbfae63ca2890e2fde103e38be5be4a942e890f9e67c73b9801fdcebc6a43e"
+ },
  "Chhutki/work/Cast-Hindi.mp4.jpg": {
   "size": 90952,
   "mtime": 1798047817,
@@ -8408,6 +8628,1181 @@
   "size": 321417,
   "mtime": 1798047241,
   "sha256": "a598e657c2b0853725e319f66bc2177e0936c305af6e0e39b828d29285baeff2"
+ },
+ "Dadi/Part1/Gemini/Cover.jpg": {
+  "size": 155630,
+  "mtime": 1798196301,
+  "sha256": "c26ed4f8a89e9af0bb5e422bac3fce2ca69c45a38ea38b90ee2d29c9d4728aa1"
+ },
+ "Dadi/Part1/Gemini/Dadi-Part-1-Gemini-Clean.mp4": {
+  "size": 88654447,
+  "mtime": 1798196247,
+  "sha256": "f1c27821fc3377610f9c502109842b01520093f09778e825620c9bb7a179ba44"
+ },
+ "Dadi/Part1/Gemini/Dadi-Part-1-Gemini.mp4": {
+  "size": 67698638,
+  "mtime": 1798196300,
+  "sha256": "9485e8fbf3b99169550d8a22617aabacdd07147889b4e57ff413b795a4259d21"
+ },
+ "Dadi/Part1/Gemini/captions.jpg": {
+  "size": 737372,
+  "mtime": 1798196346,
+  "sha256": "e0133c917552e079e52968db3951e0c34bb6dcd6e31fc177c866bf25a2ac60b6"
+ },
+ "Dadi/Part1/Gemini/effects.wav": {
+  "size": 6944044,
+  "mtime": 1798196215,
+  "sha256": "1defe475b809a527a111fa47123c5ca7149ead0c337a592a8d24abfb16fe9a40"
+ },
+ "Dadi/Part1/Gemini/film0.mp4": {
+  "size": 86803230,
+  "mtime": 1798192746,
+  "sha256": "d080d452aff79045dd66cd27be5121b82d40c6361d4cc59d8c9db58769dd1b2f"
+ },
+ "Dadi/Part1/Gemini/master-first-music.m4a": {
+  "size": 1809369,
+  "mtime": 1798195832,
+  "sha256": "cbabbe9c33eeb823393ec11461b0cde4fa11dc246c41eff83a8049322d9855fb"
+ },
+ "Dadi/Part1/Gemini/master.m4a": {
+  "size": 1836728,
+  "mtime": 1798196246,
+  "sha256": "f21c741cfda339b370a4bf8f4488496d511aea5d46a22758abe8083ce6ae522a"
+ },
+ "Dadi/Part1/Gemini/mix.wav": {
+  "size": 13888044,
+  "mtime": 1798196233,
+  "sha256": "961b643a26b5e6ad79f93fc202427f16791b4af059115bdd9e1aec6793b59d4e"
+ },
+ "Dadi/Part1/Gemini/music/closing_in.wav": {
+  "size": 17395318,
+  "mtime": 1798195927,
+  "sha256": "3fdba0b1fe6903ae9cc7d9a63b3728a50158e30b4d2cb575865a4b9ffad9b636"
+ },
+ "Dadi/Part1/Gemini/music/dread.wav": {
+  "size": 16811638,
+  "mtime": 1798191732,
+  "sha256": "60505eae7f666b0c72ad3a0744aa12370b7b654e1055d6387eb2638ceb207f8a"
+ },
+ "Dadi/Part1/Gemini/music/memory.wav": {
+  "size": 17318518,
+  "mtime": 1798191735,
+  "sha256": "f2c6a682dd2c20371b3e1930a3f2e5903c5823d58298cc93c6901c0426589092"
+ },
+ "Dadi/Part1/Gemini/music/stalking.wav": {
+  "size": 17326198,
+  "mtime": 1798195927,
+  "sha256": "df97edfc272f0b292846c4f467d94e1a92d66ebb6ecd614488b87012cc13fdb9"
+ },
+ "Dadi/Part1/Gemini/music/tension.wav": {
+  "size": 17326198,
+  "mtime": 1798191732,
+  "sha256": "bcfbc2eb3c2d3bb6107318907f29ff302072471e5e751c69fc66aada7ff7bf9b"
+ },
+ "Dadi/Part1/Gemini/music/terror.wav": {
+  "size": 17249398,
+  "mtime": 1798195928,
+  "sha256": "aa6c625dd332d4370ab7e3ad11ee7edf12bbe54397ac26257138fd0a3f317327"
+ },
+ "Dadi/Part1/Gemini/performance.wav": {
+  "size": 3472044,
+  "mtime": 1798196209,
+  "sha256": "0b1abb86bdb7142e1257bb2c0570080f933fb7ad249a0dfed125f324701480e6"
+ },
+ "Dadi/Part1/Gemini/score.wav": {
+  "size": 6944044,
+  "mtime": 1798196215,
+  "sha256": "64b7cd61c6093d17b3f3ee0fbf52b7f3ce4afde032ea30ee7af175c1f639a4d4"
+ },
+ "Dadi/Part1/Gemini/takes/01-1667dc3b-1.wav": {
+  "size": 115280,
+  "mtime": 1798191391,
+  "sha256": "28a1a1f93e426cf410233f54a23bb538313e639294c04545fa4454a1df29f10c"
+ },
+ "Dadi/Part1/Gemini/takes/01-1667dc3b-2.wav": {
+  "size": 104240,
+  "mtime": 1798191392,
+  "sha256": "0bb5a82a1356c1c476a4d681c60fee4e377b5d896764559efe4ecd4f3927b3c2"
+ },
+ "Dadi/Part1/Gemini/takes/02-d2bfeb9d-1.wav": {
+  "size": 220400,
+  "mtime": 1798191392,
+  "sha256": "bb8d0989e8248b84e2fa93fcc2efe995004d3603cfd741d4b82f7f2e2cbeb229"
+ },
+ "Dadi/Part1/Gemini/takes/02-d2bfeb9d-2.wav": {
+  "size": 245840,
+  "mtime": 1798191392,
+  "sha256": "86334411e0e6abefca3bf01c8aa315783a9934d24c04147176c41c4bbe0623a5"
+ },
+ "Dadi/Part1/Gemini/takes/03-585603cc-1.wav": {
+  "size": 187760,
+  "mtime": 1798191396,
+  "sha256": "0203e9992218fc16e641ade565c1cd0e07d481d5ad2f16160c3a868cd5863c5b"
+ },
+ "Dadi/Part1/Gemini/takes/03-585603cc-2.wav": {
+  "size": 218480,
+  "mtime": 1798191398,
+  "sha256": "7f565bf59aa7a451dade91a302cffe481bc0bf96016afd48861f3ca7f75266b0"
+ },
+ "Dadi/Part1/Gemini/takes/04-f48fb591-1.wav": {
+  "size": 294320,
+  "mtime": 1798191398,
+  "sha256": "e4a56fc1c4c2630f6cb9814a48fd84b5e9c6f0034dc44efe6583445cd883cd3e"
+ },
+ "Dadi/Part1/Gemini/takes/04-f48fb591-2.wav": {
+  "size": 297680,
+  "mtime": 1798191398,
+  "sha256": "6e599b793185b36917f4117e0c19f80641c3a7b8dd36454e2a46fe92e3daa566"
+ },
+ "Dadi/Part1/Gemini/takes/05-77ad72f4-1.wav": {
+  "size": 57680,
+  "mtime": 1798191781,
+  "sha256": "12470191d0b58ed46c1fc4eb7cc3f4b7eadebaa7f76d4a044bb8906a4e754ac3"
+ },
+ "Dadi/Part1/Gemini/takes/05-77ad72f4-2.wav": {
+  "size": 58160,
+  "mtime": 1798191781,
+  "sha256": "ff8173bed63672f7a68782c7e618d627d4e5a23a99660fa51c25b236707b5e10"
+ },
+ "Dadi/Part1/Gemini/takes/05-77ad72f4-3.wav": {
+  "size": 53840,
+  "mtime": 1798191782,
+  "sha256": "99df08e9f8366b196a40aca76c529364a9015d38279913efc66b9a43ae2abc5e"
+ },
+ "Dadi/Part1/Gemini/takes/05-77ad72f4-4.wav": {
+  "size": 40880,
+  "mtime": 1798191781,
+  "sha256": "4ee5310035208e28ee232aee0434aff91ce0fd6dda1302728fc557f1aafb9bfd"
+ },
+ "Dadi/Part1/Gemini/takes/05-ecad840c-1.wav": {
+  "size": 69200,
+  "mtime": 1798191402,
+  "sha256": "21da8142e23cca91b401293e06373f4c584fc4adbc02d7cb6607eda6c0ebda8d"
+ },
+ "Dadi/Part1/Gemini/takes/05-ecad840c-2.wav": {
+  "size": 76880,
+  "mtime": 1798191402,
+  "sha256": "2b8442eed2aa3f047072c015c78e6e1da1d58afd505361277234183b3e741ce9"
+ },
+ "Dadi/Part1/Gemini/takes/06-d4a3407e-1.wav": {
+  "size": 142640,
+  "mtime": 1798191403,
+  "sha256": "d073f267cc9ee7b3173d481ca89d7ed4f31ad79480582a355f393fbd086dd937"
+ },
+ "Dadi/Part1/Gemini/takes/06-d4a3407e-2.wav": {
+  "size": 150800,
+  "mtime": 1798191403,
+  "sha256": "29d90225287f662afcb797cce1d01971584cd85e51fe0a27b05f71a168a7bb2d"
+ },
+ "Dadi/Part1/Gemini/takes/07-ea8e65b2-1.wav": {
+  "size": 172880,
+  "mtime": 1798191407,
+  "sha256": "ad8aba5d83ec798b3c0762e6d96520dddc7ba37de9a6f5acc1e15c3c6b5356d7"
+ },
+ "Dadi/Part1/Gemini/takes/07-ea8e65b2-2.wav": {
+  "size": 172880,
+  "mtime": 1798191478,
+  "sha256": "b6af81a0545501e2196a7998c633ef8c623e163d8e6191f1b4a27807b9c9084d"
+ },
+ "Dadi/Part1/Gemini/takes/08-95ef085b-1.wav": {
+  "size": 240560,
+  "mtime": 1798191479,
+  "sha256": "11046acb9833c1a4d29ed35a1b47e77f1e29c2a323906127471d4b778a158c57"
+ },
+ "Dadi/Part1/Gemini/takes/08-95ef085b-2.wav": {
+  "size": 283760,
+  "mtime": 1798191480,
+  "sha256": "a699362a0ec97a38428424d1bf969128b0b8fb5d2818f072fd1bbe655839c9c3"
+ },
+ "Dadi/Part1/Gemini/takes/09-8e33d23b-1.wav": {
+  "size": 56720,
+  "mtime": 1798191482,
+  "sha256": "2d80bc197a9f9cfe3a70a8c0b14d8d8b6d04170eef9f8e62175e99f265d55161"
+ },
+ "Dadi/Part1/Gemini/takes/09-8e33d23b-2.wav": {
+  "size": 50000,
+  "mtime": 1798191483,
+  "sha256": "9d4a1e571839341d37ea881d53e0bb38a9ecb14bca0be45fa11cc3bd97898e25"
+ },
+ "Dadi/Part1/Gemini/takes/10-6032efac-1.wav": {
+  "size": 209360,
+  "mtime": 1798191484,
+  "sha256": "d5c51c5048aa386fc3585d14f556cd4d567cc33a0192efd88a8a2bf910d64e4c"
+ },
+ "Dadi/Part1/Gemini/takes/10-6032efac-2.wav": {
+  "size": 155120,
+  "mtime": 1798191485,
+  "sha256": "7b50c0bfb9cb0fc3b813e87236337a259f09c8c97137551a849829bd39f43060"
+ },
+ "Dadi/Part1/Gemini/takes/11-a1df9eaf-1.wav": {
+  "size": 56240,
+  "mtime": 1798191781,
+  "sha256": "93d3967dff6e699b973ea11805d5689c041d98abbd4e68f7fee7c0554f0821c9"
+ },
+ "Dadi/Part1/Gemini/takes/11-a1df9eaf-2.wav": {
+  "size": 50960,
+  "mtime": 1798191781,
+  "sha256": "7a35b806aa301bb542d35b928e7984db38dfb23668995b41dddc9d951e25b35a"
+ },
+ "Dadi/Part1/Gemini/takes/11-a1df9eaf-3.wav": {
+  "size": 48080,
+  "mtime": 1798191780,
+  "sha256": "6eb6f2aa70c644e438dd5ede0d5354aac7be7141edfa3a3f74a521c27327ccb8"
+ },
+ "Dadi/Part1/Gemini/takes/11-a1df9eaf-4.wav": {
+  "size": 57680,
+  "mtime": 1798191781,
+  "sha256": "eedd1b4ca6c476299b65de3a89673355466827124db568da995ee730775f4470"
+ },
+ "Dadi/Part1/Gemini/takes/11-d97794ab-1.wav": {
+  "size": 98000,
+  "mtime": 1798191487,
+  "sha256": "d20cf4e1aef8152d3480945e9556d7dd6543c59a7f4b83c86ff66c8c93d46c78"
+ },
+ "Dadi/Part1/Gemini/takes/11-d97794ab-2.wav": {
+  "size": 84080,
+  "mtime": 1798191487,
+  "sha256": "bf966c73b4fd982b93a0db757afaf24d96ea6c882740ca833590adcf5be089de"
+ },
+ "Dadi/Part1/Gemini/takes/12-671c749a-1.wav": {
+  "size": 102320,
+  "mtime": 1798191489,
+  "sha256": "ed5771a03b72333e369b8d7c6ce37568a8a0e26efad3d3bfb5b97300ad2b368e"
+ },
+ "Dadi/Part1/Gemini/takes/12-671c749a-2.wav": {
+  "size": 75440,
+  "mtime": 1798191490,
+  "sha256": "c1c05e6a19c542dfa83f886b1cdb52b86c2a64d744c0be650a75e9e89e739695"
+ },
+ "Dadi/Part1/Gemini/takes/12-9610712c-1.wav": {
+  "size": 49520,
+  "mtime": 1798191786,
+  "sha256": "8309631fb9b9558c1e7bd0e89eb7c1cd138780c098053280bd2b6ffb7ff05410"
+ },
+ "Dadi/Part1/Gemini/takes/12-9610712c-2.wav": {
+  "size": 63440,
+  "mtime": 1798191786,
+  "sha256": "c4e35a0f4149662b5db198497f4a2bd366ba39f17a741bb7754fbce0430bc193"
+ },
+ "Dadi/Part1/Gemini/takes/12-9610712c-3.wav": {
+  "size": 51440,
+  "mtime": 1798191811,
+  "sha256": "83ab7021b32c64babc3353788a50a3814fdfe0a73669d6e18c4628ab80ffd916"
+ },
+ "Dadi/Part1/Gemini/takes/12-9610712c-4.wav": {
+  "size": 50960,
+  "mtime": 1798191785,
+  "sha256": "05c403b5b4f8db64e943366c5124da035ea91aee9620d1dca152a173b99f3d7a"
+ },
+ "Dadi/Part1/Gemini/takes/13-fb25d7f4-1.wav": {
+  "size": 176240,
+  "mtime": 1798191498,
+  "sha256": "d673d7c83c3a2a18323612ba524673d7fc3c825e89fb7f9695ae11bc3ad2a66b"
+ },
+ "Dadi/Part1/Gemini/takes/13-fb25d7f4-2.wav": {
+  "size": 155120,
+  "mtime": 1798191519,
+  "sha256": "18ae4202c79cfa81a9dfd16753b876d83ccbc4a3c66f76c37eaf01cd89822acf"
+ },
+ "Dadi/Part1/Gemini/takes/14-388a47da-1.wav": {
+  "size": 88400,
+  "mtime": 1798191494,
+  "sha256": "0a6bae186e24e3a82c62f911eba342164321ec40d4995e0bc4765418efa79d69"
+ },
+ "Dadi/Part1/Gemini/takes/14-388a47da-2.wav": {
+  "size": 90800,
+  "mtime": 1798191520,
+  "sha256": "e662febdc15a7176b6661723e315700a1bf2bc1606ae8e9911cefaeb388e33c8"
+ },
+ "Dadi/Part1/Gemini/takes/14-a8117d6a-1.wav": {
+  "size": 95120,
+  "mtime": 1798191811,
+  "sha256": "6095a35c6f604fafa56da02c205f6a74084c1c5491e660c8a6c2315f0e4452e6"
+ },
+ "Dadi/Part1/Gemini/takes/14-a8117d6a-2.wav": {
+  "size": 114800,
+  "mtime": 1798191786,
+  "sha256": "3b14f80d3d5dd71fb65d72b90ffe00ad7acf938dca9b942b0b239f3983e3c299"
+ },
+ "Dadi/Part1/Gemini/takes/14-a8117d6a-3.wav": {
+  "size": 79760,
+  "mtime": 1798191811,
+  "sha256": "2a77e20c26f1d9254ce8e9c9e58b209aa6bbb760bef169f249be486d6a01e29f"
+ },
+ "Dadi/Part1/Gemini/takes/14-a8117d6a-4.wav": {
+  "size": 120560,
+  "mtime": 1798191812,
+  "sha256": "7b05e350bda2a673082c9dfc380f7c63f29642d61da5877c8d78e4044e1c8957"
+ },
+ "Dadi/Part1/Gemini/takes/15-75b0df6e-1.wav": {
+  "size": 75920,
+  "mtime": 1798191523,
+  "sha256": "b051a361ab204e90293d5d398febe9e05f15690c15419284d2b8f11df9d2e9c9"
+ },
+ "Dadi/Part1/Gemini/takes/15-75b0df6e-2.wav": {
+  "size": 46640,
+  "mtime": 1798191528,
+  "sha256": "53395330c596fac07f068376dc2ef15ecb33a35e0cf8383176d506dc96865909"
+ },
+ "Dadi/Part1/Gemini/takes/15-a76d9468-1.wav": {
+  "size": 43760,
+  "mtime": 1798191815,
+  "sha256": "fa62edc2ab5a00290a6de8262915a709ca27bc73b9dc8404a77d0128eaac2514"
+ },
+ "Dadi/Part1/Gemini/takes/15-a76d9468-2.wav": {
+  "size": 43280,
+  "mtime": 1798191816,
+  "sha256": "528fc281df4956a5450c8caf3bc2a9d565751a6c0f15de88d2da5ed5afc03f52"
+ },
+ "Dadi/Part1/Gemini/takes/15-a76d9468-3.wav": {
+  "size": 56720,
+  "mtime": 1798191790,
+  "sha256": "ec83f9a762bd7c2021d7e2896180c82cd339ddb07bd5e50d301bcd7c588c8723"
+ },
+ "Dadi/Part1/Gemini/takes/15-a76d9468-4.wav": {
+  "size": 39920,
+  "mtime": 1798191816,
+  "sha256": "c6ccfdcc3bddf34dd204b549b1a149bb68f182aed2e3d930f3f09a020716d0cd"
+ },
+ "Dadi/Part1/Gemini/takes/16-96d3da2a-1.wav": {
+  "size": 95120,
+  "mtime": 1798191524,
+  "sha256": "646c4cf651c0b31a9a9e7ab1a6bd43a5426cd1db4bfaadfafb18e27a5ea94217"
+ },
+ "Dadi/Part1/Gemini/takes/16-96d3da2a-2.wav": {
+  "size": 64400,
+  "mtime": 1798191525,
+  "sha256": "2511077a2c6558cdc4c2d49b94465563505683e3ccc62fa562fef5c3b4db0337"
+ },
+ "Dadi/Part1/Gemini/takes/16-9a8b959b-1.wav": {
+  "size": 125288,
+  "mtime": 1798192508,
+  "sha256": "cb82bc92edbb7bcb7f504a6efbca8e86ee80f00380a2d95a2ffdfb994eb3d624"
+ },
+ "Dadi/Part1/Gemini/takes/16-9a8b959b-2.wav": {
+  "size": 69200,
+  "mtime": 1798191815,
+  "sha256": "0a1ca185795499d45728bc75020c1bed662ae417eeee88f7a7019ed2c77ce114"
+ },
+ "Dadi/Part1/Gemini/takes/16-9a8b959b-3.wav": {
+  "size": 83600,
+  "mtime": 1798191816,
+  "sha256": "f056059290302073a52342e205c307790468112d5ad325c855e3447a449b68aa"
+ },
+ "Dadi/Part1/Gemini/takes/16-9a8b959b-4.wav": {
+  "size": 71120,
+  "mtime": 1798191816,
+  "sha256": "2b87e49902d2d21f3f5e607fa9b91fa70303b0fe913deff0fcc2cd3d0067f945"
+ },
+ "Dadi/Part1/Gemini/takes/17-17a34d3a-1.wav": {
+  "size": 81680,
+  "mtime": 1798191528,
+  "sha256": "f1ef069e27f26e4ad8fee64ca6e4ce73858aa01766a042a180d9bd8737d6026c"
+ },
+ "Dadi/Part1/Gemini/takes/17-17a34d3a-2.wav": {
+  "size": 53360,
+  "mtime": 1798191529,
+  "sha256": "1fdb71be73f54828dc3c1045b2a57f3206715c57026d7b61d8471df6b01ff6a2"
+ },
+ "Dadi/Part1/Gemini/takes/17-cdf592ab-1.wav": {
+  "size": 54320,
+  "mtime": 1798191529,
+  "sha256": "af437d38f8ae616a784e2405ab8081083c1ebac7f6ef92fc84743186e8f89644"
+ },
+ "Dadi/Part1/Gemini/takes/17-cdf592ab-2.wav": {
+  "size": 47120,
+  "mtime": 1798191532,
+  "sha256": "ec8afeb8b5e9e96b04e6cd7753ce57f8652ef44884720d8486ab5290e8ad3377"
+ },
+ "Dadi/Part1/Gemini/takes/17-d7aabdf1-1.wav": {
+  "size": 61520,
+  "mtime": 1798191817,
+  "sha256": "8bd35a178dfff93df9c8ffbb96c1884c69edf5faab2cbdbb35753505a9fecdba"
+ },
+ "Dadi/Part1/Gemini/takes/17-d7aabdf1-3.wav": {
+  "size": 62000,
+  "mtime": 1798191820,
+  "sha256": "18a034dd9677012ef20b9cd23180fcbc7ac14431051abf6567c5ef24f9078f04"
+ },
+ "Dadi/Part1/Gemini/takes/18-54f585d4-1.wav": {
+  "size": 87920,
+  "mtime": 1798191532,
+  "sha256": "5617d2f73a3c0df289c21771cff5f50f03e0eff7d5b87eb75fd105140273ef1a"
+ },
+ "Dadi/Part1/Gemini/takes/18-54f585d4-2.wav": {
+  "size": 103280,
+  "mtime": 1798191534,
+  "sha256": "5c752ebd91a44149e741a91c4343a57b97acd16cf00085751821f4d8b479c45c"
+ },
+ "Dadi/Part1/Gemini/takes/19-2d8f1c33-1.wav": {
+  "size": 130640,
+  "mtime": 1798191605,
+  "sha256": "f4f11fae00ffa154da3198cf06229172b665019046540b74366e78b0117049f8"
+ },
+ "Dadi/Part1/Gemini/takes/19-2d8f1c33-2.wav": {
+  "size": 56240,
+  "mtime": 1798191607,
+  "sha256": "0fc804d50c1af26f38ba9cd91120cc6476fb5c941158990b66651ad204bdfba4"
+ },
+ "Dadi/Part1/Gemini/takes/20-762ea1a6-1.wav": {
+  "size": 168560,
+  "mtime": 1798191543,
+  "sha256": "a8f3abc6e7f6d23df3c4863e23c1d01462d282d4e6bdbf4644c63be55bcab56b"
+ },
+ "Dadi/Part1/Gemini/takes/20-762ea1a6-2.wav": {
+  "size": 192080,
+  "mtime": 1798191610,
+  "sha256": "e4603da7bd6f7e7e5d015700a4b86efff67d94da11aaecbcf1d5fa8dc178f7a1"
+ },
+ "Dadi/Part1/Gemini/takes/20-a606bc0e-2.wav": {
+  "size": 141200,
+  "mtime": 1798191821,
+  "sha256": "a5e0fda891f35093efc86fc0fef707e0ea39ff228cf1e9d23cc13a411c632b7c"
+ },
+ "Dadi/Part1/Gemini/takes/21-3679a24b-1.wav": {
+  "size": 254480,
+  "mtime": 1798191575,
+  "sha256": "1f0eb283d3f746a51976bc2b98b489a4e10023129d8868238186f8743b37c6ec"
+ },
+ "Dadi/Part1/Gemini/takes/21-3679a24b-2.wav": {
+  "size": 212240,
+  "mtime": 1798191580,
+  "sha256": "375d3bc21bbf098d71abd61610705eeafb932d549b2c7074ad3659270b2c274e"
+ },
+ "Dadi/Part1/Gemini/takes/22-ed22a883-1.wav": {
+  "size": 106160,
+  "mtime": 1798191585,
+  "sha256": "cad1af3054268f03798358aae6a32883cb08c5dc9e85417eb5cd7b0d42b71213"
+ },
+ "Dadi/Part1/Gemini/takes/22-ed22a883-2.wav": {
+  "size": 139280,
+  "mtime": 1798191589,
+  "sha256": "a1d8f76088945523b8bb504fe7e17ce76455997a6a03cb5d9f09d5b694c2fd2b"
+ },
+ "Dadi/Part1/Gemini/takes/22-fadaefa8-1.wav": {
+  "size": 121040,
+  "mtime": 1798191896,
+  "sha256": "0071e534df299306d7a0631a0d830b72360e7317ab1a895e6d8fea9429f990c3"
+ },
+ "Dadi/Part1/Gemini/takes/22-fadaefa8-3.wav": {
+  "size": 139760,
+  "mtime": 1798191872,
+  "sha256": "682305c19f7c94016932fb3bdc66191a3fed19aac30b77a1c32fdeb01991469d"
+ },
+ "Dadi/Part1/Gemini/takes/22-fadaefa8-4.wav": {
+  "size": 125360,
+  "mtime": 1798191902,
+  "sha256": "f2e5792ba5741a5defbdb9a1a521278049c4508e4604c5377ebf371ad5924c9a"
+ },
+ "Dadi/Part1/Gemini/takes/23-522b1ada-1.wav": {
+  "size": 260720,
+  "mtime": 1798191892,
+  "sha256": "a12e512878e2e111f37a2dae4cd15a04d71d5f3fdf41030a620c0b5546c2198e"
+ },
+ "Dadi/Part1/Gemini/takes/23-522b1ada-2.wav": {
+  "size": 269840,
+  "mtime": 1798191897,
+  "sha256": "a22b1d13a69f0cda6c0c41e6d271322a7402b65fc9e51f07cd468c2030aa15ba"
+ },
+ "Dadi/Part1/Gemini/takes/23-522b1ada-3.wav": {
+  "size": 255440,
+  "mtime": 1798191898,
+  "sha256": "c5002c098876f4c396b65682658bc4b4dc3e68d2fd28cce6c91d5f7defee100e"
+ },
+ "Dadi/Part1/Gemini/takes/23-e894654f-1.wav": {
+  "size": 332720,
+  "mtime": 1798191596,
+  "sha256": "8cbede1330717588699729b31467036a380b252e869452982d44c5c298d2e572"
+ },
+ "Dadi/Part1/Gemini/takes/23-e894654f-2.wav": {
+  "size": 301040,
+  "mtime": 1798191601,
+  "sha256": "b049e381a95dce4900d443125396267b690cfe2886518c8b2520711686098b2c"
+ },
+ "Dadi/Part1/Gemini/takes/24-3cac2ea5-1.wav": {
+  "size": 97040,
+  "mtime": 1798191606,
+  "sha256": "3bc5edea2aa23a2941245eaf565feb0fd4c749b3d2ea690c5f993ec97350bcd4"
+ },
+ "Dadi/Part1/Gemini/takes/24-3cac2ea5-2.wav": {
+  "size": 59600,
+  "mtime": 1798191609,
+  "sha256": "c813d2da89f0fc660f719ac170bc98c8334c3202ded46901dcdd273f04526df0"
+ },
+ "Dadi/Part1/Gemini/takes/25-468d5689-1.wav": {
+  "size": 210800,
+  "mtime": 1798191611,
+  "sha256": "b809df657849e362adf7788cf56fbc489262f8553a24a61f9c9401e72533afc1"
+ },
+ "Dadi/Part1/Gemini/takes/25-468d5689-2.wav": {
+  "size": 234320,
+  "mtime": 1798191638,
+  "sha256": "9677f5df2bcc9eaa72e5c5ccab0b09a4430e1a0aa83bb5c00b28dd580aafa112"
+ },
+ "Dadi/Part1/Gemini/takes/26-c7659331-1.wav": {
+  "size": 55760,
+  "mtime": 1798191614,
+  "sha256": "ba54c19f871f0fca829a7a0e5cf10681067969b456866b9a4f676cde36964d22"
+ },
+ "Dadi/Part1/Gemini/takes/26-c7659331-2.wav": {
+  "size": 83120,
+  "mtime": 1798191641,
+  "sha256": "09fa3ad525776d5d46c8b2b16bf5398c3c11ba31af4ddde550d721c14299f5e3"
+ },
+ "Dadi/Part1/Gemini/takes/27-c40345b9-1.wav": {
+  "size": 190640,
+  "mtime": 1798191641,
+  "sha256": "8510366f4bcffc894b62f6691360c01bef64e7fe17337da319d14bd3873c6b9d"
+ },
+ "Dadi/Part1/Gemini/takes/27-c40345b9-2.wav": {
+  "size": 188720,
+  "mtime": 1798191644,
+  "sha256": "d6b085c5e6c332d6b78530a263fff7ea4a4f2d5fa2f0b5e8dcb1d994e2a936ca"
+ },
+ "Dadi/Part1/Gemini/voice.wav": {
+  "size": 6944044,
+  "mtime": 1798196209,
+  "sha256": "b1f75892b3552190716ceea3ab9fb81dd531b183fffcfab9cde6a348b83f5674"
+ },
+ "Dadi/Voice-Test/dadi-0-current.mp3": {
+  "size": 161972,
+  "mtime": 1798136552,
+  "sha256": "d404d8aa11653f6d76e2827e6a67873e16ca90f24b0859fbf36eba8922daea36"
+ },
+ "Dadi/Voice-Test/dadi-1-roopa_hi_narration.mp3": {
+  "size": 131701,
+  "mtime": 1798136553,
+  "sha256": "853ddc31a95aac009c63eaa023e62413324ccd4c54072c77f2bf4e8789762f82"
+ },
+ "Dadi/Voice-Test/dadi-10-eleven_c.mp3": {
+  "size": 202754,
+  "mtime": 1798136560,
+  "sha256": "d818e2ff76af943574626fe7144e1d2004faace4df8982688d87a965770c7f43"
+ },
+ "Dadi/Voice-Test/dadi-2-shilpa_hi_narration.mp3": {
+  "size": 137970,
+  "mtime": 1798136554,
+  "sha256": "99a3c3e44594191e7d8df25694e2409261b118d823b116063f5fc1b9784f8500"
+ },
+ "Dadi/Voice-Test/dadi-3-suman_hi_companion.mp3": {
+  "size": 139642,
+  "mtime": 1798136555,
+  "sha256": "1be935f65640e71b163a65bbc6e7f2a6877dbea1467813910ee8535641f0c748"
+ },
+ "Dadi/Voice-Test/dadi-4-shalini_hi_companion.mp3": {
+  "size": 155106,
+  "mtime": 1798136556,
+  "sha256": "e83af4f2726a2b6043daf1c8632581f00489c8af30749fc4c140c7fdaa45c14c"
+ },
+ "Dadi/Voice-Test/dadi-5-sanchita_hi_romantic.mp3": {
+  "size": 150091,
+  "mtime": 1798136556,
+  "sha256": "4b7631441f1fc9eb196e454f6db0824657195816d19bf984bb03ac3968f7bfb3"
+ },
+ "Dadi/Voice-Test/dadi-6-simran_hi_latenight.mp3": {
+  "size": 162212,
+  "mtime": 1798136557,
+  "sha256": "af9021def691fa91f598ab2fbe9b5cee7cee43eb4b5c01c73fb651aab6fb7ae3"
+ },
+ "Dadi/Voice-Test/dadi-7-sarika_hi_conversation.mp3": {
+  "size": 130029,
+  "mtime": 1798136558,
+  "sha256": "89db708777dfb99bf417678a9eb1096d250ccc32d8cab21f7e137b06df190dc3"
+ },
+ "Dadi/Voice-Test/dadi-8-eleven_a.mp3": {
+  "size": 204008,
+  "mtime": 1798136559,
+  "sha256": "43e015d34b3d7028eb64bcc66592209433efa6754bab5b2309ffc02f011e0e03"
+ },
+ "Dadi/Voice-Test/dadi-9-eleven_b.mp3": {
+  "size": 209023,
+  "mtime": 1798136559,
+  "sha256": "72049b7005ed9caa9e8469858fc958ab5a0fdf5f5fd5ec43d3c2c2b8750a9ea4"
+ },
+ "Dadi/Voice-Test/dadi-gemini-1-old_a.mp3": {
+  "size": 266702,
+  "mtime": 1798190557,
+  "sha256": "216501b69da9c9a8371082864272101aa5021fd23c0009f3c7b9593dfbb36c4e"
+ },
+ "Dadi/Voice-Test/dadi-gemini-2-old_b.mp3": {
+  "size": 223234,
+  "mtime": 1798190558,
+  "sha256": "225f8aab5373d75d35cb99b1b4fbd1c9a305a7c58733475aeaa5e86790da6f36"
+ },
+ "Dadi/Voice-Test/dadi-gemini-3-concierge7.mp3": {
+  "size": 236608,
+  "mtime": 1798190560,
+  "sha256": "99820317cec3fcc5280dbc6caf3bc1cafe09d71681984a3199e3d8d396996bfc"
+ },
+ "Dadi/Voice-Test/dadi-gemini-4-concierge3.mp3": {
+  "size": 217382,
+  "mtime": 1798190561,
+  "sha256": "628cbe838e47f0c915d6852fe6299eedf27a4ac097bf0c1af1ef19a70d8fa71c"
+ },
+ "Dadi/Voice-Test/narr-0-current.mp3": {
+  "size": 319542,
+  "mtime": 1798136535,
+  "sha256": "98b12f893aa32322e9f8c479fd94ce6cbc7d3844362ef0e2b22953e568c73b36"
+ },
+ "Dadi/Voice-Test/narr-1-shubh_hi_stories_dramatic.mp3": {
+  "size": 252491,
+  "mtime": 1798136536,
+  "sha256": "d953e764460ffc42d53add2eb483f41ef01decbf6834af7c17353540a2a7459b"
+ },
+ "Dadi/Voice-Test/narr-10-eleven_g.mp3": {
+  "size": 257506,
+  "mtime": 1798136549,
+  "sha256": "855de3f92e433a9ba51d70419c485dc2d9c206980ab32eeffae91e5a32218766"
+ },
+ "Dadi/Voice-Test/narr-11-eleven_h.mp3": {
+  "size": 284674,
+  "mtime": 1798136550,
+  "sha256": "c0289fe7a88e28e346035dfe7fe35486474e10878453e10844d8fc82d4313c10"
+ },
+ "Dadi/Voice-Test/narr-12-eleven_i.mp3": {
+  "size": 256253,
+  "mtime": 1798136551,
+  "sha256": "be0092d98ebaea1eccd8025c816114e68255b8fd5c9862c0d64f834a115e08cf"
+ },
+ "Dadi/Voice-Test/narr-2-mukul_hi_suspense.mp3": {
+  "size": 274225,
+  "mtime": 1798136537,
+  "sha256": "b530a5c47a29276ab4c63c3cfeb08d4f4dcab367ab9a5445c2c1d837af83d818"
+ },
+ "Dadi/Voice-Test/narr-3-ratan_hi_latenight.mp3": {
+  "size": 263358,
+  "mtime": 1798136538,
+  "sha256": "b325bf1486d8ed4d1fe45af39ff022c506a0c695332218e04c9e30632aa47c33"
+ },
+ "Dadi/Voice-Test/narr-4-mani_hi_conversational.mp3": {
+  "size": 304736,
+  "mtime": 1798136540,
+  "sha256": "1203a1e8acdf5073e315f60562a224bf58f7fcd2313a38e1d2d17cb13d94184f"
+ },
+ "Dadi/Voice-Test/narr-5-anand_hi_documentary.mp3": {
+  "size": 289689,
+  "mtime": 1798136541,
+  "sha256": "293ed0255c690648d1dad16e5f4555b2768a702fe0fb7dbf7284d65eea3c79df"
+ },
+ "Dadi/Voice-Test/narr-6-mani_hi_devotional.mp3": {
+  "size": 298884,
+  "mtime": 1798136543,
+  "sha256": "f49ad7165e4c8ba0e3bc8f633951687153d104231109025384be80c5ef57ed03"
+ },
+ "Dadi/Voice-Test/narr-7-eleven_d.mp3": {
+  "size": 242460,
+  "mtime": 1798136544,
+  "sha256": "c7e4b2bc12a54d5401b2cf0d980927c9fe55deafc6c5e79ab1b355c171507314"
+ },
+ "Dadi/Voice-Test/narr-8-eleven_e.mp3": {
+  "size": 247475,
+  "mtime": 1798136546,
+  "sha256": "4f3622bfbaa323c5cb0011873a7126c2aa7845d0935c549f66710b429d25cc86"
+ },
+ "Dadi/Voice-Test/narr-9-eleven_f.mp3": {
+  "size": 248729,
+  "mtime": 1798136547,
+  "sha256": "11f841fe078fd32e99429bfd34303eab738f708a1a6fb26882e86beddc9bce58"
+ },
+ "Dadi/Voice-Test/narr-gemini-1-deep_a.mp3": {
+  "size": 288435,
+  "mtime": 1798190563,
+  "sha256": "a442d13b9f601bfa8d7ebd03ef28fba39c61cc797aec6eed42785ff25d1c4b21"
+ },
+ "Dadi/Voice-Test/narr-gemini-2-deep_b.mp3": {
+  "size": 304736,
+  "mtime": 1798190565,
+  "sha256": "fcdc2f0301c946ee992bc2432ba19979476b05d5d5ea02cc20e26f0613f31059"
+ },
+ "Dadi/Voice-Test/narr-gemini-3-storyteller5.mp3": {
+  "size": 279658,
+  "mtime": 1798190567,
+  "sha256": "43edb1ae40621aaeef27b3bbcad1d0232b2c6ff88cdb8342bd548873f59da6bd"
+ },
+ "Dadi/Voice-Test/narr-gemini-4-algenib.mp3": {
+  "size": 252491,
+  "mtime": 1798190569,
+  "sha256": "b58cbb9f5ac19a1db76a12b11ebd8a39bcfeb7a63540b641375f59ea2c9f2cdb"
+ },
+ "Dadi/Voice-Test/screen/dadi-aarti_hi_customer.wav": {
+  "size": 110340,
+  "mtime": 1798134978,
+  "sha256": "50a2ef08bbc065dd0b6f47663e035e21e1ab2bee9217d39c85770adbf558646f"
+ },
+ "Dadi/Voice-Test/screen/dadi-chaitra_hi_customer.wav": {
+  "size": 138694,
+  "mtime": 1798134978,
+  "sha256": "a3256355c52c32046d9ceb80ce26c778c7d37196598144fa67cd5ecabe3acbcf"
+ },
+ "Dadi/Voice-Test/screen/dadi-ishita_hi_devotional.wav": {
+  "size": 128780,
+  "mtime": 1798134979,
+  "sha256": "a8876bdcd868b939ff778c76b485e22fbaacde8df615386ede6087904025ecb8"
+ },
+ "Dadi/Voice-Test/screen/dadi-kavya_hi_conversational.wav": {
+  "size": 113914,
+  "mtime": 1798134979,
+  "sha256": "8ccf961bf19a69fc4aa8c6be9cc136c84e45b5ec41561d8e4a973cf96fb0c922"
+ },
+ "Dadi/Voice-Test/screen/dadi-priya_hi_recovery.wav": {
+  "size": 109544,
+  "mtime": 1798134980,
+  "sha256": "73e26410e9a80b058b58b6372049901518459ad9d083c059bc5ed5a3c05d1bac"
+ },
+ "Dadi/Voice-Test/screen/dadi-ritu_hi_customer_warm.wav": {
+  "size": 113914,
+  "mtime": 1798134981,
+  "sha256": "c475a8d0467cac477641427e4154164b06c4e05cc1cbe66a35408c25dedf2531"
+ },
+ "Dadi/Voice-Test/screen/dadi-roopa_hi_companion.wav": {
+  "size": 99526,
+  "mtime": 1798134979,
+  "sha256": "7548690a838f0f0b10a9ecca9b1865797d53744de956ec7ce9d327f85d80a4a3"
+ },
+ "Dadi/Voice-Test/screen/dadi-roopa_hi_conversational.wav": {
+  "size": 105060,
+  "mtime": 1798134979,
+  "sha256": "97f1f2694056636a493a6b36315fe214c621cb078f3e3d14a5371b26df05fc0b"
+ },
+ "Dadi/Voice-Test/screen/dadi-roopa_hi_recovery.wav": {
+  "size": 115368,
+  "mtime": 1798134979,
+  "sha256": "77e62020b796aef0f39e8e7309d0b621caf4a0c7d61eca23bcbcb3deec16d2db"
+ },
+ "Dadi/Voice-Test/screen/dadi-sanchita_hi_interview.wav": {
+  "size": 123436,
+  "mtime": 1798134979,
+  "sha256": "18c2c0de036929cc316532a20a6bf1dd4de0b1a2e03438f48748d1b268a6e33c"
+ },
+ "Dadi/Voice-Test/screen/dadi-sanchita_hi_romantic.wav": {
+  "size": 118572,
+  "mtime": 1798134979,
+  "sha256": "46170f72cfc3b645faa412628aaf1427baefdd0e0c66f9f28fd7c36246658794"
+ },
+ "Dadi/Voice-Test/screen/dadi-sarika_hi_conversation.wav": {
+  "size": 90222,
+  "mtime": 1798134979,
+  "sha256": "3c933492aafc40dab9ae4911814049f2177823cfafec74ca8e234adfb2b6eab4"
+ },
+ "Dadi/Voice-Test/screen/dadi-shalini_hi_companion.wav": {
+  "size": 152210,
+  "mtime": 1798134980,
+  "sha256": "216bdf4c734bcf4cf9f7a412fe85a95f0d061273155f2d4e75ee04a140a60904"
+ },
+ "Dadi/Voice-Test/screen/dadi-shreya_hi_conversational.wav": {
+  "size": 105002,
+  "mtime": 1798134979,
+  "sha256": "97072dc7f61d0720114e1da49c3dad47e561ebd30a5c26afabcd2e2af6299d9e"
+ },
+ "Dadi/Voice-Test/screen/dadi-simran_hi_latenight.wav": {
+  "size": 123834,
+  "mtime": 1798134979,
+  "sha256": "9f4d92c682643f3bd4fb5548be05d9d8fbecbcbbf2f5b7a6eb999072e972a537"
+ },
+ "Dadi/Voice-Test/screen/dadi-simran_hi_narration.wav": {
+  "size": 99322,
+  "mtime": 1798134979,
+  "sha256": "7b49d32517ee5c77046c927ca43ac846342ac1fc7376f89dc1ee4e509584f500"
+ },
+ "Dadi/Voice-Test/screen/dadi-suchitra_hi_ecomm.wav": {
+  "size": 99804,
+  "mtime": 1798134978,
+  "sha256": "c00504a141fc97ee99167a73e4a74b91901ff72b74a70665a701742df3f863e2"
+ },
+ "Dadi/Voice-Test/screen/dadi-suhani_hi_social.wav": {
+  "size": 123436,
+  "mtime": 1798134981,
+  "sha256": "78b7bc342cf77c7e20bcde8cf92640af56784c0c18c56eb791de4c222f9aeecf"
+ },
+ "Dadi/Voice-Test/screen/dadi-tanya_hi_narration.wav": {
+  "size": 119562,
+  "mtime": 1798134978,
+  "sha256": "5d0b0274a49f9c188447f399116b1c5aa87c9a9f01206989ea1d6e1cf2bc692d"
+ },
+ "Dadi/Voice-Test/screen/dadi-vandana_hi_ecomm.wav": {
+  "size": 133816,
+  "mtime": 1798134978,
+  "sha256": "b351ac5567df8d61a252fa2234f31eb9cc8462617c4e23c0385316e8174c127a"
+ },
+ "Dadi/Voice-Test/screen/narr-aditya_hi_conversational.wav": {
+  "size": 156300,
+  "mtime": 1798134977,
+  "sha256": "3cab22ae3dfd88261257dff9c054d191e91fe5b289345363da221861e3cb75ac"
+ },
+ "Dadi/Voice-Test/screen/narr-advait_hi_character.wav": {
+  "size": 177810,
+  "mtime": 1798134976,
+  "sha256": "03e12093ed6ee5224cf4065168eeb3d592fbba2339b354a488695f5e9943df73"
+ },
+ "Dadi/Voice-Test/screen/narr-amit_hi_conversational.wav": {
+  "size": 144480,
+  "mtime": 1798134977,
+  "sha256": "19309e93b2d265d60923e4b3af5d797f648e8fc4c06a965fa9c3c58e7ea142ec"
+ },
+ "Dadi/Voice-Test/screen/narr-anand_hi_documentary.wav": {
+  "size": 140434,
+  "mtime": 1798134976,
+  "sha256": "df27c96ab21bd7151e986bd149777f5c84bc27626cb8d5714d53fa2d0b69847c"
+ },
+ "Dadi/Voice-Test/screen/narr-anand_hi_news.wav": {
+  "size": 120210,
+  "mtime": 1798134976,
+  "sha256": "2175ff1897a677509ae59bcf93f54d367934f585c3bf907d167d7b5a7dec48ef"
+ },
+ "Dadi/Voice-Test/screen/narr-ashok_hi_character.wav": {
+  "size": 180832,
+  "mtime": 1798134976,
+  "sha256": "dead55aef3d78e31237200047d6ecb2a9c6da8c331283796cf2b58f10573919b"
+ },
+ "Dadi/Voice-Test/screen/narr-ashutosh_hi_conversational.wav": {
+  "size": 137218,
+  "mtime": 1798134977,
+  "sha256": "7134c3c552d8b3afdf2e9a895ada75b90cbe2a97c7a406f7623fb1e5b19e6275"
+ },
+ "Dadi/Voice-Test/screen/narr-girish_hi_devotional.wav": {
+  "size": 153342,
+  "mtime": 1798134976,
+  "sha256": "99990502164dc1eb1884b06c9e540692f31a1e215f67451c28e7111e386fc10d"
+ },
+ "Dadi/Voice-Test/screen/narr-kabir_hi_conversational.wav": {
+  "size": 159934,
+  "mtime": 1798134977,
+  "sha256": "5ded57a4fd304dc25fa1f2005917fb6e5763e8410195fd672c6a936b9141f9d5"
+ },
+ "Dadi/Voice-Test/screen/narr-mahesh_hi_documentary.wav": {
+  "size": 148472,
+  "mtime": 1798134976,
+  "sha256": "e7195df92aac311845c7f67719c9c340c16d7561e5f9d9259c54d3df15e74566"
+ },
+ "Dadi/Voice-Test/screen/narr-manan_hi_conversational.wav": {
+  "size": 128300,
+  "mtime": 1798134977,
+  "sha256": "25b187cc63028cd7682f196084a17585df8f30e9b4b3c3a58e15e1d6faf1007b"
+ },
+ "Dadi/Voice-Test/screen/narr-mani_hi_conversational.wav": {
+  "size": 152518,
+  "mtime": 1798134977,
+  "sha256": "645aed8e9c551531af96418dbdf3cf728ffbd017ee09fe48583e51ea41b59692"
+ },
+ "Dadi/Voice-Test/screen/narr-mani_hi_devotional.wav": {
+  "size": 157148,
+  "mtime": 1798134976,
+  "sha256": "87a756323860da01c836fae8e972a0881b05aa67716fc374b4dc622995cb239a"
+ },
+ "Dadi/Voice-Test/screen/narr-mohit_hi_conversational.wav": {
+  "size": 132396,
+  "mtime": 1798134978,
+  "sha256": "bebaf56e94c5789aa998460de4c8ebfa2dd1c0b1046d2722113f6141d9f97540"
+ },
+ "Dadi/Voice-Test/screen/narr-mukul_hi_ads.wav": {
+  "size": 152568,
+  "mtime": 1798134976,
+  "sha256": "424410db6bc69de256daeaa507dc0781e632bac58f6051ac8fc2940ff822dbd1"
+ },
+ "Dadi/Voice-Test/screen/narr-nachiket_hi_devotional.wav": {
+  "size": 152930,
+  "mtime": 1798134976,
+  "sha256": "aa2fa288ecc17b93c2b743c6bae0c66a2ac7fffb3a9e830f411c5b9ee80912f3"
+ },
+ "Dadi/Voice-Test/screen/narr-rahul_hi_conversational.wav": {
+  "size": 144974,
+  "mtime": 1798134977,
+  "sha256": "3e9647a84de15485b9eb475d8acb4cedb5bcfa3df81381b2dedb21191f7a6f71"
+ },
+ "Dadi/Voice-Test/screen/narr-ratan_hi_documentary.wav": {
+  "size": 152568,
+  "mtime": 1798134977,
+  "sha256": "1d2c798d30614174e17d949604361a96326b6108c38f2c055285cb5059acb92f"
+ },
+ "Dadi/Voice-Test/screen/narr-ratan_hi_latenight_warm.wav": {
+  "size": 116408,
+  "mtime": 1798134977,
+  "sha256": "7917c1dae415764d1e279e82ad2dfb2439fbb1eb152962f547d4c84b26917cc0"
+ },
+ "Dadi/Voice-Test/screen/narr-ratan_hi_recovery.wav": {
+  "size": 128300,
+  "mtime": 1798134977,
+  "sha256": "99ca71fb58eaefef237c1e4fc2330984558245626f17499ad60004b85ffff7df"
+ },
+ "Dadi/Voice-Test/screen/narr-shubh_hi_devotional.wav": {
+  "size": 156972,
+  "mtime": 1798134976,
+  "sha256": "c08c468fd2974c8945f2f331cc6b9bc2ef1af8dc28ee00493c4eea763172dce2"
+ },
+ "Dadi/Voice-Test/screen/narr-shubh_hi_recovery.wav": {
+  "size": 128300,
+  "mtime": 1798134976,
+  "sha256": "6a61df6536643603a4b23db95e56b277f50232bc0827ab5cb88072086ba5ac8d"
+ },
+ "Dadi/Voice-Test/screen/narr-shubh_hi_stories_mixed.wav": {
+  "size": 124256,
+  "mtime": 1798134976,
+  "sha256": "33dbc629a135e6060d84b1fad3f1b0a7df81b4d2e63f8b36ba1bf73988bfa8a5"
+ },
+ "Dadi/Voice-Test/screen/narr-sumit_hi_conversational.wav": {
+  "size": 128970,
+  "mtime": 1798134977,
+  "sha256": "9310b1d92cdfc3d044a38d86ea4532ec9ebbdedf6ec240033fcbc9089422c760"
+ },
+ "Dadi/Voice-Test/screen/narr-tarun_hi_conversational.wav": {
+  "size": 140878,
+  "mtime": 1798134978,
+  "sha256": "21919c1a9b58c2cff6375834061ebb5d6c171ece170719d4e38d809db2c20462"
+ },
+ "Dadi/Voice-Test/screen/narr-vaibhav_hi_social.wav": {
+  "size": 136924,
+  "mtime": 1798134978,
+  "sha256": "ca231fb7bbeeea1c7fc12054aa4559b8b1c59e9e0afcf92cecbbf7e934aa4332"
+ },
+ "Dadi/Voice-Test/takes/dadi-eleven_a.wav": {
+  "size": 570592,
+  "mtime": 1798135493,
+  "sha256": "490b9cf302acf72762e8826abb1122386db053d584dbac0957b2134ea30ee44e"
+ },
+ "Dadi/Voice-Test/takes/dadi-eleven_b.wav": {
+  "size": 585640,
+  "mtime": 1798135492,
+  "sha256": "f05f33db732976b463c67ef8d0e5afbc42b3598ee0aa57fd32087d32c5876d5b"
+ },
+ "Dadi/Voice-Test/takes/dadi-eleven_c.wav": {
+  "size": 566830,
+  "mtime": 1798135492,
+  "sha256": "5a79fe1afa3bba7597ee9e7148d1eb0fba90b3e955997c9d60a8b2a5e552774a"
+ },
+ "Dadi/Voice-Test/takes/dadi-gemini2_concierge3.wav": {
+  "size": 618800,
+  "mtime": 1798190521,
+  "sha256": "7fe15d43e974811d2c9a53dfd91ef4dfe96c1662c141ca8821b496f98591b3b2"
+ },
+ "Dadi/Voice-Test/takes/dadi-gemini2_concierge7.wav": {
+  "size": 675440,
+  "mtime": 1798190514,
+  "sha256": "00c2123af69d16eb3cb80075ec02ab55f3e2c0764b68c6a33d356db9c5127f45"
+ },
+ "Dadi/Voice-Test/takes/dadi-gemini2_old_a.wav": {
+  "size": 766160,
+  "mtime": 1798190476,
+  "sha256": "109ba392dc837aa92b865b2fc4a105f7dc4698fca0574e71f3c62d59570cba6c"
+ },
+ "Dadi/Voice-Test/takes/dadi-gemini2_old_b.wav": {
+  "size": 635600,
+  "mtime": 1798190508,
+  "sha256": "a28eeecf7db02db1cdd9a11c02b4fa26dbe31f6abd4907b6854c052e160dedf8"
+ },
+ "Dadi/Voice-Test/takes/dadi-gemini_concierge3.wav": {
+  "size": 848720,
+  "mtime": 1798190324,
+  "sha256": "231d9549a3bf87de21e64e52a2272ee4f8583c56c5770c188c9eec9927e4baa9"
+ },
+ "Dadi/Voice-Test/takes/dadi-gemini_concierge7.wav": {
+  "size": 916880,
+  "mtime": 1798190316,
+  "sha256": "0937bc019d0bd8ed9caa1c95e07e31baee3bbd0116dcfc8c853340a573095d73"
+ },
+ "Dadi/Voice-Test/takes/dadi-gemini_old_a.wav": {
+  "size": 960080,
+  "mtime": 1798190280,
+  "sha256": "ac35bb063fc559ca30fa2c28eec2c1083ba4c72f2211477fad37bbcc2af0527e"
+ },
+ "Dadi/Voice-Test/takes/dadi-roopa_hi_narration-reveal.wav": {
+  "size": 221030,
+  "mtime": 1798134437,
+  "sha256": "fbc47bea35d089ef80493a8f2a148cf39d5d35e91c4bfcc4e55f50cbd2b39b9b"
+ },
+ "Dadi/Voice-Test/takes/dadi-roopa_hi_narration-warning.wav": {
+  "size": 89496,
+  "mtime": 1798134436,
+  "sha256": "6f0c97c8a88fc475e2a1be2a7ffdd512a92c1c99ac94a30ef0ad273b0d22e498"
+ },
+ "Dadi/Voice-Test/takes/dadi-sanchita_hi_romantic-reveal.wav": {
+  "size": 264778,
+  "mtime": 1798135136,
+  "sha256": "3a31756d225ede96e6c24da4801d0604c111fb2d59a0e80683de6620ff6303bd"
+ },
+ "Dadi/Voice-Test/takes/dadi-sanchita_hi_romantic-warning.wav": {
+  "size": 101290,
+  "mtime": 1798135136,
+  "sha256": "6c25c18193455487bed50beeea422eb420ac402638e5f70ed1b4ac7a6e62f9eb"
+ },
+ "Dadi/Voice-Test/takes/dadi-sarika_hi_conversation-reveal.wav": {
+  "size": 225028,
+  "mtime": 1798135137,
+  "sha256": "68fca01e5ebfac5f013892ca2da75d5f7382ea0f2d28389e649b940a95939d3e"
+ },
+ "Dadi/Voice-Test/takes/dadi-sarika_hi_conversation-warning.wav": {
+  "size": 80428,
+  "mtime": 1798135136,
+  "sha256": "3547402c55222c5f77dcc7ede50bfa1f75a13b1c5206788dc7f4a2f153982072"
+ },
+ "Dadi/Voice-Test/takes/dadi-shalini_hi_companion-reveal.wav": {
+  "size": 280170,
+  "mtime": 1798135136,
+  "sha256": "ffd7a1643c7b29a60ae9ebca0e1c56bdb4d008429ef1727bb7b712c362536705"
+ },
+ "Dadi/Voice-Test/takes/dadi-shalini_hi_companion-warning.wav": {
+  "size": 100970,
+  "mtime": 1798135136,
+  "sha256": "827af7d30ffb661e885dba310c67e23653692d369515eded97a14246f7368750"
+ },
+ "Dadi/Voice-Test/takes/dadi-shilpa_hi_narration-reveal.wav": {
+  "size": 248816,
+  "mtime": 1798134437,
+  "sha256": "16781fb565a8b9d5be95872211a4bd902105139cd172a5a4a14bdd2de7c0f5e0"
+ },
+ "Dadi/Voice-Test/takes/dadi-shilpa_hi_narration-warning.wav": {
+  "size": 80356,
+  "mtime": 1798134437,
+  "sha256": "ce575b60efd80cde68641bbae265a18277dec3f3765e81934323dcc011f94f50"
+ },
+ "Dadi/Voice-Test/takes/dadi-simran_hi_latenight-reveal.wav": {
+  "size": 295468,
+  "mtime": 1798135137,
+  "sha256": "0e1d7645e6b9e220291368b1629341ff6f6c72ef2d009f7195f6f16f111e8140"
+ },
+ "Dadi/Voice-Test/takes/dadi-simran_hi_latenight-warning.wav": {
+  "size": 106468,
+  "mtime": 1798135136,
+  "sha256": "578daa002767c45055197379cef62d92a1af447d97933bd9d3fe21ad2598b3dc"
+ },
+ "Dadi/Voice-Test/takes/dadi-suman_hi_companion-reveal.wav": {
+  "size": 238806,
+  "mtime": 1798134437,
+  "sha256": "db824d5cd345d7970f018dd807fda349bb7a9cd6032c8ba558f4da238d34e260"
+ },
+ "Dadi/Voice-Test/takes/dadi-suman_hi_companion-warning.wav": {
+  "size": 94746,
+  "mtime": 1798134437,
+  "sha256": "98ba2f0b34b22ef03fea58645c58008ce059b24f4387897a3f7ff1909798d73b"
+ },
+ "Dadi/Voice-Test/takes/narr-anand_hi_documentary-calm.wav": {
+  "size": 301984,
+  "mtime": 1798135135,
+  "sha256": "8092c192d2d24647fcbaf98e93e654f68d29234d4bccffebddf94e6a847e6ccd"
+ },
+ "Dadi/Voice-Test/takes/narr-anand_hi_documentary-scare.wav": {
+  "size": 482694,
+  "mtime": 1798135135,
+  "sha256": "c234891fb6814fcbbb15e41613fe8db9d42ac48ec0ab742a565f8af30eb0b8c3"
+ },
+ "Dadi/Voice-Test/takes/narr-eleven_d.wav": {
+  "size": 685950,
+  "mtime": 1798136189,
+  "sha256": "299e95c03c2a99fefa578141fe8eac7e02960b9683269f440e3a131783451034"
+ },
+ "Dadi/Voice-Test/takes/narr-eleven_e.wav": {
+  "size": 700996,
+  "mtime": 1798136189,
+  "sha256": "bd78b412f1ee9fb4c1541d63af8b5a0fe2a370520995c4c36958cc1812ac1d22"
+ },
+ "Dadi/Voice-Test/takes/narr-eleven_f.wav": {
+  "size": 704758,
+  "mtime": 1798136189,
+  "sha256": "8765ac84e24bc1a17ddd3b63a3d16d962d4ed492ca34ac27efc9e03d6e56bd1c"
+ },
+ "Dadi/Voice-Test/takes/narr-eleven_g.wav": {
+  "size": 731088,
+  "mtime": 1798136532,
+  "sha256": "5eb3b8a2e7dce60f669c2d0d30f382fd0f64bc8712b8ccbb42f821ec4e9baf84"
+ },
+ "Dadi/Voice-Test/takes/narr-eleven_h.wav": {
+  "size": 812590,
+  "mtime": 1798136531,
+  "sha256": "f56563798ead8fff5b1db456467cdb667cd3c384bfe30dbe1b4e575adc4830fe"
+ },
+ "Dadi/Voice-Test/takes/narr-eleven_i.wav": {
+  "size": 727328,
+  "mtime": 1798136531,
+  "sha256": "b53d0187f8e7564f64177620ce6a8d0446e12aa1db4ab5e49a41f4b4432065c9"
+ },
+ "Dadi/Voice-Test/takes/narr-gemini2_algenib.wav": {
+  "size": 722960,
+  "mtime": 1798190555,
+  "sha256": "790c5171a14ec7b6a1d5ca9d7ba1f755d4c87b9362ef1c4e8ec2fecd8b39bb5b"
+ },
+ "Dadi/Voice-Test/takes/narr-gemini2_deep_a.wav": {
+  "size": 831920,
+  "mtime": 1798190530,
+  "sha256": "4a428661e86fcbf2e4831a4f29f1652ffcc41d1265273caaca5e356eaf37f41c"
+ },
+ "Dadi/Voice-Test/takes/narr-gemini2_deep_b.wav": {
+  "size": 879920,
+  "mtime": 1798190539,
+  "sha256": "63c4ea950179a9f26e0b54f091d05f971ac21b9056076463bc5790cee5f2a729"
+ },
+ "Dadi/Voice-Test/takes/narr-gemini2_storyteller5.wav": {
+  "size": 805040,
+  "mtime": 1798190547,
+  "sha256": "b1bb0d3f6945fd467b27fb454ef4759ff5b2b7694e29784be6a07763763d56f1"
+ },
+ "Dadi/Voice-Test/takes/narr-gemini_algenib.wav": {
+  "size": 994640,
+  "mtime": 1798190417,
+  "sha256": "efeb0a2746527e7b950a7a7b6606f211ed7728866e730470b22cbb1c705462c6"
+ },
+ "Dadi/Voice-Test/takes/narr-gemini_deep_a.wav": {
+  "size": 1245680,
+  "mtime": 1798190360,
+  "sha256": "94af349fd13cf7bc77be837e7ed6cf18f09e5734aab8c55d077171f65fd199c9"
+ },
+ "Dadi/Voice-Test/takes/narr-gemini_deep_b.wav": {
+  "size": 1032080,
+  "mtime": 1798190398,
+  "sha256": "37602aa7eeb363f51316d0e8102518c75e98cbc15ca53facf89039a2838ed22f"
+ },
+ "Dadi/Voice-Test/takes/narr-gemini_storyteller5.wav": {
+  "size": 1164560,
+  "mtime": 1798190408,
+  "sha256": "9cb9b64f31a5cc0bc94568978ed1b85394318a8092e8b67df0c3a87d1f60c8a8"
+ },
+ "Dadi/Voice-Test/takes/narr-mani_hi_conversational-calm.wav": {
+  "size": 351644,
+  "mtime": 1798135135,
+  "sha256": "9788154b972970411579bbaa42f57bd5197f017c8580625accbe134afe642bdb"
+ },
+ "Dadi/Voice-Test/takes/narr-mani_hi_conversational-scare.wav": {
+  "size": 477994,
+  "mtime": 1798135135,
+  "sha256": "c3aa7eb4049ae4152c6ecd946f8f1737c03dd1337009da061caea6ac531801f2"
+ },
+ "Dadi/Voice-Test/takes/narr-mani_hi_devotional-calm.wav": {
+  "size": 297626,
+  "mtime": 1798135136,
+  "sha256": "cb56feabe503c1e8655ab3f4e9b153be1ccc07a0b42a1356c39c9ab7fb5a9bba"
+ },
+ "Dadi/Voice-Test/takes/narr-mani_hi_devotional-scare.wav": {
+  "size": 514018,
+  "mtime": 1798135136,
+  "sha256": "bc3d27170ae39888599a5607644fcc943b0abecf0b196cd2592a23698069621c"
+ },
+ "Dadi/Voice-Test/takes/narr-mukul_hi_suspense-calm.wav": {
+  "size": 290040,
+  "mtime": 1798134436,
+  "sha256": "196c6c86fdf16a367264f8ab820d45c7e40cb4411c616905edbdd8235325e6d4"
+ },
+ "Dadi/Voice-Test/takes/narr-mukul_hi_suspense-scare.wav": {
+  "size": 448078,
+  "mtime": 1798134436,
+  "sha256": "3b206f723244ec971c8d640e5c2554203c21a509c4b833921b635813331f0e20"
+ },
+ "Dadi/Voice-Test/takes/narr-ratan_hi_latenight-calm.wav": {
+  "size": 249592,
+  "mtime": 1798134436,
+  "sha256": "53f3ecff0925caa6fa83845a68c8538517ab104321c5841b0f73893cc4d4618e"
+ },
+ "Dadi/Voice-Test/takes/narr-ratan_hi_latenight-scare.wav": {
+  "size": 455724,
+  "mtime": 1798134437,
+  "sha256": "f8cded7765cefed086d95bb34b2c02a0f92b7aafc7f697a3ce744fe463208e55"
+ },
+ "Dadi/Voice-Test/takes/narr-shubh_hi_stories_dramatic-calm.wav": {
+  "size": 224692,
+  "mtime": 1798134435,
+  "sha256": "8167ad039b8cead74659a596852876baba8dd1b0c4513f60f183bbbc0ab0f8d2"
+ },
+ "Dadi/Voice-Test/takes/narr-shubh_hi_stories_dramatic-scare.wav": {
+  "size": 448334,
+  "mtime": 1798134436,
+  "sha256": "90094d581aa04243e15357461a444963d7afafd8250ea73ac497c7b6bb00cedf"
  },
  "Pishach/Part1/Director/Amma-Hindi-Audition.mp3": {
   "size": 188877,
@@ -13849,6 +15244,16 @@
   "mtime": 1798015352,
   "sha256": "92650ea00f724869abb399df23d599a33b2ee8d4917d7c992e0f779bda862de2"
  },
+ "Pishach/Part4/Director/Pishachon-Ka-Gaon-Part-4-Director-ElevenLabs-Clean.mp4": {
+  "size": 211216941,
+  "mtime": 1798192861,
+  "sha256": "4d31bc74e30021a5765b576bc74c43800c76db8b747293b805b338967c0661a4"
+ },
+ "Pishach/Part4/Director/Pishachon-Ka-Gaon-Part-4-Director-ElevenLabs.mp4": {
+  "size": 135713530,
+  "mtime": 1798192859,
+  "sha256": "f65cb17765c017c6dbd7f566167312def8654fdc10da972d7e7a880d0b95b4d9"
+ },
  "Pishach/Part4/Director/Pishachon-Ka-Gaon-Part-4-Director-Series-Cast-Clean.mp4": {
   "size": 210234126,
   "mtime": 1798036127,
@@ -13863,6 +15268,126 @@
   "size": 134776483,
   "mtime": 1798015351,
   "sha256": "0a188cf7ea46c2156b10d5976379b92276e05e51979722d9f5c6847f2df35c20"
+ },
+ "Pishach/Part4/Director/work/ElevenLabs/Effects.wav": {
+  "size": 24008044,
+  "mtime": 1798192829,
+  "sha256": "38de2431745b425869eea2bb68b8259d65931baa639ff983f0a6037f2b2bde9f"
+ },
+ "Pishach/Part4/Director/work/ElevenLabs/Hindi-Dialogue.wav": {
+  "size": 12004044,
+  "mtime": 1798192816,
+  "sha256": "9d6d0efda7cbb694b6494f5cd568d7b67357fe4a4a5bb07b3dc8980477263ce7"
+ },
+ "Pishach/Part4/Director/work/ElevenLabs/Hindi.m4a": {
+  "size": 4108344,
+  "mtime": 1798192857,
+  "sha256": "79959aa9c6e264e3db5da6cce84d08512eb712276d3ae82aad76c7742dd7da61"
+ },
+ "Pishach/Part4/Director/work/ElevenLabs/Music.wav": {
+  "size": 24008044,
+  "mtime": 1798192829,
+  "sha256": "e325b03afd1728b8696951c0839a3cba8fe35ef7f5f91b4717045f33c7465bce"
+ },
+ "Pishach/Part4/Director/work/ElevenLabs/Soundtrack.wav": {
+  "size": 24008044,
+  "mtime": 1798192829,
+  "sha256": "f3e924b726e8aca6b6a4dbc49a24958b1eb2a7ee25bda4b7e0a49e9464ec1b38"
+ },
+ "Pishach/Part4/Director/work/ElevenLabs/effects/bell.mp3": {
+  "size": 114135,
+  "mtime": 1798191793,
+  "sha256": "b3bd734ba77a2c14e66aa8542b3d43a3465c300743888b973c3e3a21c76b355e"
+ },
+ "Pishach/Part4/Director/work/ElevenLabs/effects/crack.mp3": {
+  "size": 41828,
+  "mtime": 1798191793,
+  "sha256": "58cfcac88a5f2f4fcf2e13f52edb7d5955f06dae492680769cd7f134dee55ba6"
+ },
+ "Pishach/Part4/Director/work/ElevenLabs/effects/growl.mp3": {
+  "size": 82370,
+  "mtime": 1798191793,
+  "sha256": "b038906219890d55cd2fc567a9d691a40bc27dc52bb1bd8266827636c0ce5246"
+ },
+ "Pishach/Part4/Director/work/ElevenLabs/effects/heartbeat.mp3": {
+  "size": 82370,
+  "mtime": 1798191793,
+  "sha256": "dbfb56f384428463b3aeea20b67ba5049e3d0499c84a9f8b204b9ea000ab6b4e"
+ },
+ "Pishach/Part4/Director/work/ElevenLabs/effects/rope.mp3": {
+  "size": 66070,
+  "mtime": 1798191793,
+  "sha256": "aa46e567f6ec3bed3a0baa3b6bc8dd4c8f4c77a1c3659ed995c269b6b075c2e6"
+ },
+ "Pishach/Part4/Director/work/ElevenLabs/effects/sting.mp3": {
+  "size": 66070,
+  "mtime": 1798191793,
+  "sha256": "2e131601f5da417e348cd9220acbf2018b7070ebba74326cb6a9f393680be03d"
+ },
+ "Pishach/Part4/Director/work/ElevenLabs/music/chase.mp3": {
+  "size": 498706,
+  "mtime": 1798191793,
+  "sha256": "ea16dbdb458db579476d1848fee17dc71a9e2b74ca7e9e8c92bbd52675c14529"
+ },
+ "Pishach/Part4/Director/work/ElevenLabs/music/dread.mp3": {
+  "size": 978514,
+  "mtime": 1798191793,
+  "sha256": "b37c9be1fd9d3cb544fe319f543c7860879ca6035a6329afe5d6cd7fb68fbc0d"
+ },
+ "Pishach/Part4/Director/work/ElevenLabs/music/lullaby.mp3": {
+  "size": 978514,
+  "mtime": 1798191793,
+  "sha256": "ed716a1cb3f61f312b38d3de7f89fc4214c7b10ceb8891d747333ff381757dbf"
+ },
+ "Pishach/Part4/Director/work/ElevenLabs/music/tension.mp3": {
+  "size": 738322,
+  "mtime": 1798191793,
+  "sha256": "a68a544af6baab0345a7752d2148d4ffded9dff8f51e4f93c732eb34de787aa4"
+ },
+ "Pishach/Part4/Director/work/ElevenLabs/takes/boy1.mp3": {
+  "size": 311412,
+  "mtime": 1798191794,
+  "sha256": "685c29698d12e850a554f2a79a965ee4a575e355adcc9426bae9f83be5566f61"
+ },
+ "Pishach/Part4/Director/work/ElevenLabs/takes/boy2.mp3": {
+  "size": 217789,
+  "mtime": 1798191795,
+  "sha256": "7bff6e6860491552c1e9e92dabd6fc6864f69974cfbbb96a0bdd9971b0b2031a"
+ },
+ "Pishach/Part4/Director/work/ElevenLabs/takes/boy3.mp3": {
+  "size": 256241,
+  "mtime": 1798191794,
+  "sha256": "9e8b4de489eb0d145c697064896744d22e94ec24a37366af1d38c929082e0e2e"
+ },
+ "Pishach/Part4/Director/work/ElevenLabs/takes/boy4.mp3": {
+  "size": 295947,
+  "mtime": 1798191895,
+  "sha256": "20bb592d929b654cc11b70bfec42e535dfed97920368bf59a060e3615cd5f787"
+ },
+ "Pishach/Part4/Director/work/ElevenLabs/takes/boy5.mp3": {
+  "size": 189786,
+  "mtime": 1798191895,
+  "sha256": "0b0cd721787729e5b9a9e39cd7035af48f5d6359e90f0ba598c963dcf2256f9b"
+ },
+ "Pishach/Part4/Director/work/ElevenLabs/takes/boy6.mp3": {
+  "size": 219043,
+  "mtime": 1798192699,
+  "sha256": "48efbf91a26d7f25d44d830cde7f260b2e49cc466e642a9fc9afe24d033e7845"
+ },
+ "Pishach/Part4/Director/work/ElevenLabs/takes/boy7.mp3": {
+  "size": 274213,
+  "mtime": 1798191895,
+  "sha256": "27b6074059ab113397043db2aba3cc13d5374bf54d23822a171cde4ac6349781"
+ },
+ "Pishach/Part4/Director/work/ElevenLabs/takes/boy8.mp3": {
+  "size": 233253,
+  "mtime": 1798191911,
+  "sha256": "a5eab6ef182daf7f57d483ac0316c646c16f4937ee6f66025764ac5b664532ca"
+ },
+ "Pishach/Part4/Director/work/ElevenLabs/takes/chief.mp3": {
+  "size": 243284,
+  "mtime": 1798191795,
+  "sha256": "d7cd9b1f68f8cec9b56bd775f119a1a854ba99d4b3bcbcc751c400c0b45d8a5e"
  },
  "Pishach/Part4/Director/work/Hindi.mp4": {
   "size": 131579901,
@@ -17264,6 +18789,16 @@
   "mtime": 1798015827,
   "sha256": "1b2139f7d4d5e2ec969ff4776aaf0ce188844588dc623f940941e7bbacefd9c6"
  },
+ "Pishach/Part5/Director/Pishachon-Ka-Gaon-Part-5-Director-ElevenLabs-Clean.mp4": {
+  "size": 196875416,
+  "mtime": 1798195314,
+  "sha256": "e1b341373a7857fbee50caa4e9b94c4f7d1d28ed43822f252466554b3d31e12d"
+ },
+ "Pishach/Part5/Director/Pishachon-Ka-Gaon-Part-5-Director-ElevenLabs.mp4": {
+  "size": 127201937,
+  "mtime": 1798195312,
+  "sha256": "7a90d6d05d030348680d4c9fa01bb2b93bb6967a9e24dc7132ff3dc22a36a106"
+ },
  "Pishach/Part5/Director/Pishachon-Ka-Gaon-Part-5-Director-Series-Cast-Clean.mp4": {
   "size": 195859900,
   "mtime": 1798036391,
@@ -17278,6 +18813,121 @@
   "size": 126268156,
   "mtime": 1798015826,
   "sha256": "d50370ec400436cdf6d159427587ed9734fd8f5ebdb15e64bbc61bc3aec54d81"
+ },
+ "Pishach/Part5/Director/work/ElevenLabs/Effects.wav": {
+  "size": 23152044,
+  "mtime": 1798195293,
+  "sha256": "1ee50a658d5d27c5b415384bdf878756e24b233c45dcc490b9093d2db5df31c0"
+ },
+ "Pishach/Part5/Director/work/ElevenLabs/Hindi-Dialogue.wav": {
+  "size": 11576044,
+  "mtime": 1798195230,
+  "sha256": "9cbfa45db27ab6b93a11c5743a533a03d614f23a4316342d23ada073406aa8f8"
+ },
+ "Pishach/Part5/Director/work/ElevenLabs/Hindi.m4a": {
+  "size": 3987878,
+  "mtime": 1798195310,
+  "sha256": "17e7a0ad4eec052dcdd648c37207f0e6ccf9502b61e72dd01a524c1ce4d58d7d"
+ },
+ "Pishach/Part5/Director/work/ElevenLabs/Music.wav": {
+  "size": 23152044,
+  "mtime": 1798195293,
+  "sha256": "5bb7c93b08f5ee0845d8b0cf5e2e30b7b4802ab6b53f53111ba70c2998d93191"
+ },
+ "Pishach/Part5/Director/work/ElevenLabs/Soundtrack.wav": {
+  "size": 23152044,
+  "mtime": 1798195294,
+  "sha256": "389cbe0e562e4e770a4103bbc0b1e7785be93dee42cd373ef7229d7601c2e4e4"
+ },
+ "Pishach/Part5/Director/work/ElevenLabs/effects/bell.mp3": {
+  "size": 114135,
+  "mtime": 1798194932,
+  "sha256": "b3bd734ba77a2c14e66aa8542b3d43a3465c300743888b973c3e3a21c76b355e"
+ },
+ "Pishach/Part5/Director/work/ElevenLabs/effects/crack.mp3": {
+  "size": 41828,
+  "mtime": 1798194932,
+  "sha256": "58cfcac88a5f2f4fcf2e13f52edb7d5955f06dae492680769cd7f134dee55ba6"
+ },
+ "Pishach/Part5/Director/work/ElevenLabs/effects/growl.mp3": {
+  "size": 82370,
+  "mtime": 1798194932,
+  "sha256": "b038906219890d55cd2fc567a9d691a40bc27dc52bb1bd8266827636c0ce5246"
+ },
+ "Pishach/Part5/Director/work/ElevenLabs/effects/heartbeat.mp3": {
+  "size": 82370,
+  "mtime": 1798194932,
+  "sha256": "dbfb56f384428463b3aeea20b67ba5049e3d0499c84a9f8b204b9ea000ab6b4e"
+ },
+ "Pishach/Part5/Director/work/ElevenLabs/effects/rope.mp3": {
+  "size": 66070,
+  "mtime": 1798194932,
+  "sha256": "aa46e567f6ec3bed3a0baa3b6bc8dd4c8f4c77a1c3659ed995c269b6b075c2e6"
+ },
+ "Pishach/Part5/Director/work/ElevenLabs/effects/sting.mp3": {
+  "size": 66070,
+  "mtime": 1798194932,
+  "sha256": "2e131601f5da417e348cd9220acbf2018b7070ebba74326cb6a9f393680be03d"
+ },
+ "Pishach/Part5/Director/work/ElevenLabs/music/chase.mp3": {
+  "size": 498706,
+  "mtime": 1798194932,
+  "sha256": "ea16dbdb458db579476d1848fee17dc71a9e2b74ca7e9e8c92bbd52675c14529"
+ },
+ "Pishach/Part5/Director/work/ElevenLabs/music/dread.mp3": {
+  "size": 978514,
+  "mtime": 1798194932,
+  "sha256": "b37c9be1fd9d3cb544fe319f543c7860879ca6035a6329afe5d6cd7fb68fbc0d"
+ },
+ "Pishach/Part5/Director/work/ElevenLabs/music/lullaby.mp3": {
+  "size": 978514,
+  "mtime": 1798194932,
+  "sha256": "ed716a1cb3f61f312b38d3de7f89fc4214c7b10ceb8891d747333ff381757dbf"
+ },
+ "Pishach/Part5/Director/work/ElevenLabs/music/tension.mp3": {
+  "size": 738322,
+  "mtime": 1798194932,
+  "sha256": "a68a544af6baab0345a7752d2148d4ffded9dff8f51e4f93c732eb34de787aa4"
+ },
+ "Pishach/Part5/Director/work/ElevenLabs/takes/boy1.mp3": {
+  "size": 347356,
+  "mtime": 1798195017,
+  "sha256": "e3b0aade04851bdc3406a52703ff2b611642dd25711516aa1fee405d38e1082f"
+ },
+ "Pishach/Part5/Director/work/ElevenLabs/takes/boy2.mp3": {
+  "size": 252480,
+  "mtime": 1798195017,
+  "sha256": "6176dd6af97b81d7970f5f05bbc35cdd3e6fff9e0f5429673fd2cddc49398f10"
+ },
+ "Pishach/Part5/Director/work/ElevenLabs/takes/boy3.mp3": {
+  "size": 232000,
+  "mtime": 1798195017,
+  "sha256": "7a7da86a9b53fce9b64c33c3022b706448adf7e472cfda6c516990c4525903d7"
+ },
+ "Pishach/Part5/Director/work/ElevenLabs/takes/boy4.mp3": {
+  "size": 299709,
+  "mtime": 1798195017,
+  "sha256": "45f0e7a1db97eebe244c83c8687fa48a44f25e9c1f1388c8b6ceb5cc988ccaf2"
+ },
+ "Pishach/Part5/Director/work/ElevenLabs/takes/boy5.mp3": {
+  "size": 284244,
+  "mtime": 1798195017,
+  "sha256": "9b71a86f6aafa78a3e225c4fea1442bb46f203e3dccdc0993c5ffbc4290f1c67"
+ },
+ "Pishach/Part5/Director/work/ElevenLabs/takes/boy6.mp3": {
+  "size": 212773,
+  "mtime": 1798195017,
+  "sha256": "ea0a81d9e9a614d3fc3e62ea1e1461f8b5d01ead174e656318834e65a978afd2"
+ },
+ "Pishach/Part5/Director/work/ElevenLabs/takes/boy7.mp3": {
+  "size": 320189,
+  "mtime": 1798195017,
+  "sha256": "1825211c76edde244b85875d86a780b564ce5904e314327b0cdce4e19d6b5b05"
+ },
+ "Pishach/Part5/Director/work/ElevenLabs/takes/chief.mp3": {
+  "size": 199817,
+  "mtime": 1798195017,
+  "sha256": "4c000361ce97443099765b73f08436f09d3e68135c003354a9b9c57bf2bd8de5"
  },
  "Pishach/Part5/Director/work/Hindi.mp4": {
   "size": 123189606,
@@ -20664,6 +22314,16 @@
   "mtime": 1798016307,
   "sha256": "6edf3b9186e2a3ed256aeeeae80c55466155dcf1c57033f8d59337e93f36b804"
  },
+ "Pishach/Part6/Director/Pishachon-Ka-Gaon-Part-6-Director-ElevenLabs-Clean.mp4": {
+  "size": 160007222,
+  "mtime": 1798197757,
+  "sha256": "2b766d578e12dc578fcb55f3103fcf723642ea9b6259044ba6af46528e460a61"
+ },
+ "Pishach/Part6/Director/Pishachon-Ka-Gaon-Part-6-Director-ElevenLabs.mp4": {
+  "size": 103942745,
+  "mtime": 1798197756,
+  "sha256": "004b3973073bcf4b88624ec6677fbe0dbe1c27263168418430d5b06b2adccc0c"
+ },
  "Pishach/Part6/Director/Pishachon-Ka-Gaon-Part-6-Director-Series-Cast-Clean.mp4": {
   "size": 159074201,
   "mtime": 1798036175,
@@ -20679,6 +22339,131 @@
   "mtime": 1798016307,
   "sha256": "600ae7bc8d17cdf06e8088eed57f1efc8c74e53fc4393cd0fbffd778edb7f574"
  },
+ "Pishach/Part6/Director/work/ElevenLabs/Effects.wav": {
+  "size": 22008044,
+  "mtime": 1798197736,
+  "sha256": "67c595b55ceac87d670725168f41de2f77f38b081b3753bef91b3b6dba8085e7"
+ },
+ "Pishach/Part6/Director/work/ElevenLabs/Hindi-Dialogue.wav": {
+  "size": 11004044,
+  "mtime": 1798197728,
+  "sha256": "5052a343bbd967bdef7978fb11b771699bb6262b3184296f0a9842f37ffd0d0c"
+ },
+ "Pishach/Part6/Director/work/ElevenLabs/Hindi.m4a": {
+  "size": 3752119,
+  "mtime": 1798197755,
+  "sha256": "e4e0e1bebcc1802658f4d69ea5aa411e1e34b535e20e604489e81496b1227e11"
+ },
+ "Pishach/Part6/Director/work/ElevenLabs/Music.wav": {
+  "size": 22008044,
+  "mtime": 1798197736,
+  "sha256": "2ee726dc90f75dc3dbe02067a9fa21ecabf48386566fd43809ce87333e843392"
+ },
+ "Pishach/Part6/Director/work/ElevenLabs/Soundtrack.wav": {
+  "size": 22008044,
+  "mtime": 1798197736,
+  "sha256": "a317883159a5f19416cc242e4059f80dfab7a36c73e4deefa0dfe21745d1046f"
+ },
+ "Pishach/Part6/Director/work/ElevenLabs/effects/bell.mp3": {
+  "size": 114135,
+  "mtime": 1798197328,
+  "sha256": "b3bd734ba77a2c14e66aa8542b3d43a3465c300743888b973c3e3a21c76b355e"
+ },
+ "Pishach/Part6/Director/work/ElevenLabs/effects/crack.mp3": {
+  "size": 41828,
+  "mtime": 1798197328,
+  "sha256": "58cfcac88a5f2f4fcf2e13f52edb7d5955f06dae492680769cd7f134dee55ba6"
+ },
+ "Pishach/Part6/Director/work/ElevenLabs/effects/growl.mp3": {
+  "size": 82370,
+  "mtime": 1798197328,
+  "sha256": "b038906219890d55cd2fc567a9d691a40bc27dc52bb1bd8266827636c0ce5246"
+ },
+ "Pishach/Part6/Director/work/ElevenLabs/effects/heartbeat.mp3": {
+  "size": 82370,
+  "mtime": 1798197328,
+  "sha256": "dbfb56f384428463b3aeea20b67ba5049e3d0499c84a9f8b204b9ea000ab6b4e"
+ },
+ "Pishach/Part6/Director/work/ElevenLabs/effects/rope.mp3": {
+  "size": 66070,
+  "mtime": 1798197328,
+  "sha256": "aa46e567f6ec3bed3a0baa3b6bc8dd4c8f4c77a1c3659ed995c269b6b075c2e6"
+ },
+ "Pishach/Part6/Director/work/ElevenLabs/effects/sting.mp3": {
+  "size": 66070,
+  "mtime": 1798197328,
+  "sha256": "2e131601f5da417e348cd9220acbf2018b7070ebba74326cb6a9f393680be03d"
+ },
+ "Pishach/Part6/Director/work/ElevenLabs/music/chase.mp3": {
+  "size": 498706,
+  "mtime": 1798197328,
+  "sha256": "ea16dbdb458db579476d1848fee17dc71a9e2b74ca7e9e8c92bbd52675c14529"
+ },
+ "Pishach/Part6/Director/work/ElevenLabs/music/dread.mp3": {
+  "size": 978514,
+  "mtime": 1798197328,
+  "sha256": "b37c9be1fd9d3cb544fe319f543c7860879ca6035a6329afe5d6cd7fb68fbc0d"
+ },
+ "Pishach/Part6/Director/work/ElevenLabs/music/lullaby.mp3": {
+  "size": 978514,
+  "mtime": 1798197328,
+  "sha256": "ed716a1cb3f61f312b38d3de7f89fc4214c7b10ceb8891d747333ff381757dbf"
+ },
+ "Pishach/Part6/Director/work/ElevenLabs/music/tension.mp3": {
+  "size": 738322,
+  "mtime": 1798197328,
+  "sha256": "a68a544af6baab0345a7752d2148d4ffded9dff8f51e4f93c732eb34de787aa4"
+ },
+ "Pishach/Part6/Director/work/ElevenLabs/takes/amma.mp3": {
+  "size": 163036,
+  "mtime": 1798197334,
+  "sha256": "8f325ce38882c1218210d700d7c17bf801dabf5a3bbb4db05795aa10f51c90c7"
+ },
+ "Pishach/Part6/Director/work/ElevenLabs/takes/below.mp3": {
+  "size": 152587,
+  "mtime": 1798197402,
+  "sha256": "b029a821acb7f9e30aba968a0d89af9496fa7fe69b32ef5beb7d016277508960"
+ },
+ "Pishach/Part6/Director/work/ElevenLabs/takes/boy1.mp3": {
+  "size": 276721,
+  "mtime": 1798197329,
+  "sha256": "7dd237c884aae9fddc1ff4bf99c989a855e0a2962768fa1f4198f9c4ff23531e"
+ },
+ "Pishach/Part6/Director/work/ElevenLabs/takes/boy2.mp3": {
+  "size": 261257,
+  "mtime": 1798197330,
+  "sha256": "42a68d1a6de078d5a4e5d793b7620369eb173c84bb61d196aca26d4c3b382b88"
+ },
+ "Pishach/Part6/Director/work/ElevenLabs/takes/boy3.mp3": {
+  "size": 261257,
+  "mtime": 1798197331,
+  "sha256": "eb7ed609ed39bd2cc3df64d637a217413d671a6c19df9f11404bd66f170c573c"
+ },
+ "Pishach/Part6/Director/work/ElevenLabs/takes/boy4.mp3": {
+  "size": 277975,
+  "mtime": 1798197332,
+  "sha256": "67a3257d6952d4175aa5caa8bb6ad3a8ae844aedc2a15d40efb54762205deb08"
+ },
+ "Pishach/Part6/Director/work/ElevenLabs/takes/boy5.mp3": {
+  "size": 248718,
+  "mtime": 1798197347,
+  "sha256": "d7df0333fd776e2106215fb5d54421823b04b862ae777f623d47d3eb2c62e6c9"
+ },
+ "Pishach/Part6/Director/work/ElevenLabs/takes/boy6.mp3": {
+  "size": 281737,
+  "mtime": 1798197714,
+  "sha256": "baa0da0c79ded6f52926ba41f267c63843240e106d7537c24d809803e18e136f"
+ },
+ "Pishach/Part6/Director/work/ElevenLabs/takes/nana.mp3": {
+  "size": 61890,
+  "mtime": 1798197349,
+  "sha256": "1fc98609136d385ec86dd1bf60681f7ffe2f6a2eeacd1069c5f1d45b2e6a2551"
+ },
+ "Pishach/Part6/Director/work/ElevenLabs/takes/papa.mp3": {
+  "size": 152587,
+  "mtime": 1798197348,
+  "sha256": "b029a821acb7f9e30aba968a0d89af9496fa7fe69b32ef5beb7d016277508960"
+ },
  "Pishach/Part6/Director/work/Hindi.mp4": {
   "size": 100167201,
   "mtime": 1798016294,
@@ -20688,6 +22473,11 @@
   "size": 5502044,
   "mtime": 1798036107,
   "sha256": "675fc579b3a7ad79f9c8956785545c4c691a1132f5a76fa87a2cfea71bff9f0c"
+ },
+ "Pishach/Part6/Director/work/SeriesCast/Master.m4a": {
+  "size": 2819082,
+  "mtime": 1798036166,
+  "sha256": "0e17f141535936826403d74e414405ae483ff948f5821b6b8b18622936ef6ec7"
  },
  "Pishach/Part6/Director/work/SeriesCast/Mix.wav": {
   "size": 11004044,
@@ -23944,6 +25734,16 @@
   "mtime": 1798018035,
   "sha256": "9a2ece1ac80324b1c9e81ca06dcb28c79c23a55ab19672e76a2d87622a958487"
  },
+ "Pishach/Part7/Director/Pishachon-Ka-Gaon-Part-7-Director-ElevenLabs-Clean.mp4": {
+  "size": 172798082,
+  "mtime": 1798199564,
+  "sha256": "5ee79c904ed6d68bb2c7c7ea05e1550d158ed7d8202029d6cbd13d665ccafd2a"
+ },
+ "Pishach/Part7/Director/Pishachon-Ka-Gaon-Part-7-Director-ElevenLabs.mp4": {
+  "size": 110368702,
+  "mtime": 1798199563,
+  "sha256": "0495e91c98696786b01f3826f9d186a229db1010be488bfd5111438e3a7c0719"
+ },
  "Pishach/Part7/Director/Pishachon-Ka-Gaon-Part-7-Director-Series-Cast-Clean.mp4": {
   "size": 171754599,
   "mtime": 1798036412,
@@ -23959,6 +25759,131 @@
   "mtime": 1798018035,
   "sha256": "d4ee95cd3d1ea89927a71ed8c5f2130a0905af96db74b8ecd0957cbbdf06b9f4"
  },
+ "Pishach/Part7/Director/work/ElevenLabs/Effects.wav": {
+  "size": 23720044,
+  "mtime": 1798199555,
+  "sha256": "48b31e1b8ae05f59360844220f8506db6ae3ba951c4a92740b133520064d5ec6"
+ },
+ "Pishach/Part7/Director/work/ElevenLabs/Hindi-Dialogue.wav": {
+  "size": 11860044,
+  "mtime": 1798199548,
+  "sha256": "0ac64f5fc4f1eb44a85b3723056e5e78eb5b27c76e42544f0bbb598542d67d48"
+ },
+ "Pishach/Part7/Director/work/ElevenLabs/Hindi.m4a": {
+  "size": 4066356,
+  "mtime": 1798199562,
+  "sha256": "c0327540bd82b63ddb9f9b9a384461c121c0397609575cfc02c39deba1f464b9"
+ },
+ "Pishach/Part7/Director/work/ElevenLabs/Music.wav": {
+  "size": 23720044,
+  "mtime": 1798199554,
+  "sha256": "7929e8543509d873297aea9b0a45d01fba409fabe2132431ccb2f7b94d6b850b"
+ },
+ "Pishach/Part7/Director/work/ElevenLabs/Soundtrack.wav": {
+  "size": 23720044,
+  "mtime": 1798199555,
+  "sha256": "1ed4ad4ef5e1cd91bf8f639b7eab9dbe54dd7e9c3b7bde087f35fdb0e4d7af74"
+ },
+ "Pishach/Part7/Director/work/ElevenLabs/effects/bell.mp3": {
+  "size": 114135,
+  "mtime": 1798199327,
+  "sha256": "b3bd734ba77a2c14e66aa8542b3d43a3465c300743888b973c3e3a21c76b355e"
+ },
+ "Pishach/Part7/Director/work/ElevenLabs/effects/crack.mp3": {
+  "size": 41828,
+  "mtime": 1798199327,
+  "sha256": "58cfcac88a5f2f4fcf2e13f52edb7d5955f06dae492680769cd7f134dee55ba6"
+ },
+ "Pishach/Part7/Director/work/ElevenLabs/effects/growl.mp3": {
+  "size": 82370,
+  "mtime": 1798199327,
+  "sha256": "b038906219890d55cd2fc567a9d691a40bc27dc52bb1bd8266827636c0ce5246"
+ },
+ "Pishach/Part7/Director/work/ElevenLabs/effects/heartbeat.mp3": {
+  "size": 82370,
+  "mtime": 1798199327,
+  "sha256": "dbfb56f384428463b3aeea20b67ba5049e3d0499c84a9f8b204b9ea000ab6b4e"
+ },
+ "Pishach/Part7/Director/work/ElevenLabs/effects/rope.mp3": {
+  "size": 66070,
+  "mtime": 1798199327,
+  "sha256": "aa46e567f6ec3bed3a0baa3b6bc8dd4c8f4c77a1c3659ed995c269b6b075c2e6"
+ },
+ "Pishach/Part7/Director/work/ElevenLabs/effects/sting.mp3": {
+  "size": 66070,
+  "mtime": 1798199327,
+  "sha256": "2e131601f5da417e348cd9220acbf2018b7070ebba74326cb6a9f393680be03d"
+ },
+ "Pishach/Part7/Director/work/ElevenLabs/music/chase.mp3": {
+  "size": 498706,
+  "mtime": 1798199327,
+  "sha256": "ea16dbdb458db579476d1848fee17dc71a9e2b74ca7e9e8c92bbd52675c14529"
+ },
+ "Pishach/Part7/Director/work/ElevenLabs/music/dread.mp3": {
+  "size": 978514,
+  "mtime": 1798199327,
+  "sha256": "b37c9be1fd9d3cb544fe319f543c7860879ca6035a6329afe5d6cd7fb68fbc0d"
+ },
+ "Pishach/Part7/Director/work/ElevenLabs/music/lullaby.mp3": {
+  "size": 978514,
+  "mtime": 1798199327,
+  "sha256": "ed716a1cb3f61f312b38d3de7f89fc4214c7b10ceb8891d747333ff381757dbf"
+ },
+ "Pishach/Part7/Director/work/ElevenLabs/music/tension.mp3": {
+  "size": 738322,
+  "mtime": 1798199327,
+  "sha256": "a68a544af6baab0345a7752d2148d4ffded9dff8f51e4f93c732eb34de787aa4"
+ },
+ "Pishach/Part7/Director/work/ElevenLabs/takes/amma.mp3": {
+  "size": 81116,
+  "mtime": 1798199518,
+  "sha256": "62e3d0cded0cd7b0faf09b3ae328a26d2c2d70d0a4a6665b4a8b8ef6610d2fd5"
+ },
+ "Pishach/Part7/Director/work/ElevenLabs/takes/beast.mp3": {
+  "size": 99924,
+  "mtime": 1798199517,
+  "sha256": "62d2da2c7f813933a44675d6dcaa734e31fdb221a55e9dae39146fa72f0ea7b4"
+ },
+ "Pishach/Part7/Director/work/ElevenLabs/takes/boy1.mp3": {
+  "size": 300963,
+  "mtime": 1798199334,
+  "sha256": "fbe363d29bd419b3688405a5d38cd34eb360f38bc9904bcab91d8d5f35f72e6a"
+ },
+ "Pishach/Part7/Director/work/ElevenLabs/takes/boy2.mp3": {
+  "size": 321443,
+  "mtime": 1798199336,
+  "sha256": "85788600c2950e9dc48a438d72c6c8eba6de5269a374a62cca9306dd5eb8e36c"
+ },
+ "Pishach/Part7/Director/work/ElevenLabs/takes/boy3.mp3": {
+  "size": 253733,
+  "mtime": 1798199343,
+  "sha256": "dda4cd69bb8f8ab4d16ec8a831bbbc7a07f2ce28953459f1846c5cdfac430d2d"
+ },
+ "Pishach/Part7/Director/work/ElevenLabs/takes/boy4.mp3": {
+  "size": 265436,
+  "mtime": 1798199460,
+  "sha256": "065cac291bfb60658c1d7210738ea5e27825fba5278c2df590b2a998b34dafde"
+ },
+ "Pishach/Part7/Director/work/ElevenLabs/takes/boy5.mp3": {
+  "size": 275467,
+  "mtime": 1798199461,
+  "sha256": "3d9f5e1e2e9901775e5dc503929c9b9e2194986da862a9648c403b70a1a0d6cb"
+ },
+ "Pishach/Part7/Director/work/ElevenLabs/takes/boy6.mp3": {
+  "size": 297201,
+  "mtime": 1798199497,
+  "sha256": "4f83d2b079d3b2c4c58597ff139c42c39e5808ab1be488540eb3b92d32b57f39"
+ },
+ "Pishach/Part7/Director/work/ElevenLabs/takes/nana.mp3": {
+  "size": 219043,
+  "mtime": 1798199498,
+  "sha256": "fafcae6f60f82f90f5ac498672de18908ca4f8888a2fa05289b87cb481c83d85"
+ },
+ "Pishach/Part7/Director/work/ElevenLabs/takes/papa.mp3": {
+  "size": 99924,
+  "mtime": 1798199517,
+  "sha256": "62d2da2c7f813933a44675d6dcaa734e31fdb221a55e9dae39146fa72f0ea7b4"
+ },
  "Pishach/Part7/Director/work/Hindi.mp4": {
   "size": 106277135,
   "mtime": 1798018029,
@@ -23968,6 +25893,11 @@
   "size": 5930044,
   "mtime": 1798036367,
   "sha256": "40e4d8659189451213ca2fc3980350fbc5ec9077a8e6e84aa9b7c6f3ae33a8ca"
+ },
+ "Pishach/Part7/Director/work/SeriesCast/Master.m4a": {
+  "size": 3022859,
+  "mtime": 1798036405,
+  "sha256": "66a950d1375dd13d8a290a0b24d23914b404f0297b6cc7e7e75503f0918485d4"
  },
  "Pishach/Part7/Director/work/SeriesCast/Mix.wav": {
   "size": 11860044,
@@ -27234,6 +29164,16 @@
   "mtime": 1798018419,
   "sha256": "0863039c6c078ec6d6e0065c1cc8f4bd8862c1db89df6e78bccdf7780a88032a"
  },
+ "Pishach/Part8/Director/Pishachon-Ka-Gaon-Part-8-Director-ElevenLabs-Clean.mp4": {
+  "size": 231479644,
+  "mtime": 1798200531,
+  "sha256": "e5221363fa1be3399758b2643dc95ab7d26583f3a28994b57583bdc76f48cefe"
+ },
+ "Pishach/Part8/Director/Pishachon-Ka-Gaon-Part-8-Director-ElevenLabs.mp4": {
+  "size": 148175955,
+  "mtime": 1798200530,
+  "sha256": "483c573c59ecdd6d43a99825386f264f02680313635f578dc70395c41c656ba4"
+ },
  "Pishach/Part8/Director/Pishachon-Ka-Gaon-Part-8-Director-Series-Cast-Clean.mp4": {
   "size": 230184941,
   "mtime": 1798036436,
@@ -27249,6 +29189,136 @@
   "mtime": 1798018419,
   "sha256": "986d0240ee896d9818fd9854bf466f3e7239aa2243b3bfc2bb3a9e6b0aba57c5"
  },
+ "Pishach/Part8/Director/work/ElevenLabs/Effects.wav": {
+  "size": 29768044,
+  "mtime": 1798200518,
+  "sha256": "028c10dde4574cd0505d7d14a17d67ab3beb44c8f3ac346d25fd09e487725121"
+ },
+ "Pishach/Part8/Director/work/ElevenLabs/Hindi-Dialogue.wav": {
+  "size": 14884044,
+  "mtime": 1798200509,
+  "sha256": "3fc02707cd466d99a3c073cbaa8c97abd279e114c06c0608b818cea857a57dd0"
+ },
+ "Pishach/Part8/Director/work/ElevenLabs/Hindi.m4a": {
+  "size": 5102563,
+  "mtime": 1798200529,
+  "sha256": "7cbe3c250ff1628354d3423c2d4730c9c0c9177cd41240d17061e63433cee8ac"
+ },
+ "Pishach/Part8/Director/work/ElevenLabs/Music.wav": {
+  "size": 29768044,
+  "mtime": 1798200518,
+  "sha256": "866012236dcf0327c7ad204a5ca9a05557717b6675d9bc67abeb99ea6ca85d64"
+ },
+ "Pishach/Part8/Director/work/ElevenLabs/Soundtrack.wav": {
+  "size": 29768044,
+  "mtime": 1798200518,
+  "sha256": "12a0320461d43ad0354b7c2702f85b73d4f70394eefb8d06fc828c7e1d0f59a6"
+ },
+ "Pishach/Part8/Director/work/ElevenLabs/effects/bell.mp3": {
+  "size": 114135,
+  "mtime": 1798199789,
+  "sha256": "b3bd734ba77a2c14e66aa8542b3d43a3465c300743888b973c3e3a21c76b355e"
+ },
+ "Pishach/Part8/Director/work/ElevenLabs/effects/crack.mp3": {
+  "size": 41828,
+  "mtime": 1798199789,
+  "sha256": "58cfcac88a5f2f4fcf2e13f52edb7d5955f06dae492680769cd7f134dee55ba6"
+ },
+ "Pishach/Part8/Director/work/ElevenLabs/effects/growl.mp3": {
+  "size": 82370,
+  "mtime": 1798199789,
+  "sha256": "b038906219890d55cd2fc567a9d691a40bc27dc52bb1bd8266827636c0ce5246"
+ },
+ "Pishach/Part8/Director/work/ElevenLabs/effects/heartbeat.mp3": {
+  "size": 82370,
+  "mtime": 1798199789,
+  "sha256": "dbfb56f384428463b3aeea20b67ba5049e3d0499c84a9f8b204b9ea000ab6b4e"
+ },
+ "Pishach/Part8/Director/work/ElevenLabs/effects/rope.mp3": {
+  "size": 66070,
+  "mtime": 1798199789,
+  "sha256": "aa46e567f6ec3bed3a0baa3b6bc8dd4c8f4c77a1c3659ed995c269b6b075c2e6"
+ },
+ "Pishach/Part8/Director/work/ElevenLabs/effects/sting.mp3": {
+  "size": 66070,
+  "mtime": 1798199789,
+  "sha256": "2e131601f5da417e348cd9220acbf2018b7070ebba74326cb6a9f393680be03d"
+ },
+ "Pishach/Part8/Director/work/ElevenLabs/music/chase.mp3": {
+  "size": 498706,
+  "mtime": 1798199789,
+  "sha256": "ea16dbdb458db579476d1848fee17dc71a9e2b74ca7e9e8c92bbd52675c14529"
+ },
+ "Pishach/Part8/Director/work/ElevenLabs/music/dread.mp3": {
+  "size": 978514,
+  "mtime": 1798199789,
+  "sha256": "b37c9be1fd9d3cb544fe319f543c7860879ca6035a6329afe5d6cd7fb68fbc0d"
+ },
+ "Pishach/Part8/Director/work/ElevenLabs/music/lullaby.mp3": {
+  "size": 978514,
+  "mtime": 1798199789,
+  "sha256": "ed716a1cb3f61f312b38d3de7f89fc4214c7b10ceb8891d747333ff381757dbf"
+ },
+ "Pishach/Part8/Director/work/ElevenLabs/music/tension.mp3": {
+  "size": 738322,
+  "mtime": 1798199789,
+  "sha256": "a68a544af6baab0345a7752d2148d4ffded9dff8f51e4f93c732eb34de787aa4"
+ },
+ "Pishach/Part8/Director/work/ElevenLabs/takes/amma.mp3": {
+  "size": 66906,
+  "mtime": 1798200455,
+  "sha256": "90efb5f7f15e0b45d7272a193fdb8c0ac40a3783ebc7daa0411284800be88dc2"
+ },
+ "Pishach/Part8/Director/work/ElevenLabs/takes/boy1.mp3": {
+  "size": 334400,
+  "mtime": 1798199828,
+  "sha256": "f8d4b7bab30b2a186fc87cbc2e20310d1ec087a8481da2146bb4a66b1134cf33"
+ },
+ "Pishach/Part8/Director/work/ElevenLabs/takes/boy2.mp3": {
+  "size": 281737,
+  "mtime": 1798199829,
+  "sha256": "43cb28cb518de96a5e3c7b32d6f7aadec19330d958cd10a7a639088a7aef7340"
+ },
+ "Pishach/Part8/Director/work/ElevenLabs/takes/boy3.mp3": {
+  "size": 295947,
+  "mtime": 1798199859,
+  "sha256": "3bd78abab3fb08b15b2d5d9098fd9e1437dad525660348cf56b6cbcb2a2379f5"
+ },
+ "Pishach/Part8/Director/work/ElevenLabs/takes/boy4.mp3": {
+  "size": 313920,
+  "mtime": 1798199860,
+  "sha256": "8d2f5dda461d73b0ef9d2eca5de87f222638dc64051c5d72c964343917ced16d"
+ },
+ "Pishach/Part8/Director/work/ElevenLabs/takes/boy5.mp3": {
+  "size": 249972,
+  "mtime": 1798200076,
+  "sha256": "681bef70bfe1db71a544221406db178db6acc4ec6205d5c78faedc57a26d3846"
+ },
+ "Pishach/Part8/Director/work/ElevenLabs/takes/boy6.mp3": {
+  "size": 247464,
+  "mtime": 1798200239,
+  "sha256": "00d534dc274c570de1bd04e64728111bf82c4da4ad8b00e09814c49123ffabe9"
+ },
+ "Pishach/Part8/Director/work/ElevenLabs/takes/boy7.mp3": {
+  "size": 276721,
+  "mtime": 1798200294,
+  "sha256": "539bb1e15442086c3f3270a2685f0106fcc3a61b9582a49d8a7801e1573fc420"
+ },
+ "Pishach/Part8/Director/work/ElevenLabs/takes/boy8.mp3": {
+  "size": 292186,
+  "mtime": 1798200340,
+  "sha256": "85741e3c150a61ce3c2456e6cef5a9a520ede6be4d72407a2530af74b9f5b1f5"
+ },
+ "Pishach/Part8/Director/work/ElevenLabs/takes/nana.mp3": {
+  "size": 61890,
+  "mtime": 1798200410,
+  "sha256": "135f3c815a9cdbc00dc29120ececbc14168db56e94c2b1a6f4b896a7284ec5eb"
+ },
+ "Pishach/Part8/Director/work/ElevenLabs/takes/papa.mp3": {
+  "size": 69413,
+  "mtime": 1798200384,
+  "sha256": "d328d527d2749e2efc9c73aa4a5d1eeebeaba461f4ab5520028f6842393a3fb3"
+ },
  "Pishach/Part8/Director/work/Hindi.mp4": {
   "size": 143041647,
   "mtime": 1798018412,
@@ -27258,6 +29328,11 @@
   "size": 7442044,
   "mtime": 1798036373,
   "sha256": "ff472c79188756cfbd43b077d0e852389e117d742b640b06d0536304845b3315"
+ },
+ "Pishach/Part8/Director/work/SeriesCast/Master.m4a": {
+  "size": 3807844,
+  "mtime": 1798036427,
+  "sha256": "8dfc170ade65448f16ca296aa2cc31cf6bb60d100fb3497b1b15f2c9d5131885"
  },
  "Pishach/Part8/Director/work/SeriesCast/Mix.wav": {
   "size": 14884044,

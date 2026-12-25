@@ -1,0 +1,344 @@
+[
+ {
+  "n": 1,
+  "role": "boy",
+  "start": 0.1,
+  "end": 3.79,
+  "picture_end": 3.79,
+  "natural": 4.19,
+  "tempo": 1.0
+ },
+ {
+  "n": 2,
+  "role": "boy",
+  "start": 4.308333333333333,
+  "end": 8.307,
+  "picture_end": 8.977,
+  "natural": 4.0,
+  "tempo": 1.0
+ },
+ {
+  "n": 3,
+  "role": "boy",
+  "start": 9.558333333333334,
+  "end": 12.745,
+  "picture_end": 12.609,
+  "natural": 3.58,
+  "tempo": 1.0
+ },
+ {
+  "n": 4,
+  "role": "boy",
+  "start": 13.141666666666666,
+  "end": 16.066,
+  "picture_end": 15.815,
+  "natural": 2.92,
+  "tempo": 1.0
+ },
+ {
+  "n": 5,
+  "role": "chief",
+  "start": 17.6,
+  "end": 20.91,
+  "picture_end": 20.575,
+  "natural": 3.59,
+  "tempo": 1.0
+ },
+ {
+  "n": 6,
+  "role": "boy",
+  "start": 21.183333333333334,
+  "end": 23.685,
+  "picture_end": 23.459,
+  "natural": 2.5,
+  "tempo": 1.0
+ },
+ {
+  "n": 7,
+  "role": "boy",
+  "start": 24.01666666666667,
+  "end": 27.059,
+  "picture_end": 26.678,
+  "natural": 3.23,
+  "tempo": 1.0
+ },
+ {
+  "n": 8,
+  "role": "chief",
+  "start": 27.51666666666667,
+  "end": 28.981,
+  "picture_end": 28.983,
+  "natural": 1.46,
+  "tempo": 1.0
+ },
+ {
+  "n": 9,
+  "role": "chief",
+  "start": 29.35,
+  "end": 32.27,
+  "picture_end": 31.9,
+  "natural": 3.09,
+  "tempo": 1.042
+ },
+ {
+  "n": 10,
+  "role": "boy",
+  "start": 32.391666666666666,
+  "end": 34.421,
+  "picture_end": 34.605,
+  "natural": 2.03,
+  "tempo": 1.0
+ },
+ {
+  "n": 11,
+  "role": "boy",
+  "start": 35.391666666666666,
+  "end": 37.056,
+  "picture_end": 37.143,
+  "natural": 1.66,
+  "tempo": 1.0
+ },
+ {
+  "n": 12,
+  "role": "boy",
+  "start": 37.641666666666666,
+  "end": 41.078,
+  "picture_end": 41.212,
+  "natural": 3.44,
+  "tempo": 1.0
+ },
+ {
+  "n": 13,
+  "role": "boy",
+  "start": 42.016666666666666,
+  "end": 44.308,
+  "picture_end": 44.566,
+  "natural": 2.29,
+  "tempo": 1.0
+ },
+ {
+  "n": 14,
+  "role": "boy",
+  "start": 45.266666666666666,
+  "end": 47.209,
+  "picture_end": 47.764,
+  "natural": 1.94,
+  "tempo": 1.0
+ },
+ {
+  "n": 15,
+  "role": "boy",
+  "start": 48.266666666666666,
+  "end": 51.865,
+  "picture_end": 52.07,
+  "natural": 3.6,
+  "tempo": 1.0
+ },
+ {
+  "n": 16,
+  "role": "chief",
+  "start": 52.708333333333336,
+  "end": 55.467,
+  "picture_end": 55.26,
+  "natural": 2.88,
+  "tempo": 1.0
+ },
+ {
+  "n": 17,
+  "role": "boy",
+  "start": 55.975,
+  "end": 57.926,
+  "picture_end": 58.125,
+  "natural": 1.95,
+  "tempo": 1.0
+ },
+ {
+  "n": 18,
+  "role": "boy",
+  "start": 58.725,
+  "end": 62.203,
+  "picture_end": 61.753,
+  "natural": 4.14,
+  "tempo": 1.103
+ },
+ {
+  "n": 19,
+  "role": "boy",
+  "start": 62.35,
+  "end": 64.083,
+  "picture_end": 64.704,
+  "natural": 1.73,
+  "tempo": 1.0
+ },
+ {
+  "n": 20,
+  "role": "boy",
+  "start": 65.225,
+  "end": 67.586,
+  "picture_end": 67.579,
+  "natural": 2.69,
+  "tempo": 1.0
+ },
+ {
+  "n": 21,
+  "role": "boy",
+  "start": 68.18333333333332,
+  "end": 71.228,
+  "picture_end": 70.854,
+  "natural": 3.58,
+  "tempo": 1.0
+ },
+ {
+  "n": 22,
+  "role": "boy",
+  "start": 71.43,
+  "end": 72.11,
+  "picture_end": 71.95,
+  "natural": 0.68,
+  "tempo": 1.0
+ },
+ {
+  "n": 122,
+  "role": "boy",
+  "start": 72.43,
+  "end": 72.902,
+  "picture_end": 73.0,
+  "natural": 0.47,
+  "tempo": 1.0
+ },
+ {
+  "n": 222,
+  "role": "boy",
+  "start": 73.43,
+  "end": 74.139,
+  "picture_end": 74.05,
+  "natural": 0.71,
+  "tempo": 1.0
+ },
+ {
+  "n": 23,
+  "role": "boy",
+  "start": 74.43333333333332,
+  "end": 75.883,
+  "picture_end": 75.433,
+  "natural": 1.87,
+  "tempo": 1.006
+ },
+ {
+  "n": 24,
+  "role": "boy",
+  "start": 76.39166666666667,
+  "end": 79.802,
+  "picture_end": 79.802,
+  "natural": 3.53,
+  "tempo": 1.0
+ },
+ {
+  "n": 25,
+  "role": "boy",
+  "start": 80.83333333333333,
+  "end": 82.452,
+  "picture_end": 82.582,
+  "natural": 1.62,
+  "tempo": 1.0
+ },
+ {
+  "n": 26,
+  "role": "boy",
+  "start": 83.14166666666667,
+  "end": 84.422,
+  "picture_end": 84.312,
+  "natural": 1.28,
+  "tempo": 1.0
+ },
+ {
+  "n": 27,
+  "role": "boy",
+  "start": 85.80833333333332,
+  "end": 88.258,
+  "picture_end": 88.088,
+  "natural": 2.48,
+  "tempo": 1.0
+ },
+ {
+  "n": 28,
+  "role": "boy",
+  "start": 89.5,
+  "end": 91.494,
+  "picture_end": 91.4,
+  "natural": 1.99,
+  "tempo": 1.0
+ },
+ {
+  "n": 29,
+  "role": "boy",
+  "start": 92.18333333333332,
+  "end": 96.171,
+  "picture_end": 96.171,
+  "natural": 4.29,
+  "tempo": 1.0
+ },
+ {
+  "n": 30,
+  "role": "boy",
+  "start": 97.14166666666667,
+  "end": 101.014,
+  "picture_end": 100.566,
+  "natural": 4.4,
+  "tempo": 1.038
+ },
+ {
+  "n": 31,
+  "role": "boy",
+  "start": 101.68333333333332,
+  "end": 104.032,
+  "picture_end": 104.258,
+  "natural": 2.35,
+  "tempo": 1.0
+ },
+ {
+  "n": 32,
+  "role": "boy",
+  "start": 105.14166666666667,
+  "end": 107.46,
+  "picture_end": 107.46,
+  "natural": 2.44,
+  "tempo": 1.0
+ },
+ {
+  "n": 33,
+  "role": "boy",
+  "start": 108.14166666666667,
+  "end": 111.83,
+  "picture_end": 111.888,
+  "natural": 3.69,
+  "tempo": 1.0
+ },
+ {
+  "n": 34,
+  "role": "boy",
+  "start": 112.68333333333332,
+  "end": 114.791,
+  "picture_end": 114.699,
+  "natural": 2.11,
+  "tempo": 1.0
+ },
+ {
+  "n": 35,
+  "role": "boy",
+  "start": 115.51666666666667,
+  "end": 117.282,
+  "picture_end": 117.424,
+  "natural": 1.76,
+  "tempo": 1.0
+ },
+ {
+  "n": 37,
+  "role": "boy",
+  "start": 121.21666666666667,
+  "end": 123.262,
+  "picture_end": 123.148,
+  "natural": 2.54,
+  "tempo": 1.0
+ }
+]

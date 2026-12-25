@@ -90,7 +90,7 @@ def read24(path):
     return x if x.ndim == 2 else np.repeat(x[:, None], 2, axis=1)
 
 
-def project_foley():
+def recorded_foley():
     """The episode's synced effects, with recorded steps, bangles and grabs on the same contacts."""
     bus = read24('work/effects.wav').copy()
     kit = read24('../../Part2/Director/' + json.loads((FOLEY / 'files.json').read_text())['F'])
@@ -107,6 +107,11 @@ def project_foley():
         i = round((start - contact) * 24000)
         n = min(len(x), len(bus) - i)
         bus[i:i + n] += x[:n] * strength * level
+    return bus
+
+
+def project_foley():
+    bus = recorded_foley()
     # Let the chief's laugh ring out, then come back in the gap after the boy's line.
     a, b = round((LAUGH - 0.03) * 24000), round((LAUGH + 1.05) * 24000)
     laugh = bus[a:b] * np.minimum(1, np.linspace(6, 0, b - a))[:, None]

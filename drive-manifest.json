@@ -9809,95 +9809,20 @@
   "mtime": 1798015965,
   "sha256": "52f0cd2520c8833260c793959fd59d8a5c11a0e7ae6c46d46c59a7ae633a6aa2"
  },
- "Pishach/Part1/Director/Amma-Hindi-Audition.mp4": {
-  "size": 17287738,
-  "mtime": 1798015967,
-  "sha256": "d36d9c84d330152c78967b25d3d03458bb3e6e1fafdb5e6d6a9fceecde481658"
- },
  "Pishach/Part1/Director/Amma-Hindi-Audition.wav": {
   "size": 1837484,
   "mtime": 1798015965,
   "sha256": "2d34076907f39310c89d1b3c0c41ec03e4a8f35d85d268135107548c07099360"
- },
- "Pishach/Part1/Director/Amma-Preview.mp4": {
-  "size": 17290239,
-  "mtime": 1798013620,
-  "sha256": "94bb28ee4c37707163978ef0b3d28a5374c2a0f2a5be55a87752ea294e1b496d"
- },
- "Pishach/Part1/Director/Amma-Scenes.mp4": {
-  "size": 15561082,
-  "mtime": 1798013573,
-  "sha256": "cef66514d36aee64a4eb54a35d2b00e23f0d42cf2815cec12d716f72932c53d0"
  },
  "Pishach/Part1/Director/Cover.jpg": {
   "size": 268057,
   "mtime": 1798010996,
   "sha256": "f5d46f7ac208e0417e8d4eefcfe88699cf2ccd148694be104a6c78a5c7500942"
  },
- "Pishach/Part1/Director/Part-1-Dialogue-Assembly.mp4": {
-  "size": 102924435,
-  "mtime": 1798023638,
-  "sha256": "7bc264ac9265d5c5392aca0fa231ae2de6e5f8351be44cca96abc580cf727c2b"
- },
- "Pishach/Part1/Director/Part-1-Series-Cast-Preview.mp4": {
-  "size": 29275222,
-  "mtime": 1798023510,
-  "sha256": "803df0cb475507d26f7902c3a676f8a6cea93ecfdf3dd61c5316a90e0e0b83e6"
- },
- "Pishach/Part1/Director/Pishachon-Ka-Gaon-Part-1-Director-Amma-Clean.mp4": {
-  "size": 157768873,
-  "mtime": 1798013558,
-  "sha256": "db6a9a40f93904e6a1ca347c0df6b2f059c6acfab9fefac6a00384dce1a38300"
- },
- "Pishach/Part1/Director/Pishachon-Ka-Gaon-Part-1-Director-Amma-Project-Cast.mp4": {
-  "size": 157830807,
-  "mtime": 1798013562,
-  "sha256": "df4ce36c2d07637c20d1ba7957961639057c0948779b1579b38e2d53c9f7026d"
- },
- "Pishach/Part1/Director/Pishachon-Ka-Gaon-Part-1-Director-Amma.mp4": {
-  "size": 102932458,
-  "mtime": 1798013555,
-  "sha256": "14e4db65fa70c3133f44e56d15d2054bd16f732fbe8f53ccb32ff562353021ce"
- },
- "Pishach/Part1/Director/Pishachon-Ka-Gaon-Part-1-Director-Clean.mp4": {
-  "size": 157770080,
-  "mtime": 1798011480,
-  "sha256": "d69385540f529f63276c2b58cd41e63fdd0563be2a280203aeef7fc95824148d"
- },
- "Pishach/Part1/Director/Pishachon-Ka-Gaon-Part-1-Director-Final-Clean.mp4": {
-  "size": 157765370,
-  "mtime": 1798016208,
-  "sha256": "ffb45fb5d6fef1eaf240aa5e3d6a1560e1452eb961492c8d86b2afe768dd9e6f"
- },
- "Pishach/Part1/Director/Pishachon-Ka-Gaon-Part-1-Director-Final-Project-Cast.mp4": {
-  "size": 157830785,
-  "mtime": 1798016214,
-  "sha256": "eb104d81369c1ec7b1bbd3d9cc9670ab7c1bff4aabd738c2bd888e5200644bb7"
- },
- "Pishach/Part1/Director/Pishachon-Ka-Gaon-Part-1-Director-Final.mp4": {
-  "size": 102928955,
-  "mtime": 1798016201,
-  "sha256": "99e9970cbf0405861d48f50476992f1e64e89f53b5677eecd1079da4a62c77b1"
- },
- "Pishach/Part1/Director/Pishachon-Ka-Gaon-Part-1-Director-Project-Cast.mp4": {
-  "size": 157832018,
-  "mtime": 1798011483,
-  "sha256": "b08f3b10418b0c16c1476dbbd86cf599f68ca20b78b034bdc865c3470a465eef"
- },
  "Pishach/Part1/Director/Pishachon-Ka-Gaon-Part-1-Director-Series-Cast-Clean.mp4": {
   "size": 157807097,
   "mtime": 1798024351,
   "sha256": "25531637ffc98c2ef628db03867102154ef816756bb739b582f7795950ae211b"
- },
- "Pishach/Part1/Director/Pishachon-Ka-Gaon-Part-1-Director-Series-Cast.mp4": {
-  "size": 102970682,
-  "mtime": 1798024349,
-  "sha256": "9c1699de546aeb1c949fc98cc37ebce44e14c94933deee068a95a1c83bdc8d52"
- },
- "Pishach/Part1/Director/Pishachon-Ka-Gaon-Part-1-Director.mp4": {
-  "size": 102933665,
-  "mtime": 1798011480,
-  "sha256": "2628ddb02c2953d763e603b3b41279b63d483f6bf8214e9ef8157f75d4acb8a8"
  },
  "Pishach/Part1/Director/objects.glb": {
   "size": 133196,
@@ -9949,11 +9874,6 @@
   "mtime": 1798013490,
   "sha256": "bbeb3e4b7198dcd3471c7899159af377c6f057267c8047dbd8acf9fb3925beed"
  },
- "Pishach/Part1/Director/work/Hindi.mp4": {
-  "size": 100431940,
-  "mtime": 1798011464,
-  "sha256": "02d93506509cfcd0e27d61c93d09614b54483dc1e28648b0298d7fe076ac76e3"
- },
  "Pishach/Part1/Director/work/Performances.jpg": {
   "size": 264719,
   "mtime": 1798011514,
@@ -9984,20 +9904,10 @@
   "mtime": 1798010560,
   "sha256": "2bc0373ce73ec563bce0ab7764249322207a38565011f982585fc2033cc460ae"
  },
- "Pishach/Part1/Director/work/cast0.mp4": {
-  "size": 155276957,
-  "mtime": 1798011368,
-  "sha256": "47042c66e83e61c6714de52a787917d51a6e454b4d8cd8f24cc781e3190165ba"
- },
  "Pishach/Part1/Director/work/castMix.wav": {
   "size": 9696044,
   "mtime": 1798010562,
   "sha256": "1795960a17a7d59a6990690366a24a675b3893eb0a68cb422e5eadd7b1c76723"
- },
- "Pishach/Part1/Director/work/clean0.mp4": {
-  "size": 155269075,
-  "mtime": 1798011368,
-  "sha256": "7338d54327fa9b63a206f1b05a80fae22d16fbb8de0c25aa49c6782a768a3c99"
  },
  "Pishach/Part1/Director/work/effects.wav": {
   "size": 9696044,
@@ -10023,16 +9933,6 @@
   "size": 699752,
   "mtime": 1798011673,
   "sha256": "7383e8651c691875265b5a3685f5feb291a33cc5f5af86d425213644f49f0b0a"
- },
- "Pishach/Part1/Pishachon-Ka-Gaon-Part-1-Clean.mp4": {
-  "size": 124716445,
-  "mtime": 1797940542,
-  "sha256": "608fc05e3ddae4da7a7f07186bc51311ea8815fac8747bd531346c3982bb7ee4"
- },
- "Pishach/Part1/Pishachon-Ka-Gaon-Part-1.mp4": {
-  "size": 79404088,
-  "mtime": 1797940536,
-  "sha256": "b0eff4294016f255353fbe8335a54f3162110c288f38fdbf2480b7edbbfdb5b6"
  },
  "Pishach/Part1/work/01-17f6e4c43b.wav": {
   "size": 238124,
@@ -10208,11 +10108,6 @@
   "size": 144044,
   "mtime": 1797878413,
   "sha256": "bc270ce787686a07cbcd855806fcec6d96a95402fd05eb9d7c920c3f27585aaa"
- },
- "Pishach/Part1/work/Hindi.mp4": {
-  "size": 76841422,
-  "mtime": 1797877892,
-  "sha256": "d7e496d530c2437d1d58b3219417d425790f3a3e1eee405d2f896b2cc5e26299"
  },
  "Pishach/Part1/work/audio-1-107421-0.984.npy": {
   "size": 436376,
@@ -10424,16 +10319,6 @@
   "mtime": 1797877643,
   "sha256": "2470e24b9b7927ba5c03b60e13d058ead6f33a2e1530c459c5d058eddc77747a"
  },
- "Pishach/Part1/work/before-amma-voice/Pishachon-Ka-Gaon-Part-1-Clean.mp4": {
-  "size": 124713839,
-  "mtime": 1797878443,
-  "sha256": "b09cef46f37fe2c08bc7a447abe9218a70c5dc564c70f31d6713a9f1c01e356e"
- },
- "Pishach/Part1/work/before-amma-voice/Pishachon-Ka-Gaon-Part-1.mp4": {
-  "size": 79401482,
-  "mtime": 1797878440,
-  "sha256": "84f423591aef71d05839eee250e09f3b688e7b4736f33d33b8641842e32a35d9"
- },
  "Pishach/Part1/work/before-amma-voice/mix.wav": {
   "size": 9696044,
   "mtime": 1797878437,
@@ -10463,11 +10348,6 @@
   "size": 196126,
   "mtime": 1797877688,
   "sha256": "91f543fb9fcd5e3928b770afa52491a2f59a410fc8fe3ac55c2673d05a6456d4"
- },
- "Pishach/Part1/work/clean0.mp4": {
-  "size": 122154427,
-  "mtime": 1797877400,
-  "sha256": "bb561a3f3cddf5e124b5c11c4ff5aaa8150fdd17210d001a5accae4e633b7448"
  },
  "Pishach/Part1/work/contacts.jpg": {
   "size": 211729,
@@ -10769,35 +10649,10 @@
   "mtime": 1798017079,
   "sha256": "7c23b32e71be0ba50f2cecaef9e89a63cbf3c78d1ea4101e8f8f3a5de8c327ea"
  },
- "Pishach/Part2/Director/Pishachon-Ka-Gaon-Part-2-Director-Clean.mp4": {
-  "size": 177932297,
-  "mtime": 1798017295,
-  "sha256": "31663de13290b1e430da1b11d81700b2bd1e12910ca64f9b0166cd3702de34fe"
- },
  "Pishach/Part2/Director/Pishachon-Ka-Gaon-Part-2-Director-ElevenLabs-Clean.mp4": {
   "size": 178726503,
   "mtime": 1798051071,
   "sha256": "9390e8dc834556dd03a11f27cda57fcdc8b141611382b635976b908c808dc8b6"
- },
- "Pishach/Part2/Director/Pishachon-Ka-Gaon-Part-2-Director-ElevenLabs.mp4": {
-  "size": 115517131,
-  "mtime": 1798051070,
-  "sha256": "c7d9f674c2530c56bd8b4665a19ae2948c32a7d3ba5e9a8238a4582099cc3457"
- },
- "Pishach/Part2/Director/Pishachon-Ka-Gaon-Part-2-Director-Final-Clean.mp4": {
-  "size": 177823771,
-  "mtime": 1798021558,
-  "sha256": "9b700131e725e355476787fe408d47de51f98ee40a0edbd43fbe20769549a525"
- },
- "Pishach/Part2/Director/Pishachon-Ka-Gaon-Part-2-Director-Final.mp4": {
-  "size": 114614399,
-  "mtime": 1798021552,
-  "sha256": "0a61f3a3278435a6202432117566f7a3b22b3a6c1631632f002e852d92f4f4ac"
- },
- "Pishach/Part2/Director/Pishachon-Ka-Gaon-Part-2-Director.mp4": {
-  "size": 114722925,
-  "mtime": 1798017295,
-  "sha256": "89657c758bec33430203582fe9e879defba81a70dd90198a5e050e56a258bbfc"
  },
  "Pishach/Part2/Director/work/ElevenLabs/Effects.wav": {
   "size": 20760044,
@@ -10928,16 +10783,6 @@
   "size": 10380044,
   "mtime": 1798021539,
   "sha256": "410c32f5d2c31a19dd33c22506c1b901d3493f573dabf72eb4488f5b19b1614b"
- },
- "Pishach/Part2/Director/work/Hindi.mp4": {
-  "size": 111944945,
-  "mtime": 1798017285,
-  "sha256": "282165e406a35547e9a013c8649f59bbba1f30503ebd09bea213a356c48e8abb"
- },
- "Pishach/Part2/Director/work/clean0.mp4": {
-  "size": 175155121,
-  "mtime": 1798017219,
-  "sha256": "9c1e8549864127f6974f3dd2e4946e6948b87479373c1f4a892b10e4c229f1b1"
  },
  "Pishach/Part2/Director/work/cover-frame.jpg": {
   "size": 389658,
@@ -11554,16 +11399,6 @@
   "mtime": 1798017342,
   "sha256": "b49d1e7dffec2ca6ad2269b13f5dadc907cfcb72dea6b4d646286a46619ad7b6"
  },
- "Pishach/Part2/Pishachon-Ka-Gaon-Part-2-Clean.mp4": {
-  "size": 126441906,
-  "mtime": 1797940597,
-  "sha256": "5ad644dcfce8e6e8ad1f010955b648cac96d043bc2f347e29d1578dbd49d9cca"
- },
- "Pishach/Part2/Pishachon-Ka-Gaon-Part-2.mp4": {
-  "size": 81229277,
-  "mtime": 1797940592,
-  "sha256": "3609526de9ef54a5132c485ebed2708b7a97e95356de64730da670a9bc0e09db"
- },
  "Pishach/Part2/work/01-073cf80452.wav": {
   "size": 172844,
   "mtime": 1797925147,
@@ -11714,11 +11549,6 @@
   "mtime": 1797926234,
   "sha256": "2bc853475a3a62d00a554c8612ef169e196e047af38f30279b48a47bd678197b"
  },
- "Pishach/Part2/work/Hindi.mp4": {
-  "size": 78891192,
-  "mtime": 1797926124,
-  "sha256": "a696a38a5835fd6df034c67bf8549c0cfd2ba671f6fc508a50742dfb5e1433d1"
- },
  "Pishach/Part2/work/amma.wav": {
   "size": 155564,
   "mtime": 1797878365,
@@ -11728,16 +11558,6 @@
   "size": 187943,
   "mtime": 1797925900,
   "sha256": "998523f6d388ebf4ae0dc486b1614b211430fe21f9ed311b46f3fb58002d8561"
- },
- "Pishach/Part2/work/before-amma-voice/Pishachon-Ka-Gaon-Part-2-Clean.mp4": {
-  "size": 126444401,
-  "mtime": 1797926252,
-  "sha256": "a780d4b657c830a6f26d1acf795cb886ea9c20147632156c4f4f917f9892512a"
- },
- "Pishach/Part2/work/before-amma-voice/Pishachon-Ka-Gaon-Part-2.mp4": {
-  "size": 81231772,
-  "mtime": 1797926247,
-  "sha256": "b7b6d0ea127c1215402aeaf00dcb8f9d3aa3463fc0bd59f6b5c329d32b59a92b"
  },
  "Pishach/Part2/work/before-amma-voice/mix.wav": {
   "size": 8832044,
@@ -11753,11 +11573,6 @@
   "size": 405615,
   "mtime": 1797925380,
   "sha256": "987e93a29642d46c746378f8e9ea37ea375d2b8607f8a4186106c14b42ce500c"
- },
- "Pishach/Part2/work/clean0.mp4": {
-  "size": 124104389,
-  "mtime": 1797926035,
-  "sha256": "911aab4fc800e6cd5b927f38e1d5420c6938ddab77ae983f0bf0ed341b3acec3"
  },
  "Pishach/Part2/work/contacts.jpg": {
   "size": 356641,
@@ -12179,35 +11994,10 @@
   "mtime": 1798017383,
   "sha256": "e1a36dda24d3ee1f6593228bdef650e1116b55cd292050e376e373b7ed1905cb"
  },
- "Pishach/Part3/Director/Pishachon-Ka-Gaon-Part-3-Director-Clean.mp4": {
-  "size": 188736125,
-  "mtime": 1798017634,
-  "sha256": "ddab5bb2b4e841d3bb003917e1dd2fa95892ca2fc70cd533cc8a9662fcd8130e"
- },
  "Pishach/Part3/Director/Pishachon-Ka-Gaon-Part-3-Director-ElevenLabs-Clean.mp4": {
   "size": 189541997,
   "mtime": 1798087493,
   "sha256": "6781569a27b07b98f0eea4b310de318c96a0af61de0e71b7705cd4f114bbf1dd"
- },
- "Pishach/Part3/Director/Pishachon-Ka-Gaon-Part-3-Director-ElevenLabs.mp4": {
-  "size": 123400319,
-  "mtime": 1798087492,
-  "sha256": "7cc504fd4cf685d41fe36a3816fcfb8f045f66cccdc6a54f3d58904b34686853"
- },
- "Pishach/Part3/Director/Pishachon-Ka-Gaon-Part-3-Director-Series-Cast-Clean.mp4": {
-  "size": 188689141,
-  "mtime": 1798035828,
-  "sha256": "93a718fc52b3e89544ba55c403bad238f12854dd39199cc2dfe57d7367e33c5b"
- },
- "Pishach/Part3/Director/Pishachon-Ka-Gaon-Part-3-Director-Series-Cast.mp4": {
-  "size": 122547463,
-  "mtime": 1798035825,
-  "sha256": "20168b3c62680eb6ad81cfa42bc7590b1a43c8835f40c22d538608600f3d42ab"
- },
- "Pishach/Part3/Director/Pishachon-Ka-Gaon-Part-3-Director.mp4": {
-  "size": 122594447,
-  "mtime": 1798017634,
-  "sha256": "18df9fc9a063517f130e473cbf2483dad7fa3ad4771a51b7f008caebf39b9c60"
  },
  "Pishach/Part3/Director/work/ElevenLabs/Effects.wav": {
   "size": 20712044,
@@ -12329,11 +12119,6 @@
   "mtime": 1798086888,
   "sha256": "a53cac8731cf641e980bab6c24a28018f15c99e6698ddd0e57907d6d09245c6a"
  },
- "Pishach/Part3/Director/work/Hindi.mp4": {
-  "size": 119828663,
-  "mtime": 1798017622,
-  "sha256": "09770b3c48045df576adb9a8318de5570f9b3284174e7ceda19b3aa0c7c447ee"
- },
  "Pishach/Part3/Director/work/SeriesCast/Dialogue.wav": {
   "size": 5178044,
   "mtime": 1798035807,
@@ -12343,11 +12128,6 @@
   "size": 10356044,
   "mtime": 1798035807,
   "sha256": "d0ca3cb657caa84773b20a42530ff74b0cf8add03d710d397196e2442e221605"
- },
- "Pishach/Part3/Director/work/clean0.mp4": {
-  "size": 185971089,
-  "mtime": 1798017537,
-  "sha256": "a5de99dab1848ea625579202c9be6721400e102369ea07995b3e37c04b48e657"
  },
  "Pishach/Part3/Director/work/cover-frame.jpg": {
   "size": 399571,
@@ -12954,26 +12734,6 @@
   "mtime": 1798017715,
   "sha256": "242436acca1b25e366178bb3996243c1fe41864a144475cff26317d882563497"
  },
- "Pishach/Part3/Pishachon-Ka-Gaon-Part-3-Clean.mp4": {
-  "size": 136112586,
-  "mtime": 1797940986,
-  "sha256": "b119c8fa9080c3a021b0da02a3169107147b5aea147ed1cf3728a7d3bb474dc2"
- },
- "Pishach/Part3/Pishachon-Ka-Gaon-Part-3.mp4": {
-  "size": 88101566,
-  "mtime": 1797940979,
-  "sha256": "ca9bc019401bc9dc4bcdd903c65a9b4652e70025441d32936b798d2eab8dcad1"
- },
- "Pishach/Part3/Suspense/Pishachon-Ka-Gaon-Part-3-Suspense-Clean.mp4": {
-  "size": 139844524,
-  "mtime": 1797941092,
-  "sha256": "5958245e9a6359b5903cda024077642c7960a48160344a0289f95525978f275c"
- },
- "Pishach/Part3/Suspense/Pishachon-Ka-Gaon-Part-3-Suspense.mp4": {
-  "size": 91853607,
-  "mtime": 1797941083,
-  "sha256": "edf75d12f2e012cb897351c2ababf4fc953efcf0a601cf2d8ee9d6d74b9f8375"
- },
  "Pishach/Part3/work/01-08b0979002.wav": {
   "size": 138284,
   "mtime": 1797927702,
@@ -13163,11 +12923,6 @@
   "size": 86444,
   "mtime": 1797928671,
   "sha256": "ea705b5974e2941034aac96a660beb65d08c18452adf125d495a9138218d2659"
- },
- "Pishach/Part3/work/Hindi.mp4": {
-  "size": 85593560,
-  "mtime": 1797940956,
-  "sha256": "e758f812d82da73c48207b419d8f085b0c432ef0de839d06e1b4c0ae1af993df"
  },
  "Pishach/Part3/work/amma-check.jpg": {
   "size": 580423,
@@ -13374,26 +13129,6 @@
   "mtime": 1797928779,
   "sha256": "84b6b2a395b868d2cf4d3dd91d043b048c430f235e2f95260bc846f9975c2fa4"
  },
- "Pishach/Part3/work/before-amma-voice/Pishachon-Ka-Gaon-Part-3-Clean.mp4": {
-  "size": 136329847,
-  "mtime": 1797928927,
-  "sha256": "72b7f54d12265a4c885d4f99ece6fb83c11debb6953bfaa14722ee3e9a7db8ef"
- },
- "Pishach/Part3/work/before-amma-voice/Pishachon-Ka-Gaon-Part-3.mp4": {
-  "size": 88157414,
-  "mtime": 1797928924,
-  "sha256": "6d15c35d5ef41c3f4f5dbfda8ed3e7e794b705be0e2890057404bbb34ed14c73"
- },
- "Pishach/Part3/work/before-amma-voice/Suspense/Pishachon-Ka-Gaon-Part-3-Suspense-Clean.mp4": {
-  "size": 140041203,
-  "mtime": 1797936343,
-  "sha256": "d66b7f7b2ca4f9ec70e42dc77daa02923668fd34246f28048b315f8c5425a1ca"
- },
- "Pishach/Part3/work/before-amma-voice/Suspense/Pishachon-Ka-Gaon-Part-3-Suspense.mp4": {
-  "size": 91892409,
-  "mtime": 1797936335,
-  "sha256": "49744559c1143953f90230dc9da89cc3949ec5419e0a3ab8b722279334bc7152"
- },
  "Pishach/Part3/work/before-amma-voice/mix.wav": {
   "size": 9504044,
   "mtime": 1797928921,
@@ -13408,21 +13143,6 @@
   "size": 36318,
   "mtime": 1797928955,
   "sha256": "7427f42cd1220a1353ad6c3bb0e607032059e43f26c5abe173a64ac8bb086320"
- },
- "Pishach/Part3/work/clean0.mp4": {
-  "size": 133605180,
-  "mtime": 1797940852,
-  "sha256": "9472def853778a5590a0559268c4d6a9995b7af12184104a32de8fe87aab5b0c"
- },
- "Pishach/Part3/work/clean34.mp4": {
-  "size": 82273186,
-  "mtime": 1797928551,
-  "sha256": "7ccf0cf420ef413c5a6177e703a59d174c9f64cbf64fd208ce8b838c5fece6f9"
- },
- "Pishach/Part3/work/clean96.25.mp4": {
-  "size": 4298014,
-  "mtime": 1797928697,
-  "sha256": "9d4af66ef40a0400ba059231f918a4ea7387d0235e8a83a754b5109c74ed2709"
  },
  "Pishach/Part3/work/contacts.jpg": {
   "size": 413752,
@@ -13468,11 +13188,6 @@
   "size": 4752044,
   "mtime": 1797940967,
   "sha256": "8a437d4ea034f4a6400a1ec2eb1b4de4a0eefd7889da5f8a5c853519f6f78e90"
- },
- "Pishach/Part3/work/opening.mp4": {
-  "size": 47250065,
-  "mtime": 1797928765,
-  "sha256": "af5e0d889386bbea4fc3c66ccdf309adba6a4bd5828452003f13e0da18f0b7f7"
  },
  "Pishach/Part3/work/proof/f0.jpg": {
   "size": 220929,
@@ -15239,35 +14954,10 @@
   "mtime": 1798016511,
   "sha256": "1d4828662e5c580598ee18f4656a3b53ba02bf9ca8e0d8fa9fc960d7d689a903"
  },
- "Pishach/Part4/Director/Pishachon-Ka-Gaon-Part-4-Director-Clean.mp4": {
-  "size": 210279894,
-  "mtime": 1798015352,
-  "sha256": "92650ea00f724869abb399df23d599a33b2ee8d4917d7c992e0f779bda862de2"
- },
  "Pishach/Part4/Director/Pishachon-Ka-Gaon-Part-4-Director-ElevenLabs-Clean.mp4": {
   "size": 211216941,
   "mtime": 1798192861,
   "sha256": "4d31bc74e30021a5765b576bc74c43800c76db8b747293b805b338967c0661a4"
- },
- "Pishach/Part4/Director/Pishachon-Ka-Gaon-Part-4-Director-ElevenLabs.mp4": {
-  "size": 135713530,
-  "mtime": 1798192859,
-  "sha256": "f65cb17765c017c6dbd7f566167312def8654fdc10da972d7e7a880d0b95b4d9"
- },
- "Pishach/Part4/Director/Pishachon-Ka-Gaon-Part-4-Director-Series-Cast-Clean.mp4": {
-  "size": 210234126,
-  "mtime": 1798036127,
-  "sha256": "c3032eb60768215e462709be27edf01021f33342492fa54c170a8285439ea1b7"
- },
- "Pishach/Part4/Director/Pishachon-Ka-Gaon-Part-4-Director-Series-Cast.mp4": {
-  "size": 134730715,
-  "mtime": 1798036122,
-  "sha256": "782e49f8eb635a485b9566c4ad86c3727fbac9cce71127dee12ee07bddc668c5"
- },
- "Pishach/Part4/Director/Pishachon-Ka-Gaon-Part-4-Director.mp4": {
-  "size": 134776483,
-  "mtime": 1798015351,
-  "sha256": "0a188cf7ea46c2156b10d5976379b92276e05e51979722d9f5c6847f2df35c20"
  },
  "Pishach/Part4/Director/work/ElevenLabs/Effects.wav": {
   "size": 24008044,
@@ -15389,11 +15079,6 @@
   "mtime": 1798191795,
   "sha256": "d7cd9b1f68f8cec9b56bd775f119a1a854ba99d4b3bcbcc751c400c0b45d8a5e"
  },
- "Pishach/Part4/Director/work/Hindi.mp4": {
-  "size": 131579901,
-  "mtime": 1798015341,
-  "sha256": "9ae7f8481e132cd9bc55259b614eb27ca587845a65cf9f0c47dfa62458ac7ffa"
- },
  "Pishach/Part4/Director/work/SeriesCast/Dialogue.wav": {
   "size": 6002044,
   "mtime": 1798036097,
@@ -15403,11 +15088,6 @@
   "size": 12004044,
   "mtime": 1798036097,
   "sha256": "619c3e5ace139875c81f3de42b561e905a02b5ffaa651a684d80a342d80a24f2"
- },
- "Pishach/Part4/Director/work/clean0.mp4": {
-  "size": 207084176,
-  "mtime": 1798015275,
-  "sha256": "16b3c22e867753fb08beb5adfeb0984b2646f959b1ad13688eaa09429d229594"
  },
  "Pishach/Part4/Director/work/cover-frame.jpg": {
   "size": 405347,
@@ -16119,16 +15799,6 @@
   "mtime": 1798015420,
   "sha256": "0ba1a1fd3635af7fe660e3a6f1f4157152f2c97b0e358fd979e6a545b90d7770"
  },
- "Pishach/Part4/Pishachon-Ka-Gaon-Part-4-Clean.mp4": {
-  "size": 153045316,
-  "mtime": 1797936210,
-  "sha256": "9daed9e65b1c641c7cdab6412ca527e3f359d5c9d2ba7a2ec33c19d090db5a61"
- },
- "Pishach/Part4/Pishachon-Ka-Gaon-Part-4.mp4": {
-  "size": 97625325,
-  "mtime": 1797936210,
-  "sha256": "389725c85606f460d095e39675d0a722ffc179b6d87c94bd6808a785eb1c8479"
- },
  "Pishach/Part4/work/01-a5432a4cb5.wav": {
   "size": 184364,
   "mtime": 1797930172,
@@ -16319,21 +15989,6 @@
   "mtime": 1797929973,
   "sha256": "7320211938e532390bb6eab7ac48a643d4cbb2604ffcc221eed17cb7708a7aa8"
  },
- "Pishach/Part4/work/Hindi.mp4": {
-  "size": 94685391,
-  "mtime": 1797932097,
-  "sha256": "d6811af7166fe7045f35f0e866c6a1b5e5010d58a3d488bf4a2cbbf8a13b7f60"
- },
- "Pishach/Part4/work/clean0.mp4": {
-  "size": 150105950,
-  "mtime": 1797932027,
-  "sha256": "c0a08151589259a1267b3eb3b7236a2522a72a1a7831aaea97c7dd596212f7a5"
- },
- "Pishach/Part4/work/clean55.791666666666664.mp4": {
-  "size": 74745090,
-  "mtime": 1797932020,
-  "sha256": "fd4cba510904692a05397970d94a3712989820b276ff783dc3e0973de98bd6df"
- },
  "Pishach/Part4/work/cover-frame.jpg": {
   "size": 307053,
   "mtime": 1797932117,
@@ -16348,11 +16003,6 @@
   "size": 764522,
   "mtime": 1797932149,
   "sha256": "6789d77c96761fbed37fa345a4e03ce51d7e449d7dc3c14b5092fffadbca4a0e"
- },
- "Pishach/Part4/work/first.mp4": {
-  "size": 75360319,
-  "mtime": 1797932017,
-  "sha256": "d85983fc9fc03fed2569e13a6d95498b121d330a97a901898cd5d877894f9cdd"
  },
  "Pishach/Part4/work/master.m4a": {
   "size": 2916233,
@@ -18784,35 +18434,10 @@
   "mtime": 1798015545,
   "sha256": "4a4d5b24e792c24424fd69311dd8c4ab616302aa418735502c80cd2b4bb08869"
  },
- "Pishach/Part5/Director/Pishachon-Ka-Gaon-Part-5-Director-Clean.mp4": {
-  "size": 195941635,
-  "mtime": 1798015827,
-  "sha256": "1b2139f7d4d5e2ec969ff4776aaf0ce188844588dc623f940941e7bbacefd9c6"
- },
  "Pishach/Part5/Director/Pishachon-Ka-Gaon-Part-5-Director-ElevenLabs-Clean.mp4": {
   "size": 196875416,
   "mtime": 1798195314,
   "sha256": "e1b341373a7857fbee50caa4e9b94c4f7d1d28ed43822f252466554b3d31e12d"
- },
- "Pishach/Part5/Director/Pishachon-Ka-Gaon-Part-5-Director-ElevenLabs.mp4": {
-  "size": 127201937,
-  "mtime": 1798195312,
-  "sha256": "7a90d6d05d030348680d4c9fa01bb2b93bb6967a9e24dc7132ff3dc22a36a106"
- },
- "Pishach/Part5/Director/Pishachon-Ka-Gaon-Part-5-Director-Series-Cast-Clean.mp4": {
-  "size": 195859900,
-  "mtime": 1798036391,
-  "sha256": "4c67b5e3457ce555668a410adb9de59fb96ea34cb8605c319cb32a36719d6106"
- },
- "Pishach/Part5/Director/Pishachon-Ka-Gaon-Part-5-Director-Series-Cast.mp4": {
-  "size": 126186421,
-  "mtime": 1798036385,
-  "sha256": "26b3713b27d10d56c956d3cb498803ec327d0954bacb4ed8da1775bed3aa442c"
- },
- "Pishach/Part5/Director/Pishachon-Ka-Gaon-Part-5-Director.mp4": {
-  "size": 126268156,
-  "mtime": 1798015826,
-  "sha256": "d50370ec400436cdf6d159427587ed9734fd8f5ebdb15e64bbc61bc3aec54d81"
  },
  "Pishach/Part5/Director/work/ElevenLabs/Effects.wav": {
   "size": 23152044,
@@ -18929,11 +18554,6 @@
   "mtime": 1798195017,
   "sha256": "4c000361ce97443099765b73f08436f09d3e68135c003354a9b9c57bf2bd8de5"
  },
- "Pishach/Part5/Director/work/Hindi.mp4": {
-  "size": 123189606,
-  "mtime": 1798015820,
-  "sha256": "b1c2951155bcecd6279ab1e16f999d809bd4ca3e30993b41f91b2f7c7789872a"
- },
  "Pishach/Part5/Director/work/SeriesCast/Dialogue.wav": {
   "size": 5788044,
   "mtime": 1798036361,
@@ -18943,11 +18563,6 @@
   "size": 11576044,
   "mtime": 1798036361,
   "sha256": "6097c6c2fa7f061eeb6c529f2296877bb5d2065db2e7bd6534d8cdce1a753729"
- },
- "Pishach/Part5/Director/work/clean0.mp4": {
-  "size": 192863969,
-  "mtime": 1798015750,
-  "sha256": "86e0990277f5978106eec809799665213b816a6bee9ebba2e9acb4a16993b5a0"
  },
  "Pishach/Part5/Director/work/cover-frame.jpg": {
   "size": 406153,
@@ -19624,16 +19239,6 @@
   "mtime": 1798015897,
   "sha256": "3693ca2c33b5af4de1da843a4f252e8dd08b895f279fdfc672df9c9df14f6a74"
  },
- "Pishach/Part5/Pishachon-Ka-Gaon-Part-5-Clean.mp4": {
-  "size": 149204881,
-  "mtime": 1797936236,
-  "sha256": "634375ed3e810bada95d3da1d0a44add737c21f178de7e8908792c2c57b34a86"
- },
- "Pishach/Part5/Pishachon-Ka-Gaon-Part-5.mp4": {
-  "size": 95431246,
-  "mtime": 1797936235,
-  "sha256": "bbc6c5f9985419c12ba900bb835e03365a3551e93c8be4b9fdb1410dc5e45816"
- },
  "Pishach/Part5/work/01-972102672b.wav": {
   "size": 211244,
   "mtime": 1797932650,
@@ -19814,21 +19419,6 @@
   "mtime": 1797932489,
   "sha256": "7320211938e532390bb6eab7ac48a643d4cbb2604ffcc221eed17cb7708a7aa8"
  },
- "Pishach/Part5/work/Hindi.mp4": {
-  "size": 92473810,
-  "mtime": 1797935107,
-  "sha256": "3c2de4ba9b6bcef6c1610547ecab3db82bbfad1d9e880b5e99a627f0191c598f"
- },
- "Pishach/Part5/work/clean0.mp4": {
-  "size": 146248117,
-  "mtime": 1797935029,
-  "sha256": "675da4088ca95f3100f61d8f5a7b66fcfb3e3df117ca1b056dfcff56d040b5e8"
- },
- "Pishach/Part5/work/clean61.5.mp4": {
-  "size": 69886908,
-  "mtime": 1797935026,
-  "sha256": "79923c91819f33c05fe43b20f05ed04bad8b64a802da2b30cde52870234d3b79"
- },
  "Pishach/Part5/work/cover-frame.jpg": {
   "size": 300686,
   "mtime": 1797934870,
@@ -19843,11 +19433,6 @@
   "size": 729862,
   "mtime": 1797935185,
   "sha256": "8c770011976331233fc46ef01c03572f74c372db2a4ab1d25c6b1f4d23adbbba"
- },
- "Pishach/Part5/work/first.mp4": {
-  "size": 76360684,
-  "mtime": 1797934763,
-  "sha256": "ef071365f712df279e011df18f4060793d00c4ad7c09835276c215382e74f150"
  },
  "Pishach/Part5/work/keys.jpg": {
   "size": 160700,
@@ -22309,35 +21894,10 @@
   "mtime": 1798016015,
   "sha256": "74748cd2c85acc04b09097b6a2866c3a4baecd457519d746aaf640aaca10b537"
  },
- "Pishach/Part6/Director/Pishachon-Ka-Gaon-Part-6-Director-Clean.mp4": {
-  "size": 159176060,
-  "mtime": 1798016307,
-  "sha256": "6edf3b9186e2a3ed256aeeeae80c55466155dcf1c57033f8d59337e93f36b804"
- },
  "Pishach/Part6/Director/Pishachon-Ka-Gaon-Part-6-Director-ElevenLabs-Clean.mp4": {
   "size": 160007222,
   "mtime": 1798197757,
   "sha256": "2b766d578e12dc578fcb55f3103fcf723642ea9b6259044ba6af46528e460a61"
- },
- "Pishach/Part6/Director/Pishachon-Ka-Gaon-Part-6-Director-ElevenLabs.mp4": {
-  "size": 103942745,
-  "mtime": 1798197756,
-  "sha256": "004b3973073bcf4b88624ec6677fbe0dbe1c27263168418430d5b06b2adccc0c"
- },
- "Pishach/Part6/Director/Pishachon-Ka-Gaon-Part-6-Director-Series-Cast-Clean.mp4": {
-  "size": 159074201,
-  "mtime": 1798036175,
-  "sha256": "35a6a1bc048541cf119c45759284310e45c7886fb445cacb932ea6c6283e8b9c"
- },
- "Pishach/Part6/Director/Pishachon-Ka-Gaon-Part-6-Director-Series-Cast.mp4": {
-  "size": 103009724,
-  "mtime": 1798036168,
-  "sha256": "52121ae9562f9e9968decd3330d84baf4def8f55b26a2ba026726a5f54561a26"
- },
- "Pishach/Part6/Director/Pishachon-Ka-Gaon-Part-6-Director.mp4": {
-  "size": 103111583,
-  "mtime": 1798016307,
-  "sha256": "600ae7bc8d17cdf06e8088eed57f1efc8c74e53fc4393cd0fbffd778edb7f574"
  },
  "Pishach/Part6/Director/work/ElevenLabs/Effects.wav": {
   "size": 22008044,
@@ -22464,11 +22024,6 @@
   "mtime": 1798197348,
   "sha256": "b029a821acb7f9e30aba968a0d89af9496fa7fe69b32ef5beb7d016277508960"
  },
- "Pishach/Part6/Director/work/Hindi.mp4": {
-  "size": 100167201,
-  "mtime": 1798016294,
-  "sha256": "b2edded1cd1d6a37d909307937403bde863f84d271c123432dc6e7e3424c6437"
- },
  "Pishach/Part6/Director/work/SeriesCast/Dialogue.wav": {
   "size": 5502044,
   "mtime": 1798036107,
@@ -22483,11 +22038,6 @@
   "size": 11004044,
   "mtime": 1798036107,
   "sha256": "c4043aa78b7b95fd85f378d8dbc6ccbf26c639bf07ed4dfaf2b612ec790dd7bd"
- },
- "Pishach/Part6/Director/work/clean0.mp4": {
-  "size": 156232282,
-  "mtime": 1798016223,
-  "sha256": "b463c7296eed2f31e9422aca4225ea60080de1e646bbb81e405bbb73e95940b1"
  },
  "Pishach/Part6/Director/work/cover-frame.jpg": {
   "size": 284729,
@@ -23134,16 +22684,6 @@
   "mtime": 1798016374,
   "sha256": "855a6120e51f68766a8b4376e3dbc2840314cb8fac07fb718d1efbb6b1b7abea"
  },
- "Pishach/Part6/Pishachon-Ka-Gaon-Part-6-Clean.mp4": {
-  "size": 120987932,
-  "mtime": 1797940346,
-  "sha256": "dd1c8fc5de03207ca471a42f8a38abff11a0fe8aeb055c4744c1376e9e317093"
- },
- "Pishach/Part6/Pishachon-Ka-Gaon-Part-6.mp4": {
-  "size": 76969232,
-  "mtime": 1797940346,
-  "sha256": "cd35cc3619cd32e4b3606f2bdaab70e91c1ee6dd95de274ce558431f3a65a9f4"
- },
  "Pishach/Part6/work/01-0077c383fa.wav": {
   "size": 176684,
   "mtime": 1797935887,
@@ -23324,21 +22864,6 @@
   "mtime": 1797935740,
   "sha256": "7320211938e532390bb6eab7ac48a643d4cbb2604ffcc221eed17cb7708a7aa8"
  },
- "Pishach/Part6/work/Hindi.mp4": {
-  "size": 74150780,
-  "mtime": 1797940329,
-  "sha256": "1e53bbedec28f42c72b4652d3b4ffcd0ac32c71b49063d2df5a54a0319099f14"
- },
- "Pishach/Part6/work/before-amma-voice/Pishachon-Ka-Gaon-Part-6-Clean.mp4": {
-  "size": 120987055,
-  "mtime": 1797938126,
-  "sha256": "8b14ec9e37bc57586b05062f179f14e6ff912c733620bc4bcc3110681fa2d3ca"
- },
- "Pishach/Part6/work/before-amma-voice/Pishachon-Ka-Gaon-Part-6.mp4": {
-  "size": 76970025,
-  "mtime": 1797938125,
-  "sha256": "66582bc1eab550fcd1b87f996bf1d54e027c261789eadd91e6d6c9ddbb4e08f2"
- },
  "Pishach/Part6/work/before-amma-voice/mix.wav": {
   "size": 10656044,
   "mtime": 1797937447,
@@ -23354,16 +22879,6 @@
   "mtime": 1797936173,
   "sha256": "310b0f2849942f0a4458f1f4e76c2e0c40e03f9da55f3151abd2f40e3e338c71"
  },
- "Pishach/Part6/work/clean0.mp4": {
-  "size": 118170040,
-  "mtime": 1797940242,
-  "sha256": "7ba9b7472f6e452d696fc02b4955c717b7f1d14a437b9ad4544b279f89ce4a83"
- },
- "Pishach/Part6/work/clean55.166666666666664.mp4": {
-  "size": 55963219,
-  "mtime": 1797940232,
-  "sha256": "7f10d7640f0580bcf1e15403621edfb1183ea126835d768f09d17381039e31e3"
- },
  "Pishach/Part6/work/cover-frame.jpg": {
   "size": 218890,
   "mtime": 1797937957,
@@ -23378,11 +22893,6 @@
   "size": 655496,
   "mtime": 1797937978,
   "sha256": "74d567fdd1bd72d64673765c4728b905e404f53b6b88a26f06468dab7797735e"
- },
- "Pishach/Part6/work/first.mp4": {
-  "size": 62206510,
-  "mtime": 1797940150,
-  "sha256": "fdf151fae4af7f6c0ba0d8864bb2469a776447228ce6ff8e14db2ff9b908d7c9"
  },
  "Pishach/Part6/work/fix.jpg": {
   "size": 26411,
@@ -25729,35 +25239,10 @@
   "mtime": 1798017780,
   "sha256": "e0c0aa74a9adad52e47688d58c1ae2144aa673a057453bab0139f39bb329243e"
  },
- "Pishach/Part7/Director/Pishachon-Ka-Gaon-Part-7-Director-Clean.mp4": {
-  "size": 171854834,
-  "mtime": 1798018035,
-  "sha256": "9a2ece1ac80324b1c9e81ca06dcb28c79c23a55ab19672e76a2d87622a958487"
- },
  "Pishach/Part7/Director/Pishachon-Ka-Gaon-Part-7-Director-ElevenLabs-Clean.mp4": {
   "size": 172798082,
   "mtime": 1798199564,
   "sha256": "5ee79c904ed6d68bb2c7c7ea05e1550d158ed7d8202029d6cbd13d665ccafd2a"
- },
- "Pishach/Part7/Director/Pishachon-Ka-Gaon-Part-7-Director-ElevenLabs.mp4": {
-  "size": 110368702,
-  "mtime": 1798199563,
-  "sha256": "0495e91c98696786b01f3826f9d186a229db1010be488bfd5111438e3a7c0719"
- },
- "Pishach/Part7/Director/Pishachon-Ka-Gaon-Part-7-Director-Series-Cast-Clean.mp4": {
-  "size": 171754599,
-  "mtime": 1798036412,
-  "sha256": "0dc4238246b006d1d593723d2c149076558dcfb794f9e1ac7b1721f8ce42f2be"
- },
- "Pishach/Part7/Director/Pishachon-Ka-Gaon-Part-7-Director-Series-Cast.mp4": {
-  "size": 109325219,
-  "mtime": 1798036407,
-  "sha256": "f412a7ef9b3cb93716d51c212a997577676c0adb0c81a3fdec4e8ff916065a6f"
- },
- "Pishach/Part7/Director/Pishachon-Ka-Gaon-Part-7-Director.mp4": {
-  "size": 109425454,
-  "mtime": 1798018035,
-  "sha256": "d4ee95cd3d1ea89927a71ed8c5f2130a0905af96db74b8ecd0957cbbdf06b9f4"
  },
  "Pishach/Part7/Director/work/ElevenLabs/Effects.wav": {
   "size": 23720044,
@@ -25884,11 +25369,6 @@
   "mtime": 1798199517,
   "sha256": "62d2da2c7f813933a44675d6dcaa734e31fdb221a55e9dae39146fa72f0ea7b4"
  },
- "Pishach/Part7/Director/work/Hindi.mp4": {
-  "size": 106277135,
-  "mtime": 1798018029,
-  "sha256": "fefafc564aa53e711c230cb42ecc639e48022903a5aa3641d91fc78574d32455"
- },
  "Pishach/Part7/Director/work/SeriesCast/Dialogue.wav": {
   "size": 5930044,
   "mtime": 1798036367,
@@ -25903,11 +25383,6 @@
   "size": 11860044,
   "mtime": 1798036367,
   "sha256": "b136d2b105922b83596d3506853d9c60aafd9719f4cb27f9aec6f222bb833388"
- },
- "Pishach/Part7/Director/work/clean0.mp4": {
-  "size": 168707271,
-  "mtime": 1798017978,
-  "sha256": "05fe9ed14a93da5008831e879ee44a0d98594fb33fd7a0e2d02a22cdaa44466d"
  },
  "Pishach/Part7/Director/work/cover-frame.jpg": {
   "size": 361464,
@@ -26609,16 +26084,6 @@
   "mtime": 1798018092,
   "sha256": "e3471d65f1bff207166c610fbf8713d4640b5196883d7b38dda11ade367a6b6b"
  },
- "Pishach/Part7/Pishachon-Ka-Gaon-Part-7-Clean.mp4": {
-  "size": 140618306,
-  "mtime": 1797942763,
-  "sha256": "42924cd072337db7fe86ef3a192b888a26fac3534ced5bb411a978954939f681"
- },
- "Pishach/Part7/Pishachon-Ka-Gaon-Part-7.mp4": {
-  "size": 87577188,
-  "mtime": 1797942762,
-  "sha256": "d2b113116a65595ae036fe333e2955520145b658e635bbebb5105fa173230304"
- },
  "Pishach/Part7/work/01-0f97c43d2c.wav": {
   "size": 180524,
   "mtime": 1797939466,
@@ -26799,11 +26264,6 @@
   "mtime": 1797939329,
   "sha256": "7320211938e532390bb6eab7ac48a643d4cbb2604ffcc221eed17cb7708a7aa8"
  },
- "Pishach/Part7/work/Hindi.mp4": {
-  "size": 84348619,
-  "mtime": 1797942748,
-  "sha256": "b3cc31aa3a7ba33b6c713c02baabbb554cd5933081e4fe4825ddf7d5af5dd3ef"
- },
  "Pishach/Part7/work/a.jpg": {
   "size": 654672,
   "mtime": 1797939720,
@@ -26813,16 +26273,6 @@
   "size": 143773,
   "mtime": 1797939733,
   "sha256": "e26953c12242aa1093f1de199a820fbddee8ca6d6ac99ac6f1b49f27872fbdcf"
- },
- "Pishach/Part7/work/clean0.mp4": {
-  "size": 137390413,
-  "mtime": 1797942594,
-  "sha256": "dbd182a18b6b2d3c81abc6704096ca235f9c4472d4a53ccc96ecada64453e319"
- },
- "Pishach/Part7/work/clean60.291666666666664.mp4": {
-  "size": 73764365,
-  "mtime": 1797942577,
-  "sha256": "ed60a27bb7556f54fc6a7f50709d038659c0c9fc5bdfe295586ac396027021b5"
  },
  "Pishach/Part7/work/cover-frame.jpg": {
   "size": 294648,
@@ -26838,11 +26288,6 @@
   "size": 711902,
   "mtime": 1797942872,
   "sha256": "1213d723aeee60e8de7304bf4500318c268057f4537edf9293ab1298a06a1557"
- },
- "Pishach/Part7/work/first.mp4": {
-  "size": 63625749,
-  "mtime": 1797942097,
-  "sha256": "9e15457c2c97e72a24f631197e16d2725d947eb7a2c517429862de6868e78812"
  },
  "Pishach/Part7/work/last.jpg": {
   "size": 143384,
@@ -29159,35 +28604,10 @@
   "mtime": 1798018131,
   "sha256": "fb6b57e4a71c558e2e802e60144da3ea112e1b400bca286a33f79148b088cb70"
  },
- "Pishach/Part8/Director/Pishachon-Ka-Gaon-Part-8-Director-Clean.mp4": {
-  "size": 230289604,
-  "mtime": 1798018419,
-  "sha256": "0863039c6c078ec6d6e0065c1cc8f4bd8862c1db89df6e78bccdf7780a88032a"
- },
  "Pishach/Part8/Director/Pishachon-Ka-Gaon-Part-8-Director-ElevenLabs-Clean.mp4": {
   "size": 231479644,
   "mtime": 1798200531,
   "sha256": "e5221363fa1be3399758b2643dc95ab7d26583f3a28994b57583bdc76f48cefe"
- },
- "Pishach/Part8/Director/Pishachon-Ka-Gaon-Part-8-Director-ElevenLabs.mp4": {
-  "size": 148175955,
-  "mtime": 1798200530,
-  "sha256": "483c573c59ecdd6d43a99825386f264f02680313635f578dc70395c41c656ba4"
- },
- "Pishach/Part8/Director/Pishachon-Ka-Gaon-Part-8-Director-Series-Cast-Clean.mp4": {
-  "size": 230184941,
-  "mtime": 1798036436,
-  "sha256": "e602c13d768a43cf92ad4809c46124e4c8cb069ffb25d400f40e158d03593cf1"
- },
- "Pishach/Part8/Director/Pishachon-Ka-Gaon-Part-8-Director-Series-Cast.mp4": {
-  "size": 146881252,
-  "mtime": 1798036430,
-  "sha256": "7bf042c912b87dd958e7a5041290cf238436182b95a1321c8299dcc4487d7bd7"
- },
- "Pishach/Part8/Director/Pishachon-Ka-Gaon-Part-8-Director.mp4": {
-  "size": 146985915,
-  "mtime": 1798018419,
-  "sha256": "986d0240ee896d9818fd9854bf466f3e7239aa2243b3bfc2bb3a9e6b0aba57c5"
  },
  "Pishach/Part8/Director/work/ElevenLabs/Effects.wav": {
   "size": 29768044,
@@ -29319,11 +28739,6 @@
   "mtime": 1798200384,
   "sha256": "d328d527d2749e2efc9c73aa4a5d1eeebeaba461f4ab5520028f6842393a3fb3"
  },
- "Pishach/Part8/Director/work/Hindi.mp4": {
-  "size": 143041647,
-  "mtime": 1798018412,
-  "sha256": "2ba742ee3d43a353a749a816eeceb8b1574172568f009df4f99c20f1cd91d014"
- },
  "Pishach/Part8/Director/work/SeriesCast/Dialogue.wav": {
   "size": 7442044,
   "mtime": 1798036373,
@@ -29338,11 +28753,6 @@
   "size": 14884044,
   "mtime": 1798036373,
   "sha256": "ea2c37e49a7bef97fea1f840d0278c19dcc20ebc839cd3c34e9a11a86ca804c1"
- },
- "Pishach/Part8/Director/work/clean0.mp4": {
-  "size": 226346360,
-  "mtime": 1798018348,
-  "sha256": "5cbeccd07681e2d7a16726ae45cef0322c2f6165527e8994aec8cbdb36dd0962"
  },
  "Pishach/Part8/Director/work/cover-frame.jpg": {
   "size": 367075,
@@ -30199,16 +29609,6 @@
   "mtime": 1798018490,
   "sha256": "deddd0ce01ea0997a1164c528dc108e3a694f87798dd0ebaa4f61577e5b78047"
  },
- "Pishach/Part8/Pishachon-Ka-Gaon-Part-8-Clean.mp4": {
-  "size": 185263846,
-  "mtime": 1797948008,
-  "sha256": "acd944dbdac894f71e8f7ed6d41d5128253ec5dd2021cbbf7b62a7fd683bd6be"
- },
- "Pishach/Part8/Pishachon-Ka-Gaon-Part-8.mp4": {
-  "size": 116361390,
-  "mtime": 1797948006,
-  "sha256": "295678a6e7b3fbd36d47bec029dd919467a2cc0cb6c985eaf1e1834f6436cdd2"
- },
  "Pishach/Part8/work/01-f6a631956d.wav": {
   "size": 207404,
   "mtime": 1797942195,
@@ -30413,16 +29813,6 @@
   "size": 147884,
   "mtime": 1797947215,
   "sha256": "4f1d833130f84483c14f55be3b617229835cd5d650b91f73f1b3f9614deef0b4"
- },
- "Pishach/Part8/work/Hindi.mp4": {
-  "size": 112329821,
-  "mtime": 1797947637,
-  "sha256": "a17c16ce7edf76a64812f30fc73da054fac69dd80c7fc51c3e7ce847f6e94c28"
- },
- "Pishach/Part8/work/clean0.mp4": {
-  "size": 181233225,
-  "mtime": 1797947552,
-  "sha256": "0590de672965046b80519648f596a73778d80a386f9a4a01cba33a1140cea3b2"
  },
  "Pishach/Part8/work/cover-frame.jpg": {
   "size": 294781,
@@ -30884,16 +30274,6 @@
   "mtime": 1797935740,
   "sha256": "7320211938e532390bb6eab7ac48a643d4cbb2604ffcc221eed17cb7708a7aa8"
  },
- "Pishach/Signoff/ending3-Clean.mp4": {
-  "size": 3652539,
-  "mtime": 1797941091,
-  "sha256": "35d9f1384d3cd2c734c2871df2cc0ece0366e980a760b2054345c2939c61a0c8"
- },
- "Pishach/Signoff/ending3.mp4": {
-  "size": 3672736,
-  "mtime": 1797941081,
-  "sha256": "898020524fd9a393cf891e78a3a955e8e2b3a17191d545cd429e1e1433675745"
- },
  "Pishach/Signoff/first.wav": {
   "size": 293400,
   "mtime": 1797936105,
@@ -30924,16 +30304,6 @@
   "mtime": 1797941072,
   "sha256": "1dbf7257c04f7c86f84dabef872fc0e720f775684122bad7afcf261d04fd567d"
  },
- "Pishach/Signoff/original/Part4/Pishachon-Ka-Gaon-Part-4-Clean.mp4": {
-  "size": 153049242,
-  "mtime": 1797932107,
-  "sha256": "de176ac27d4ebd3e0829a8919e9a079f0b00e00e1945d21fc028a450879222be"
- },
- "Pishach/Signoff/original/Part4/Pishachon-Ka-Gaon-Part-4.mp4": {
-  "size": 97629251,
-  "mtime": 1797932106,
-  "sha256": "7d95b898aba2ca434dc4710970876565a50eb3a9ab6374697e05dc0038606d1e"
- },
  "Pishach/Signoff/original/Part4/work/master.m4a": {
   "size": 2920159,
   "mtime": 1797932104,
@@ -30948,16 +30318,6 @@
   "size": 5546044,
   "mtime": 1797931901,
   "sha256": "3cc780c193d8772bbc245333e5fe1be911721b1658629de65725c60f8a90c39e"
- },
- "Pishach/Signoff/original/Part5/Pishachon-Ka-Gaon-Part-5-Clean.mp4": {
-  "size": 149209106,
-  "mtime": 1797935116,
-  "sha256": "aa5ad926803d4256b4da9b8b5fff190afd19771e2397b045e7943f656d4d5d85"
- },
- "Pishach/Signoff/original/Part5/Pishachon-Ka-Gaon-Part-5.mp4": {
-  "size": 95435471,
-  "mtime": 1797935115,
-  "sha256": "719df3d12ea0d42e1c1e3b79b1286a8c7265500f85c2c2bd5518585107dad5d0"
  },
  "Pishach/Signoff/original/Part5/work/master.m4a": {
   "size": 2937552,
